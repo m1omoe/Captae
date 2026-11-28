@@ -1,1 +1,92 @@
-IyBDYXB0YWUgaU9TIOWujOaVtOeJiOeahCB5dC1kbHAg5qGl77yI6L+b56iL5YaFIFB5dGhvbu+8jOingSBkb2NzL0lPUy1GVUxMLm1k77yJ44CCCiMKIyDkuLrku4DkuYjov5nmoLflhpnvvIjpg73mmK/ku47lnKggaU9TIOS4iuecn+i3kei/hyB5dC1kbHAg55qE6aG555uu6YeM5a2m55qE77yM6KeB6K6+6K6h5paH5qGj77yJ77yaCiMgLSB5dC1kbHAg5piv57qvIFB5dGhvbu+8muaKiuWumOaWuSB6aXBhcHDvvIh5dC1kbHAucHl677yJ5pS+6L+bIHN5cy5wYXRoIOWwseiDvSBpbXBvcnTvvIzkuI3pnIDopoHlrZDov5vnqIvjgIIKIyAgIOahpe+8iFB5dGhvbkJyaWRnZS5zd2lmdO+8ieWQr+WKqOino+mHiuWZqOaXtuaKiiAucHl6IOeahOi3r+W+hOaUvui/myBDQVBUQUVfWVRETFBfUFla77yM6L+Z6YeM5Yqg6L+bIHN5cy5wYXRo44CCCiMgLSBpT1Mg6LW35LiN5LqG5a2Q6L+b56iL77yIc3VicHJvY2VzcyDkvJrnm7TmjqUgT1NFcnJvcu+8ie+8jOaJgOS7peWFqOeoi+S4jeeUqCB5dC1kbHAg55qE5LiL6L295Zmo5ZKM5ZCO5aSE55CG5Zmo77yaCiMgICDov5nph4zlj6rlgZrjgIzor7vlj5bkv6Hmga/jgI3vvIhleHRyYWN0X2luZm/jgIHkuI3kuIvovb3vvInvvIznnJ/mraPnmoTkuIvovb3nlLEgUnVzdCDmoLjlv4PnmoTnm7Tpk74gLyBITFMg5byV5pOO5YGa44CCCiMgLSDmsqHmnIkgZmZtcGVn77ya5Y+q6IO96YCJ6Z+z6KeG6aKR5ZCI5LiA55qE5Y2V5Liq5qC85byP77yIcHJvZ3Jlc3NpdmXvvInvvIzliIblvIDnmoTop4bpopEgLyDpn7PpopHmtYHopoHlkIjlubbvvIzmsqEgZmZtcGVnIOWQiOS4jeS6huOAggojIC0gWW91VHViZSDnmoQgSlMg6aqM6K+B77yIbi1zaWfvvInopoHlpJbpg6ggSlMg6L+Q6KGM5pe277yMRGVubyAvIE5vZGUgLyBCdW4g6YO95rKh5pyJIGlPUyDniYjvvJsKIyAgIOaMiSB5dC1kbHAtaW9z77yIYS1TaGVsbCDniYjvvInnmoTlrp7mtYvnu5PorrrmlLnnlKjkuI3pnIDopoEgSlMg6L+Q6KGM5pe244CB5Lmf5LiN6ZyA6KaBIFBPIFRva2VuIOeahOWuouaIt+err++8mgojICAgdmlzaW9ub3PvvIjmnIDpq5jog73liLAgMTA4MHA2MCDku6XkuIrvvIkrIHdlYl9zYWZhcmkgKyB3ZWJfZW1iZWRkZWQg5YWc5bqV44CCCiMgLSBpT1Mg5LiN6K64IEFwcCDlhoXmm7TmlrDku6PnoIHvvJp5dC1kbHAg5LiN6IO96Ieq5pu05paw77yM54mI5pys6ZqPIEFwcCDmiZPljIXvvIhmZXRjaC1weXRob24taW9zLnNoIOWbuuWumueJiOacrOWSjCBTSEEyNTbvvInjgIIKIwojIOWvueWkluWPquaciSBwcm9iZSh1cmwpIOS4gOS4quWHveaVsO+8mui/lOWbniBKU09OIOWtl+espuS4su+8jFJ1c3Qg5L6n77yIY3JhdGVzL2NhcHRhZS1tb2JpbGUg55qEIFl0RGxwSG9zdO+8ieino+aekOOAggojIEpTT04g5a2X5q615pivIHl0LWRscCBpbmZvIOeahOWtkOmbhu+8mnRpdGxlIC8gZHVyYXRpb24gLyB0aHVtYm5haWwgLyB1cGxvYWRlciAvIGlzX2xpdmUgLwojIGZvcm1hdHNbXe+8iOWPqueVmemfs+inhumikeWQiOS4gOeahO+8mmZvcm1hdF9pZCAvIHVybCAvIGV4dCAvIGhlaWdodCAvIHdpZHRoIC8gZmlsZXNpemUgLyB0YnLvvInjgIIKIyDlh7rplJnml7bmipvlvILluLjvvIzmoaXpgqPovrnmiorlvILluLjmlofmnKzljIXmiJAgTW9iaWxlRXJyb3Ig57uZ55WM6Z2i44CCCgppbXBvcnQganNvbgppbXBvcnQgb3MKaW1wb3J0IHN5cwoKX3B5eiA9IG9zLmVudmlyb24uZ2V0KCJDQVBUQUVfWVRETFBfUFlaIikKaWYgX3B5eiBhbmQgX3B5eiBub3QgaW4gc3lzLnBhdGg6CiAgICBzeXMucGF0aC5pbnNlcnQoMCwgX3B5eikKCmltcG9ydCB5dF9kbHAgICMgbm9xYTogRTQwMgoKCmRlZiBfeWRsX29wdHMoKToKICAgIHJldHVybiB7CiAgICAgICAgInF1aWV0IjogVHJ1ZSwKICAgICAgICAibm9fd2FybmluZ3MiOiBUcnVlLAogICAgICAgICJub3BsYXlsaXN0IjogVHJ1ZSwKICAgICAgICAic29ja2V0X3RpbWVvdXQiOiAzMCwKICAgICAgICAjIOS4jeWGmeS7u+S9leaWh+S7tu+8iEFwcCDmspnnm5Lph4wgYnVuZGxlIOWPquivu++8jOe8k+WtmOS5n+WIq+iQveebmO+8iQogICAgICAgICJjYWNoZWRpciI6IEZhbHNlLAogICAgICAgICMgWW91VHViZe+8mumBv+W8gOimgSBKUyDov5DooYzml7bnmoTlrqLmiLfnq6/vvIjop4Hmlofku7blpLTvvIkKICAgICAgICAiZXh0cmFjdG9yX2FyZ3MiOiB7CiAgICAgICAgICAgICJ5b3V0dWJlIjogewogICAgICAgICAgICAgICAgInBsYXllcl9jbGllbnQiOiBbInZpc2lvbm9zIiwgIndlYl9zYWZhcmkiLCAid2ViX2VtYmVkZGVkIl0sCiAgICAgICAgICAgIH0KICAgICAgICB9LAogICAgfQoKCmRlZiBfc2luZ2xlX2ZpbGVfZm9ybWF0cyhpbmZvKToKICAgICIiIuWPqueVmemfs+inhumikeWQiOS4gOeahOagvOW8j++8iHZjb2RlY+OAgWFjb2RlYyDpg73kuI3mmK8gbm9uZe+8ie+8jOaMiemrmOW6puS7jumrmOWIsOS9juOAgiIiIgogICAgb3V0ID0gW10KICAgIGZvciBmIGluIGluZm8uZ2V0KCJmb3JtYXRzIikgb3IgW106CiAgICAgICAgaWYgbm90IGYuZ2V0KCJ1cmwiKToKICAgICAgICAgICAgY29udGludWUKICAgICAgICBpZiBmLmdldCgidmNvZGVjIikgaW4gKE5vbmUsICJub25lIikgb3IgZi5nZXQoImFjb2RlYyIpIGluIChOb25lLCAibm9uZSIpOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIG91dC5hcHBlbmQoCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICJmb3JtYXRfaWQiOiBmLmdldCgiZm9ybWF0X2lkIiksCiAgICAgICAgICAgICAgICAidXJsIjogZlsidXJsIl0sCiAgICAgICAgICAgICAgICAiZXh0IjogZi5nZXQoImV4dCIpLAogICAgICAgICAgICAgICAgImhlaWdodCI6IGYuZ2V0KCJoZWlnaHQiKSwKICAgICAgICAgICAgICAgICJ3aWR0aCI6IGYuZ2V0KCJ3aWR0aCIpLAogICAgICAgICAgICAgICAgImZpbGVzaXplIjogZi5nZXQoImZpbGVzaXplIikgb3IgZi5nZXQoImZpbGVzaXplX2FwcHJveCIpLAogICAgICAgICAgICAgICAgInRiciI6IGYuZ2V0KCJ0YnIiKSwKICAgICAgICAgICAgfQogICAgICAgICkKICAgIG91dC5zb3J0KGtleT1sYW1iZGEgZjogKGYuZ2V0KCJoZWlnaHQiKSBvciAwLCBmLmdldCgidGJyIikgb3IgMCksIHJldmVyc2U9VHJ1ZSkKICAgIHJldHVybiBvdXQKCgpkZWYgcHJvYmUodXJsKToKICAgICIiIuivu+WPluS/oeaBr++8iOS4jeS4i+i9ve+8ie+8jOi/lOWbniBKU09OIOWtl+espuS4suOAgiIiIgogICAgd2l0aCB5dF9kbHAuWW91dHViZURMKF95ZGxfb3B0cygpKSBhcyB5ZGw6CiAgICAgICAgaW5mbyA9IHlkbC5leHRyYWN0X2luZm8odXJsLCBkb3dubG9hZD1GYWxzZSkKICAgIGlmIGluZm8gaXMgTm9uZToKICAgICAgICByYWlzZSBSdW50aW1lRXJyb3IoInl0LWRscCDmsqHmnInor7vliLDov5nkuKrpk77mjqXnmoTkv6Hmga8iKQogICAgIyDmkq3mlL7liJfooajlj6rlj5bnrKzkuIDmnaHvvIhub3BsYXlsaXN0IOS4gOiIrOW3sue7j+WkhOeQhuS6hu+8jOi/memHjOWFnOW6le+8iQogICAgaWYgaW5mby5nZXQoIl90eXBlIikgPT0gInBsYXlsaXN0IjoKICAgICAgICBlbnRyaWVzID0gW2UgZm9yIGUgaW4gKGluZm8uZ2V0KCJlbnRyaWVzIikgb3IgW10pIGlmIGVdCiAgICAgICAgaWYgbm90IGVudHJpZXM6CiAgICAgICAgICAgIHJhaXNlIFJ1bnRpbWVFcnJvcigi6L+Z5Liq5pKt5pS+5YiX6KGo5piv56m655qEIikKICAgICAgICBpbmZvID0gZW50cmllc1swXQogICAgcmVzdWx0ID0gewogICAgICAgICJ0aXRsZSI6IGluZm8uZ2V0KCJ0aXRsZSIpLAogICAgICAgICJkdXJhdGlvbiI6IGluZm8uZ2V0KCJkdXJhdGlvbiIpLAogICAgICAgICJ0aHVtYm5haWwiOiBpbmZvLmdldCgidGh1bWJuYWlsIiksCiAgICAgICAgInVwbG9hZGVyIjogaW5mby5nZXQoInVwbG9hZGVyIiksCiAgICAgICAgImlzX2xpdmUiOiBib29sKGluZm8uZ2V0KCJpc19saXZlIikpLAogICAgICAgICJleHRyYWN0b3IiOiBpbmZvLmdldCgiZXh0cmFjdG9yIiksCiAgICAgICAgIndlYnBhZ2VfdXJsIjogaW5mby5nZXQoIndlYnBhZ2VfdXJsIikgb3IgdXJsLAogICAgICAgICJmb3JtYXRzIjogX3NpbmdsZV9maWxlX2Zvcm1hdHMoaW5mbyksCiAgICB9CiAgICByZXR1cm4ganNvbi5kdW1wcyhyZXN1bHQsIGVuc3VyZV9hc2NpaT1GYWxzZSkK
+# Captae iOS 完整版的 yt-dlp 桥（进程内 Python，见 docs/IOS-FULL.md）。
+#
+# 为什么这样写（都是从在 iOS 上真跑过 yt-dlp 的项目里学的，见设计文档）：
+# - yt-dlp 是纯 Python：把官方 zipapp（yt-dlp.pyz）放进 sys.path 就能 import，不需要子进程。
+#   桥（PythonBridge.swift）启动解释器时把 .pyz 的路径放进 CAPTAE_YTDLP_PYZ，这里加进 sys.path。
+# - iOS 起不了子进程（subprocess 会直接 OSError），所以全程不用 yt-dlp 的下载器和后处理器：
+#   这里只做「读取信息」（extract_info、不下载），真正的下载由 Rust 核心的直链 / HLS 引擎做。
+# - 没有 ffmpeg：只能选音视频合一的单个格式（progressive），分开的视频 / 音频流要合并，没 ffmpeg 合不了。
+# - YouTube 的 JS 验证（n-sig）要外部 JS 运行时，Deno / Node / Bun 都没有 iOS 版；
+#   按 yt-dlp-ios（a-Shell 版）的实测结论改用不需要 JS 运行时、也不需要 PO Token 的客户端：
+#   visionos（最高能到 1080p60 以上）+ web_safari + web_embedded 兜底。
+# - iOS 不许 App 内更新代码：yt-dlp 不能自更新，版本随 App 打包（fetch-python-ios.sh 固定版本和 SHA256）。
+#
+# 对外只有 probe(url) 一个函数：返回 JSON 字符串，Rust 侧（crates/captae-mobile 的 YtDlpHost）解析。
+# JSON 字段是 yt-dlp info 的子集：title / duration / thumbnail / uploader / is_live /
+# formats[]（只留音视频合一的：format_id / url / ext / height / width / filesize / tbr）。
+# 出错时抛异常，桥那边把异常文本包成 MobileError 给界面。
+
+import json
+import os
+import sys
+
+_pyz = os.environ.get("CAPTAE_YTDLP_PYZ")
+if _pyz and _pyz not in sys.path:
+    sys.path.insert(0, _pyz)
+
+import yt_dlp  # noqa: E402
+
+
+def _ydl_opts():
+    return {
+        "quiet": True,
+        "no_warnings": True,
+        "noplaylist": True,
+        "socket_timeout": 30,
+        # 不写任何文件（App 沙盒里 bundle 只读，缓存也别落盘）
+        "cachedir": False,
+        # YouTube：避开要 JS 运行时的客户端（见文件头）
+        "extractor_args": {
+            "youtube": {
+                "player_client": ["visionos", "web_safari", "web_embedded"],
+            }
+        },
+    }
+
+
+def _single_file_formats(info):
+    """只留音视频合一的格式（vcodec、acodec 都不是 none），按高度从高到低。"""
+    out = []
+    for f in info.get("formats") or []:
+        if not f.get("url"):
+            continue
+        if f.get("vcodec") in (None, "none") or f.get("acodec") in (None, "none"):
+            continue
+        out.append(
+            {
+                "format_id": f.get("format_id"),
+                "url": f["url"],
+                "ext": f.get("ext"),
+                "height": f.get("height"),
+                "width": f.get("width"),
+                "filesize": f.get("filesize") or f.get("filesize_approx"),
+                "tbr": f.get("tbr"),
+            }
+        )
+    out.sort(key=lambda f: (f.get("height") or 0, f.get("tbr") or 0), reverse=True)
+    return out
+
+
+def probe(url):
+    """读取信息（不下载），返回 JSON 字符串。"""
+    with yt_dlp.YoutubeDL(_ydl_opts()) as ydl:
+        info = ydl.extract_info(url, download=False)
+    if info is None:
+        raise RuntimeError("yt-dlp 没有读到这个链接的信息")
+    # 播放列表只取第一条（noplaylist 一般已经处理了，这里兜底）
+    if info.get("_type") == "playlist":
+        entries = [e for e in (info.get("entries") or []) if e]
+        if not entries:
+            raise RuntimeError("这个播放列表是空的")
+        info = entries[0]
+    result = {
+        "title": info.get("title"),
+        "duration": info.get("duration"),
+        "thumbnail": info.get("thumbnail"),
+        "uploader": info.get("uploader"),
+        "is_live": bool(info.get("is_live")),
+        "extractor": info.get("extractor"),
+        "webpage_url": info.get("webpage_url") or url,
+        "formats": _single_file_formats(info),
+    }
+    return json.dumps(result, ensure_ascii=False)
