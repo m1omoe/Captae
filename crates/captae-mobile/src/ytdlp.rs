@@ -1,1 +1,150 @@
-Ly8hIGlPUyDlrozmlbTniYjvvIhNNu+8jOingSBkb2NzL0lPUy1GVUxMLm1k77yJ77yaeXQtZGxwIOWcqCBBcHAg6L+b56iL6YeM6LeR77yI5bWM6L+b5Y6755qEIENQeXRob27vvInvvIwKLy8hIFJ1c3Qg6L+Z6L655Y+q55WZ5LiA5Liq5a6/5Li75o6l5Y+jIGBZdERscEhvc3Rg77yaU3dpZnQg5L6n5a6e546w5a6D77yIYFB5dGhvbkJyaWRnZS5zd2lmdGDvvInvvIwKLy8hIOi/m+eoi+WGhei3kSBgY2FwdGFlX3l0ZGxwLnB5YCDnmoQgYHByb2JlKClg77yM5oqKIHl0LWRscCDor7vliLDnmoTkv6Hmga/ku6UgSlNPTiDkuqTlm57mnaXjgIIKLy8hCi8vISDkuLrku4DkuYjlj6ror7vlj5bkv6Hmga/jgIHkuI3orqkgeXQtZGxwIOiHquW3seS4i+i9ve+8mgovLyEgLSB5dC1kbHAg55qE5LiL6L295Zmo6KaB6LW35a2Q6L+b56iL6LCDIGZmbXBlZyDlkIjlubbpn7Pop4bpopHmtYHvvIxpT1Mg6LW35LiN5LqG5a2Q6L+b56iL77ybCi8vISAtIOi/memHjOWPquaLv+mfs+inhumikeWQiOS4gOeahOWNleS4quagvOW8j+eahOebtOmTvu+8jOS4i+i9veS6pOe7meaguOW/g+iHquW3seeahOebtOmTviAvIEhMUyDlvJXmk47vvIwKLy8hICAg5Lu75Yqh44CB6Zif5YiX44CB57Sg5p2Q5bqT6YO96L+Y5piv5qC45b+D6YKj5LiA5aWX77yM5LiN5Y+m6LW354KJ54G244CCCi8vIQovLyEgQW5kcm9pZCDkuI3nlKjov5nkuKrvvJrlroPmnInljp/nlJ/lupPnm67lvZXph4znmoTnnJ/nqIvluo/vvIhgQW5kcm9pZFJ1bm5lcmDvvInjgIIKCnVzZSBjcmF0ZTo6e01vYmlsZUVycm9yLCBNb2JpbGVQcm9iZSwgTW9iaWxlUXVhbGl0eX07CnVzZSBjYXB0YWVfY29yZTo6ZGV0ZWN0Owp1c2UgY2FwdGFlX2NvcmU6OnRyOwp1c2Ugc2VyZGU6OkRlc2VyaWFsaXplOwoKLy8vIOWuv+S4u++8iFN3aWZ077yJ5a6e546w55qEIHl0LWRscCDlhaXlj6PjgIJgcHJvYmVgIOWcqOWuv+S4u+iHquW3seeahOe6v+eoi+S4iui3ke+8iOimgeWHoOenku+8ie+8jAovLy8g6L+U5ZueIGBjYXB0YWVfeXRkbHAucHlgIOeahCBKU09O77yI5a2X5q616KeB6YKj5Liq5paH5Lu25aS077yJ44CC5Ye66ZSZ5oqbIGBNb2JpbGVFcnJvcmDvvIzor7Tms5XnlLHlrr/kuLvnu5njgIIKI1t1bmlmZmk6OmV4cG9ydCh3aXRoX2ZvcmVpZ24pXQpwdWIgdHJhaXQgWXREbHBIb3N0OiBTZW5kICsgU3luYyB7CiAgICBmbiBwcm9iZSgmc2VsZiwgdXJsOiBTdHJpbmcpIC0+IFJlc3VsdDxTdHJpbmcsIE1vYmlsZUVycm9yPjsKfQoKLy8vIHl0LWRscCDkuIDkuKrpn7Pop4bpopHlkIjkuIDnmoTmoLzlvI/vvIhQeXRob24g5L6n5bey57uP6L+H5ruk6L+H77yM6L+Z6YeM5YaN5qC45LiA6YGN77yJCiNbZGVyaXZlKERlYnVnLCBDbG9uZSwgRGVzZXJpYWxpemUpXQpwdWIgc3RydWN0IFl0RGxwRm9ybWF0IHsKICAgIHB1YiBmb3JtYXRfaWQ6IE9wdGlvbjxTdHJpbmc+LAogICAgcHViIHVybDogU3RyaW5nLAogICAgcHViIGV4dDogT3B0aW9uPFN0cmluZz4sCiAgICBwdWIgaGVpZ2h0OiBPcHRpb248dTMyPiwKICAgIHB1YiB3aWR0aDogT3B0aW9uPHUzMj4sCiAgICBwdWIgZmlsZXNpemU6IE9wdGlvbjx1NjQ+LAogICAgI1tzZXJkZShkZWZhdWx0KV0KICAgIHB1YiB0YnI6IE9wdGlvbjxmNjQ+LAp9CgovLy8gYGNhcHRhZV95dGRscC5wcm9iZSgpYCDnmoTov5Tlm54KI1tkZXJpdmUoRGVidWcsIENsb25lLCBEZXNlcmlhbGl6ZSldCnB1YiBzdHJ1Y3QgWXREbHBJbmZvIHsKICAgIHB1YiB0aXRsZTogT3B0aW9uPFN0cmluZz4sCiAgICBwdWIgZHVyYXRpb246IE9wdGlvbjxmNjQ+LAogICAgcHViIHRodW1ibmFpbDogT3B0aW9uPFN0cmluZz4sCiAgICBwdWIgdXBsb2FkZXI6IE9wdGlvbjxTdHJpbmc+LAogICAgI1tzZXJkZShkZWZhdWx0KV0KICAgIHB1YiBpc19saXZlOiBib29sLAogICAgcHViIGV4dHJhY3RvcjogT3B0aW9uPFN0cmluZz4sCiAgICBwdWIgd2VicGFnZV91cmw6IE9wdGlvbjxTdHJpbmc+LAogICAgI1tzZXJkZShkZWZhdWx0KV0KICAgIHB1YiBmb3JtYXRzOiBWZWM8WXREbHBGb3JtYXQ+LAp9CgppbXBsIFl0RGxwSW5mbyB7CiAgICBwdWIgZm4gcGFyc2UoanNvbjogJnN0cikgLT4gUmVzdWx0PFl0RGxwSW5mbywgTW9iaWxlRXJyb3I+IHsKICAgICAgICBzZXJkZV9qc29uOjpmcm9tX3N0cihqc29uKS5tYXBfZXJyKHxlfCB7CiAgICAgICAgICAgIGNyYXRlOjpmYWlsKGFueWhvdzo6YW55aG93ISh0ciEoInl0LWRscCDov5Tlm57nmoTkv6Hmga/or7vkuI3mh4LvvJp7ZXJyfSIsIGVyciA9IGUudG9fc3RyaW5nKCkpKSwgIiIpCiAgICAgICAgfSkKICAgIH0KCiAgICAvLy8g5qC85byP5LuO6auY5Yiw5L2O77yI6auY5bqm5LyY5YWI77yM5YW25qyh56CB546H77yJCiAgICBmbiBzb3J0ZWQoJnNlbGYpIC0+IFZlYzwmWXREbHBGb3JtYXQ+IHsKICAgICAgICBsZXQgbXV0IHY6IFZlYzwmWXREbHBGb3JtYXQ+ID0gc2VsZi5mb3JtYXRzLml0ZXIoKS5maWx0ZXIofGZ8ICFmLnVybC5pc19lbXB0eSgpKS5jb2xsZWN0KCk7CiAgICAgICAgdi5zb3J0X2J5KHxhLCBifCAoYi5oZWlnaHQudW53cmFwX29yKDApLCBiLnRici51bndyYXBfb3IoMC4wKSBhcyB1NjQpLmNtcCgmKGEuaGVpZ2h0LnVud3JhcF9vcigwKSwgYS50YnIudW53cmFwX29yKDAuMCkgYXMgdTY0KSkpOwogICAgICAgIHYKICAgIH0KCiAgICAvLy8g5oyJ55WM6Z2i57uZ55qE5riF5pmw5bqm5oyR5LiA5Liq5qC85byP77yaYDEwODBwYCAvIGA3MjBwYCDmjJHkuI3pq5jkuo7lroPnmoTmnIDpq5jkuIDmoaPvvIzmsqHmnInlsLHmjJHmnIDpq5jkuIDmoaPvvJsKICAgIC8vLyDkuI3nu5nmuIXmmbDluqbvvIjjgIzmnIDmuIXmmbDjgI3vvInmjJHmnIDpq5jkuIDmoaPjgIIKICAgIHB1YiBmbiBwaWNrKCZzZWxmLCBxdWFsaXR5OiBPcHRpb248JnN0cj4pIC0+IE9wdGlvbjwmWXREbHBGb3JtYXQ+IHsKICAgICAgICBsZXQgdiA9IHNlbGYuc29ydGVkKCk7CiAgICAgICAgbGV0IHdhbnQ6IE9wdGlvbjx1MzI+ID0gcXVhbGl0eS5hbmRfdGhlbih8cXwgewogICAgICAgICAgICBsZXQgZGlnaXRzOiBTdHJpbmcgPSBxLmNoYXJzKCkudGFrZV93aGlsZSh8Y3wgYy5pc19hc2NpaV9kaWdpdCgpKS5jb2xsZWN0KCk7CiAgICAgICAgICAgIGRpZ2l0cy5wYXJzZSgpLm9rKCkKICAgICAgICB9KTsKICAgICAgICBtYXRjaCB3YW50IHsKICAgICAgICAgICAgU29tZShoKSA9PiB2Lml0ZXIoKS5maW5kKHxmfCBmLmhlaWdodC51bndyYXBfb3IoMCkgPD0gaCkuY29waWVkKCkub3JfZWxzZSh8fCB2Lmxhc3QoKS5jb3BpZWQoKSksCiAgICAgICAgICAgIE5vbmUgPT4gdi5maXJzdCgpLmNvcGllZCgpLAogICAgICAgIH0KICAgIH0KCiAgICAvLy8g5Lqk57uZ55WM6Z2i55qE6K+75Y+W5L+h5oGv77yaYHJlc29sdmVkX3VybGAg5piv5oyR5aW955qE6YKj5LiA5qGj55qE55u06ZO+77yMCiAgICAvLy8g55WM6Z2i54Wn5LiK5p6254mI6K+7572R6aG155qE5rWB56iL5Yqe77yaYGFkZGAg5LygIGByZXNvbHZlZF91cmxg44CB5Y6f6ZO+5o6l5pS+IGBwYWdlX3VybGDjgIIKICAgIC8vLyDvvIhgYWRkYCDpgqPovrnkvJrmjInnlKjmiLfpgInnmoTmuIXmmbDluqblho3mjJHkuIDmrKHvvIzmiYDku6Xov5nph4zlhYjmjInmnIDpq5jkuIDmoaPmlL7jgILvvIkKICAgIHB1YiBmbiB0b19wcm9iZSgmc2VsZiwgcGFnZV91cmw6ICZzdHIpIC0+IE1vYmlsZVByb2JlIHsKICAgICAgICBsZXQgdiA9IHNlbGYuc29ydGVkKCk7CiAgICAgICAgbGV0IGJlc3QgPSB2LmZpcnN0KCkuY29waWVkKCk7CiAgICAgICAgLy8g5riF5pmw5bqm5oyJ6auY5bqm5Y676YeN77yI5ZCM5LiA6auY5bqm55WZ5paH5Lu25pyA5aSn55qE6YKj5LiA5qGj77yJCiAgICAgICAgbGV0IG11dCBxdWFsaXRpZXM6IFZlYzxNb2JpbGVRdWFsaXR5PiA9IFZlYzo6bmV3KCk7CiAgICAgICAgZm9yIGYgaW4gJnYgewogICAgICAgICAgICBsZXQgU29tZShoKSA9IGYuaGVpZ2h0IGVsc2UgeyBjb250aW51ZSB9OwogICAgICAgICAgICBpZiBxdWFsaXRpZXMuaXRlcigpLmFueSh8cTogJk1vYmlsZVF1YWxpdHl8IHEuaGVpZ2h0ID09IFNvbWUoaCkpIHsKICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHF1YWxpdGllcy5wdXNoKE1vYmlsZVF1YWxpdHkgeyBsYWJlbDogZm9ybWF0ISgie2h9cCIpLCBoZWlnaHQ6IFNvbWUoaCksIGJ5dGVzOiBmLmZpbGVzaXplIH0pOwogICAgICAgIH0KICAgICAgICBNb2JpbGVQcm9iZSB7CiAgICAgICAgICAgIGtpbmQ6ICJwYWdlIi5pbnRvKCksCiAgICAgICAgICAgIHRpdGxlOiBzZWxmLnRpdGxlLmNsb25lKCksCiAgICAgICAgICAgIGR1cmF0aW9uOiBzZWxmLmR1cmF0aW9uLAogICAgICAgICAgICB0aHVtYm5haWw6IHNlbGYudGh1bWJuYWlsLmNsb25lKCksCiAgICAgICAgICAgIHNpdGU6IGRldGVjdDo6a25vd25fc2l0ZShwYWdlX3VybCkubWFwKHxzfCBzLnRvX3N0cmluZygpKS5vcl9lbHNlKHx8IHNlbGYuZXh0cmFjdG9yLmNsb25lKCkpLAogICAgICAgICAgICB3aWR0aDogYmVzdC5hbmRfdGhlbih8ZnwgZi53aWR0aCksCiAgICAgICAgICAgIGhlaWdodDogYmVzdC5hbmRfdGhlbih8ZnwgZi5oZWlnaHQpLAogICAgICAgICAgICBxdWFsaXRpZXMsCiAgICAgICAgICAgIGF1ZGlvX2J5dGVzOiBOb25lLAogICAgICAgICAgICBzaXplOiBiZXN0LmFuZF90aGVuKHxmfCBmLmZpbGVzaXplKSwKICAgICAgICAgICAgY2hvb3NlOiBmYWxzZSwKICAgICAgICAgICAgZW50cmllczogdmVjIVtdLAogICAgICAgICAgICBwbGF5bGlzdDogTm9uZSwKICAgICAgICAgICAgaXNfbGl2ZTogc2VsZi5pc19saXZlLAogICAgICAgICAgICByZXNvbHZlZF91cmw6IGJlc3QubWFwKHxmfCBmLnVybC5jbG9uZSgpKSwKICAgICAgICAgICAgbWVkaWFfdXJsczogdi5pdGVyKCkubWFwKHxmfCBmLnVybC5jbG9uZSgpKS5jb2xsZWN0KCksCiAgICAgICAgfQogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICBjb25zdCBKU09OOiAmc3RyID0gciMiewogICAgICAgICJ0aXRsZSI6ICLmtYvor5Xop4bpopEiLCAiZHVyYXRpb24iOiA5NS4wLCAidGh1bWJuYWlsIjogImh0dHBzOi8veC90LmpwZyIsCiAgICAgICAgInVwbG9hZGVyIjogIlVQIiwgImlzX2xpdmUiOiBmYWxzZSwgImV4dHJhY3RvciI6ICJiaWxpYmlsaSIsCiAgICAgICAgIndlYnBhZ2VfdXJsIjogImh0dHBzOi8vd3d3LmJpbGliaWxpLmNvbS92aWRlby9CVjEiLAogICAgICAgICJmb3JtYXRzIjogWwogICAgICAgICAgICB7ImZvcm1hdF9pZCI6ICIxOCIsICJ1cmwiOiAiaHR0cHM6Ly9jZG4vMzYwLm1wNCIsICJleHQiOiAibXA0IiwgImhlaWdodCI6IDM2MCwgIndpZHRoIjogNjQwLCAiZmlsZXNpemUiOiAxMDAwLCAidGJyIjogNTAwLjB9LAogICAgICAgICAgICB7ImZvcm1hdF9pZCI6ICIyMiIsICJ1cmwiOiAiaHR0cHM6Ly9jZG4vNzIwLm1wNCIsICJleHQiOiAibXA0IiwgImhlaWdodCI6IDcyMCwgIndpZHRoIjogMTI4MCwgImZpbGVzaXplIjogMzAwMCwgInRiciI6IDEyMDAuMH0sCiAgICAgICAgICAgIHsiZm9ybWF0X2lkIjogImhkIiwgInVybCI6ICJodHRwczovL2Nkbi8xMDgwLm1wNCIsICJleHQiOiAibXA0IiwgImhlaWdodCI6IDEwODAsICJ3aWR0aCI6IDE5MjAsICJmaWxlc2l6ZSI6IDYwMDAsICJ0YnIiOiAyMDAwLjB9CiAgICAgICAgXQogICAgfSIjOwoKICAgICNbdGVzdF0KICAgIGZuIHByb2JlX21hcHNfcXVhbGl0aWVzX2FuZF9iZXN0KCkgewogICAgICAgIGxldCBpbmZvID0gWXREbHBJbmZvOjpwYXJzZShKU09OKS51bndyYXAoKTsKICAgICAgICBsZXQgcCA9IGluZm8udG9fcHJvYmUoImh0dHBzOi8vd3d3LmJpbGliaWxpLmNvbS92aWRlby9CVjEiKTsKICAgICAgICBhc3NlcnRfZXEhKHAudGl0bGUuYXNfZGVyZWYoKSwgU29tZSgi5rWL6K+V6KeG6aKRIikpOwogICAgICAgIGFzc2VydF9lcSEocC5yZXNvbHZlZF91cmwuYXNfZGVyZWYoKSwgU29tZSgiaHR0cHM6Ly9jZG4vMTA4MC5tcDQiKSk7CiAgICAgICAgYXNzZXJ0X2VxIShwLnF1YWxpdGllcy5pdGVyKCkubWFwKHxxfCBxLmxhYmVsLmFzX3N0cigpKS5jb2xsZWN0Ojo8VmVjPF8+PigpLCBbIjEwODBwIiwgIjcyMHAiLCAiMzYwcCJdKTsKICAgICAgICBhc3NlcnRfZXEhKHAuc2l0ZS5hc19kZXJlZigpLCBTb21lKCLlk5Tlk6nlk5Tlk6kiKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gcGlja19yZXNwZWN0c19xdWFsaXR5X2NhcCgpIHsKICAgICAgICBsZXQgaW5mbyA9IFl0RGxwSW5mbzo6cGFyc2UoSlNPTikudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0X2VxIShpbmZvLnBpY2soU29tZSgiNzIwcCIpKS51bndyYXAoKS5oZWlnaHQsIFNvbWUoNzIwKSk7CiAgICAgICAgYXNzZXJ0X2VxIShpbmZvLnBpY2soU29tZSgiNDgwcCIpKS51bndyYXAoKS5oZWlnaHQsIFNvbWUoMzYwKSk7CiAgICAgICAgYXNzZXJ0X2VxIShpbmZvLnBpY2soTm9uZSkudW53cmFwKCkuaGVpZ2h0LCBTb21lKDEwODApKTsKICAgICAgICAvLyDmr5TmiYDmnInmoaPpg73kvY7ml7bmjJHmnIDkvY7kuIDmoaPvvIjmgLvmr5TkuIvkuI3kuoblpb3vvIkKICAgICAgICBhc3NlcnRfZXEhKGluZm8ucGljayhTb21lKCIxNDRwIikpLnVud3JhcCgpLmhlaWdodCwgU29tZSgzNjApKTsKICAgIH0KfQo=
+//! iOS 完整版（M6，见 docs/IOS-FULL.md）：yt-dlp 在 App 进程里跑（嵌进去的 CPython），
+//! Rust 这边只留一个宿主接口 `YtDlpHost`：Swift 侧实现它（`PythonBridge.swift`），
+//! 进程内跑 `captae_ytdlp.py` 的 `probe()`，把 yt-dlp 读到的信息以 JSON 交回来。
+//!
+//! 为什么只读取信息、不让 yt-dlp 自己下载：
+//! - yt-dlp 的下载器要起子进程调 ffmpeg 合并音视频流，iOS 起不了子进程；
+//! - 这里只拿音视频合一的单个格式的直链，下载交给核心自己的直链 / HLS 引擎，
+//!   任务、队列、素材库都还是核心那一套，不另起炉灶。
+//!
+//! Android 不用这个：它有原生库目录里的真程序（`AndroidRunner`）。
+
+use crate::{MobileError, MobileProbe, MobileQuality};
+use captae_core::detect;
+use captae_core::tr;
+use serde::Deserialize;
+
+/// 宿主（Swift）实现的 yt-dlp 入口。`probe` 在宿主自己的线程上跑（要几秒），
+/// 返回 `captae_ytdlp.py` 的 JSON（字段见那个文件头）。出错抛 `MobileError`，说法由宿主给。
+#[uniffi::export(with_foreign)]
+pub trait YtDlpHost: Send + Sync {
+    fn probe(&self, url: String) -> Result<String, MobileError>;
+}
+
+/// yt-dlp 一个音视频合一的格式（Python 侧已经过滤过，这里再核一遍）
+#[derive(Debug, Clone, Deserialize)]
+pub struct YtDlpFormat {
+    pub format_id: Option<String>,
+    pub url: String,
+    pub ext: Option<String>,
+    pub height: Option<u32>,
+    pub width: Option<u32>,
+    pub filesize: Option<u64>,
+    #[serde(default)]
+    pub tbr: Option<f64>,
+}
+
+/// `captae_ytdlp.probe()` 的返回
+#[derive(Debug, Clone, Deserialize)]
+pub struct YtDlpInfo {
+    pub title: Option<String>,
+    pub duration: Option<f64>,
+    pub thumbnail: Option<String>,
+    pub uploader: Option<String>,
+    #[serde(default)]
+    pub is_live: bool,
+    pub extractor: Option<String>,
+    pub webpage_url: Option<String>,
+    #[serde(default)]
+    pub formats: Vec<YtDlpFormat>,
+}
+
+impl YtDlpInfo {
+    pub fn parse(json: &str) -> Result<YtDlpInfo, MobileError> {
+        serde_json::from_str(json).map_err(|e| {
+            crate::fail(anyhow::anyhow!(tr!("yt-dlp 返回的信息读不懂：{err}", err = e.to_string())), "")
+        })
+    }
+
+    /// 格式从高到低（高度优先，其次码率）
+    fn sorted(&self) -> Vec<&YtDlpFormat> {
+        let mut v: Vec<&YtDlpFormat> = self.formats.iter().filter(|f| !f.url.is_empty()).collect();
+        v.sort_by(|a, b| (b.height.unwrap_or(0), b.tbr.unwrap_or(0.0) as u64).cmp(&(a.height.unwrap_or(0), a.tbr.unwrap_or(0.0) as u64)));
+        v
+    }
+
+    /// 按界面给的清晰度挑一个格式：`1080p` / `720p` 挑不高于它的最高一档，没有就挑最高一档；
+    /// 不给清晰度（「最清晰」）挑最高一档。
+    pub fn pick(&self, quality: Option<&str>) -> Option<&YtDlpFormat> {
+        let v = self.sorted();
+        let want: Option<u32> = quality.and_then(|q| {
+            let digits: String = q.chars().take_while(|c| c.is_ascii_digit()).collect();
+            digits.parse().ok()
+        });
+        match want {
+            Some(h) => v.iter().find(|f| f.height.unwrap_or(0) <= h).copied().or_else(|| v.last().copied()),
+            None => v.first().copied(),
+        }
+    }
+
+    /// 交给界面的读取信息：`resolved_url` 是挑好的那一档的直链，
+    /// 界面照上架版读网页的流程办：`add` 传 `resolved_url`、原链接放 `page_url`。
+    /// （`add` 那边会按用户选的清晰度再挑一次，所以这里先按最高一档放。）
+    pub fn to_probe(&self, page_url: &str) -> MobileProbe {
+        let v = self.sorted();
+        let best = v.first().copied();
+        // 清晰度按高度去重（同一高度留文件最大的那一档）
+        let mut qualities: Vec<MobileQuality> = Vec::new();
+        for f in &v {
+            let Some(h) = f.height else { continue };
+            if qualities.iter().any(|q: &MobileQuality| q.height == Some(h)) {
+                continue;
+            }
+            qualities.push(MobileQuality { label: format!("{h}p"), height: Some(h), bytes: f.filesize });
+        }
+        MobileProbe {
+            kind: "page".into(),
+            title: self.title.clone(),
+            duration: self.duration,
+            thumbnail: self.thumbnail.clone(),
+            site: detect::known_site(page_url).map(|s| s.to_string()).or_else(|| self.extractor.clone()),
+            width: best.and_then(|f| f.width),
+            height: best.and_then(|f| f.height),
+            qualities,
+            audio_bytes: None,
+            size: best.and_then(|f| f.filesize),
+            choose: false,
+            entries: vec![],
+            playlist: None,
+            is_live: self.is_live,
+            resolved_url: best.map(|f| f.url.clone()),
+            media_urls: v.iter().map(|f| f.url.clone()).collect(),
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    const JSON: &str = r#"{
+        "title": "测试视频", "duration": 95.0, "thumbnail": "https://x/t.jpg",
+        "uploader": "UP", "is_live": false, "extractor": "bilibili",
+        "webpage_url": "https://www.bilibili.com/video/BV1",
+        "formats": [
+            {"format_id": "18", "url": "https://cdn/360.mp4", "ext": "mp4", "height": 360, "width": 640, "filesize": 1000, "tbr": 500.0},
+            {"format_id": "22", "url": "https://cdn/720.mp4", "ext": "mp4", "height": 720, "width": 1280, "filesize": 3000, "tbr": 1200.0},
+            {"format_id": "hd", "url": "https://cdn/1080.mp4", "ext": "mp4", "height": 1080, "width": 1920, "filesize": 6000, "tbr": 2000.0}
+        ]
+    }"#;
+
+    #[test]
+    fn probe_maps_qualities_and_best() {
+        let info = YtDlpInfo::parse(JSON).unwrap();
+        let p = info.to_probe("https://www.bilibili.com/video/BV1");
+        assert_eq!(p.title.as_deref(), Some("测试视频"));
+        assert_eq!(p.resolved_url.as_deref(), Some("https://cdn/1080.mp4"));
+        assert_eq!(p.qualities.iter().map(|q| q.label.as_str()).collect::<Vec<_>>(), ["1080p", "720p", "360p"]);
+        assert_eq!(p.site.as_deref(), Some("哔哩哔哩"));
+    }
+
+    #[test]
+    fn pick_respects_quality_cap() {
+        let info = YtDlpInfo::parse(JSON).unwrap();
+        assert_eq!(info.pick(Some("720p")).unwrap().height, Some(720));
+        assert_eq!(info.pick(Some("480p")).unwrap().height, Some(360));
+        assert_eq!(info.pick(None).unwrap().height, Some(1080));
+        // 比所有档都低时挑最低一档（总比下不了好）
+        assert_eq!(info.pick(Some("144p")).unwrap().height, Some(360));
+    }
+}
