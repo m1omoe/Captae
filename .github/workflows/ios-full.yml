@@ -27,7 +27,8 @@ jobs:
         run: scripts/mobile/build-rust-ios.sh --debug
 
       - name: 下载 CPython 和 yt-dlp
-        run: scripts/mobile/fetch-python-ios.sh
+        # 经 API 推上来的脚本没有可执行位，用 bash 直接跑
+        run: bash scripts/mobile/fetch-python-ios.sh
 
       - name: 生成工程
         working-directory: apps/ios
