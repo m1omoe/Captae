@@ -1,1 +1,123 @@
-IyBpT1Mg5a6M5pW054mI77yITTbvvInvvJrorqkgeXQtZGxwIOi/meS6m+OAjOWklumDqOeoi+W6j+OAjeWcqCBpUGhvbmUg5LiK6LeRCgrov5nkuKrliIbmlK/vvIhgaW9zLWZ1bGwtbTZg77yMZm9yayDoh6ogc29sMTU2MC9DYXB0YWXvvInlgZrnmoTkuovvvJrnu5nku5PlupPph4zlt7LmnInnmoQgaU9TIOeJiArvvIhgYXBwcy9pb3Ng77yM5Y6f55SfIFN3aWZ0VUnvvIzkuIrmnrbniYjlj6rog73kuIvnm7Tpk74gLyBNM1U4IC8g572R6aG16YeM5YaZ552A55qE5aqS5L2T5Zyw5Z2A77yJ5o6l5LiKCuS9nOiAheWcqCBgY3JhdGVzL2NhcHRhZS1jb3JlL3NyYy90b29scy5yc2Ag6YeM6aKE55WZ55qEIE024oCU4oCUKip5dC1kbHAg5Zyo6L+b56iL6YeM55qEIFB5dGhvbiDot5HjgIEKZmZtcGVnIOiwg+W6k+WHveaVsCoq44CC5pys5paH6K6w6LCD56CU57uT6K6644CB5o6l5rOV5ZKM546w5Zyo55qE6L+b5bqm44CCCgojIyDlhYjor7TmuIXmoLnkuIrnmoTpmZDliLYKCmlPUyDmsqHmnInnu5kgQXBwIOeUqOeahOWtkOi/m+eoi++8mmBmb3JrYCAvIGBleGVjYCAvIGBwb3NpeF9zcGF3bmAg6YO955So5LiN5LqG77yMQ1B5dGhvbiDlnKggaU9TIOS4igrosIMgYHN1YnByb2Nlc3NgIOebtOaOpeaKmyBgT1NFcnJvcjogW0Vycm5vIDQ1XSBpb3MgZG9lcyBub3Qgc3VwcG9ydCBwcm9jZXNzZXNgCu+8iGhlcm1lcy1tb2JpbGUg55qEIEFEUi0wMDIg5ZyoIGlPUyAyNi41IOaooeaLn+WZqOS4iuWunua1i+i/h++8ieOAguahjOmdoueJiOmCo+WllwrjgIzpmo/ljIXluKYgeXQtZGxw44CBZmZtcGVn44CBYXJpYTJj44CBZGVubyDlm5vkuKrnqIvluo/jgIHotbflrZDov5vnqIvljrvot5HjgI3lnKggaU9TIOS4iuaVtOWll+S4jeaIkOeri++8jApUYXVyaSDnmoQgc2lkZWNhciDmnLrliLblkIzmoLfmmK/moYzpnaLpmZDlrprjgIIKCuaJgOS7peWUr+S4gOeahOi3r+aYryoq5oqK5aSW6YOo56iL5bqP5pS55oiQ6L+b56iL5YaF55qE5bqTKirvvIzpgJDkuKrnnIvvvJoKCnwg5qGM6Z2i56uv55qE56iL5bqPIHwgaU9TIOS4iuaAjuS5iOWKniB8IOe7k+iuuiB8CnwgLS0tIHwgLS0tIHwgLS0tIHwKfCB5dC1kbHDvvIhQeXRob27vvIkgfCDltYwgQ1B5dGhvbiDov5sgQXBwIOi/m+eoi++8jHl0LWRscCDlrpjmlrkgemlwYXBwIOaUvui/myBgc3lzLnBhdGhgIOebtOaOpSBpbXBvcnTvvIzlj6rnlKjlroPnmoQgUHl0aG9uIEFQSSB8IOKchSDmnKzliIbmlK/lt7LmjqXvvIjlj6ror7vkv6Hmga/vvIzop4HkuIvvvIkgfAp8IGZmbXBlZyAvIGZmcHJvYmUgfCDnvJbmiJDlupPvvJpGRm1wZWdLaXQg6YKj5aWX77yI5oqKIGBmZm1wZWcgbWFpbmAg5pS55oiQ6L+b56iL5YaF6LCD55So77yJ77yM5oiWIENhcHRhZSDmoLjlv4Poh6rluKbnmoQgUnVzdCByZW11eO+8iE0zVTgg5bCB6KOFIE1QNCDlt7Lnu4/lnKjnlKjvvIkgfCDij7Mg5rKh5o6l77yadjEg6Z2g44CM5Y+q6YCJ6Z+z6KeG6aKR5ZCI5LiA55qE5qC85byP44CN57uV5byA5ZCI5bm26ZyA5rGCIHwKfCBhcmlhMmMgfCDmnInkurrmioogYXJpYTIg55qEIEMrKyBBUEkg5bWM6L+bIGlPUyBBcHDvvIhmbHV0dGVyX2FyaWEy44CBQXJpYVgg55qE5a6M5pW054mI77yJIHwg5LiN6ZyA6KaB77ya5qC45b+D5rKh5pyJIGFyaWEyIOaXtuacrOadpeWwseeUqCBSdXN0IOiHquW3seS4i+ebtOmTviB8CnwgZGVub++8iEpTIOi/kOihjOaXtu+8iSB8IOayoeaciSBpT1Mg54mI77ybTm9kZSAvIEJ1biDlkIzmoLfmsqHmnIkgfCDinYwg55So5Yir55qE5Yqe5rOV57uV77yI6KeB44CMWW91VHViZSDnmoQgSlMg6aqM6K+B44CN77yJIHwKfCBweXRob24gKyBmYXN0ZXItd2hpc3Blcu+8iOivremfs+i9rOaWh+Wtl++8iSB8IENQeXRob24g6IO95bWM77yI5ZCMIHl0LWRscO+8ie+8jOS9hiBmYXN0ZXItd2hpc3BlciDnmoQgQ1RyYW5zbGF0ZTIg5rKh5pyJIGlPUyDmnoTlu7ogfCDinYwg5pys5YiG5pSv5LiN5YGa77yM5omL5py654mI5pqC5peg6L2s5paH5a2XIHwKCiMjIOWIq+S6uuaYr+aAjuS5iOWBmuWIsOeahO+8iOiwg+eglO+8jDIwMjYtMTEtMjjvvIkKCi0gKip5dGRscF9mbHV0dGVyKirvvIhwdWIuZGV277yMc3RhdGVjc++8ie+8muacgOaOpei/keeahOeOsOaIkOWunueOsOOAgmlPUyDot6/nur/lsLHmmK8KICDjgIxCZWVXYXJlIFB5dGhvbi1BcHBsZS1zdXBwb3J0IOeahCBDUHl0aG9uIDMuMTPvvIhQRVAgNzMwIOWumOaWuSBpT1Mg5pSv5oyB77yJKyDmiZPljIUgeXQtZGxwCiAgemlwYXBw77yM6L+b56iL5YaF6LeR44CN44CC5a6D5oC757uT55qEIGlPUyDnuqbmnZ/lkozmnKzliIbmlK/kuIDoh7TvvJrkuI3og70gYFl0ZGxwLnVwZGF0ZSgpYO+8iEFwcCBTdG9yZQogIDIuNS4yIOS4jeiuuOS4i+WPr+aJp+ihjOS7o+egge+8jHl0LWRscCDpmo8gQXBwIOeJiOacrOabtOaWsO+8ieOAgeayoeaciSBGRm1wZWcg5bCx5Y+q55So5Y2V5rWB5qC85byP44CBCiAgQXBwIOS9k+enr+a2qCAyMOKAkzQwIE1C44CC5a6D55qEIGBpbnN0YWxsX3B5dGhvbl9zdGRsaWIuc2hgIOaYr+agh+WHhuW6k+i/myBBcHAg55qE6IyD5pysCiAg77yI5pys5YiG5pSvIGBhcHBzL2lvcy9zY3JpcHRzL2luc3RhbGwtcHl0aG9uLXN0ZGxpYi5zaGAg5oyJ5a6D5ZKMIEJlZVdhcmUgVVNBR0UubWQg6YeN5YaZ77yJ44CCCi0gKip5dC1kbHAtaW9zKirvvIh5b3VzaWYtdG9hbWHvvIzot5HlnKggYS1TaGVsbCDph4zvvInvvJror4HmmI4geXQtZGxwIOacrOS9k+WcqCBpT1Mg55qEIFB5dGhvbiDkuIoKICDog73ot5HpgJrlkITlpKfnvZHnq5nvvJvlhbPplK7nu4/pqozmmK8gWW91VHViZSDnmoQgSlMg6aqM6K+B4oCU4oCU5a6D55SoIGEtU2hlbGwg6Ieq5bim55qEIGBqc2NgCiAg77yISmF2YVNjcmlwdENvcmXvvInms6jlhozmiJAgeXQtZGxwIOeahCBjaGFsbGVuZ2Ugc29sdmVy44CC5pys5YiG5pSv5rKh5pyJIGEtU2hlbGwg55qEIGBqc2NgCiAg5ZG95Luk5Y+v55So77yM5YWI55So5a6D6aqM6K+B6L+H55qE5Y+m5LiA5p2h6Lev77yaYHZpc2lvbm9zYCDlrqLmiLfnq6/kuI3pnIDopoEgSlMg6L+Q6KGM5pe244CB5Lmf5LiN6ZyA6KaBCiAgUE8gVG9rZW7vvIzmoLzlvI/og73liLAgMTA4MHA2MCDku6XkuIrvvIzlho3liqAgYHdlYl9zYWZhcmlg44CBYHdlYl9lbWJlZGRlZGAg5YWc5bqVCiAg77yI5YaZ5ZyoIGBjYXB0YWVfeXRkbHAucHlgIOeahCBgZXh0cmFjdG9yX2FyZ3NgIOmHjO+8ieOAggotICoqYS1TaGVsbCAvIFNXLURMVCoq77yIbmV0MDAtMe+8jDEuMWsgc3Rhcu+8ie+8muW/q+aNt+aMh+S7pCArIGEtU2hlbGwg55qEIHNoZWxsIOeOr+Wig+i3kQogIHl0LWRscCDlkowgZ2FsbGVyeS1kbO+8jOaYr+OAjOWAn+WIq+S6uueahOi/m+eoi+OAjei3r+e6v+KAlOKAlENhcHRhZSDmmK/ni6znq4sgQXBw77yM5YCf5LiN5LqG77yMCiAg5L2G5a6D6K+B5piO55So5oi35L6n6ZyA5rGC5ZKMIHl0LWRscCDlnKggaU9TIFB5dGhvbiDkuIrnmoTlhbzlrrnmgKfpg73msqHpl67popjjgIIKLSAqKkZGbXBlZ0tpdCoq77yIYXJ0aGVuaWNh77yM5bey5YGc5pu077yM5pyJ56S+5Yy657ut57u05oqk55qEIGZvcmvvvInvvJpmZm1wZWcg5ZyoIGlPUyDkuIrot5HnmoQKICDmoIflh4blvaLmgIHlsLHmmK/nvJbmiJAgeGNmcmFtZXdvcmsg5bqT44CB6L+b56iL5YaFIGBGRm1wZWdLaXQuZXhlY3V0ZSgiLWkg4oCmIilg44CCCiAg5Lul5ZCO6KaB57uZ5a6M5pW054mI5Yqg5ZCI5bm2IC8g6L2s56CB77yM6LWw6L+Z5p2h44CCCi0gKipmbHV0dGVyX2FyaWEyIC8gQXJpYVgqKu+8mmFyaWEyIOS7pSBDKysg5bqTIEFQSSDlvaLlvI/ltYzov5sgaU9TIEFwcCDmnInlhYjkvovvvJsKICBDYXB0YWUg55So5LiN5LiK77yI6KeB5LiK6KGo77yJ44CCCgojIyDmnKzliIbmlK/nmoTmjqXms5XvvIjpobrnnYDkvZzogIXpooTnlZnnmoTnvJ3vvIkKCuS9nOiAheeahOiuvuiuoeacrOadpeWwseaYr+i/meS5iOWIhueahO+8iGB0b29scy5yc2Ag55qEIGBSdW5uZXJgIHRyYWl0ICsgYHR5cGVzLnJzYCDnmoTlubPlj7Dms6jph4rvvInvvJoKaU9TIOWujOaVtOeJiOWSjOahjOmdouS4gOagt+OAjOS6pOe7mSB5dC1kbHDjgI3vvIzlj6rmmK8gTTYg5omN5o6l5LiK6L+b56iL5YaF55qEIFB5dGhvbu+8jOeOsOWcqOaKpSBgdG9vbGAg6ZSZ44CCCuacrOWIhuaUr+ayoeacieWPpui1t+eCieeBtu+8jOaMiei/meS4que8neaOpe+8mgoKMS4gKipSdXN0IOS+pyoq77yIYGNyYXRlcy9jYXB0YWUtbW9iaWxlL3NyYy95dGRscC5yc2DvvIzmlrDlop7vvInvvJoKICAgLSDliqDkuIDkuKogVW5pRkZJIOWklumDqOaOpeWPoyBgWXREbHBIb3N0YO+8muWuv+S4u++8iFN3aWZ077yJ5a6e546wIGBwcm9iZSh1cmwpIC0+IEpTT05g44CCCiAgIC0gYE1vYmlsZUNvcmU6OnNldF95dGRscF9ob3N0YCDnlLEgQXBwIOWQr+WKqOaXtuiwg++8iGBBcHBNb2RlbCtMb2NhbC5zd2lmdGDvvIwKICAgICDlj6rlnKggYENBUFRBRV9GVUxMYCDkuIvvvInjgIIKICAgLSBgcHJvYmVg77ya5a6M5pW054mI6K+7572R6aG15pe26LWw5a6/5Li777yI5ZCM5q2l5oWi6LCD55So5pS+6L+bIGJsb2NraW5nIOe6v+eoi+axoO+8ie+8jAogICAgIOi/lOWbnueahOagvOW8j+aYoOWwhOaIkCBgTW9iaWxlUHJvYmVg77yIYHJlc29sdmVkX3VybGAgPSDmnIDpq5jkuIDmoaPpn7Pop4bpopHlkIjkuIDmoLzlvI/nmoTnm7Tpk77vvIwKICAgICDnlYzpnaLnjrDmnInnmoTjgIzlhYggcHJvYmUg5YaNIGFkZCDnm7Tpk77jgI3mtYHnqIvnm7TmjqXog73nlKjvvInjgIIKICAgLSBgYWRkYO+8muebtOaOpeaLv+e9kemhtemTvuaOpeWKoOS7u+WKoeaXtu+8iOWIhuS6q+aJqeWxleW+heWPkeWIl+ihqOmCo+adoei3r++8ie+8jOWcqOi/memHjOe7j+Wuv+S4u+aMkeS4gOahowogICAgIO+8iOaMieeUqOaIt+mAieeahOa4heaZsOW6puWwgemhtu+8ie+8jOaKiuS7u+WKoeaNouaIkOmCo+adoeebtOmTvuOAgeWOn+e9kemhteiusOaIkOadpea6kOW5tuW4piBSZWZlcmVy77yMCiAgICAg5LiL6L295LuN6LWw5qC45b+D55qE55u06ZO+5byV5pOO4oCU4oCU6Zif5YiX44CB5pqC5YGc44CB57Sg5p2Q5bqT5YWo5piv546w5oiQ55qE44CCCjIuICoqUHl0aG9uIOS+pyoq77yIYGFwcHMvaW9zL0NhcHRhZS9QeXRob24vY2FwdGFlX3l0ZGxwLnB5YO+8jOaWsOWinu+8ie+8mgogICDlj6rlgZogYGV4dHJhY3RfaW5mbyhkb3dubG9hZD1GYWxzZSlg77yM5Y+q55WZ6Z+z6KeG6aKR5ZCI5LiA55qE5qC85byP44CCWW91VHViZSDlrqLmiLfnq68KICAg5oyJ5LiK6Z2i6LCD56CU55qE57uT6K665oyH5a6a44CC5LiN55SoIHl0LWRscCDnmoTkuIvovb3lmajlkozlkI7lpITnkIblmajvvIjlroPku6zopoHlrZDov5vnqIvvvInjgIIKMy4gKipTd2lmdCDkvqcqKu+8iGBhcHBzL2lvcy9DYXB0YWUvRW5naW5lL1B5dGhvbll0RGxwSG9zdC5zd2lmdGDvvIzmlrDlop7vvIzlj6rlnKgKICAgYENBUFRBRV9GVUxMYCDnvJbor5HvvInvvJrkuJPnlKjkuLLooYzpmJ/liJfkuIrlkK/liqjkuIDmrKEgQ1B5dGhvbu+8iGBQWVRIT05IT01FYCDmjIfliLDljIXlhoUKICAgYHB5dGhvbi1ob21lYOOAgWBTU0xfQ0VSVF9GSUxFYCDmjIfliLDpmo/ljIXnmoQgY2FjZXJ0LnBlbe+8ie+8jOWunueOsCBgWXREbHBIb3N0YO+8jAogICDmioogUHl0aG9uIOW8guW4uOWOn+aWh+WMheaIkCBgTW9iaWxlRXJyb3JgIOe7meeVjOmdou+8iOimgeeZu+W9leOAgeWcsOWMuumZkOWItui/meS6m+ivtOazleS4jeS4ou+8ieOAggo0LiAqKuaehOW7uioq77yaCiAgIC0gYHNjcmlwdHMvbW9iaWxlL2ZldGNoLXB5dGhvbi1pb3Muc2hg77yI5paw5aKe77yJ77ya5LiL6L296ZKJ5q2754mI5pys55qEIEJlZVdhcmUKICAgICBDUHl0aG9uIDMuMTMtYjE0IOaUr+aMgeWMhe+8iFNIQTI1NiDlt7LpkonvvInlkowgeXQtZGxwIDIwMjYuMTAuMjYgemlwYXBwCiAgICAg77yI5a6Y5pa5IFNIQTItMjU2U1VNUyDmoKHpqozvvIzlkozmoYzpnaLnq6/lkIzniYjmnKzvvInvvIzmlL4gYHRhcmdldC9tb2JpbGUvYO+8iOS4jeWFpeW6k++8ieOAggogICAtIGBhcHBzL2lvcy9zY3JpcHRzL2luc3RhbGwtcHl0aG9uLXN0ZGxpYi5zaGDvvIjmlrDlop7vvInvvJrlrozmlbTniYjmnoTlu7rnmoTmnIDlkI7kuIDkuKoKICAgICBSdW4gU2NyaXB0IOmYtuaute+8iGBwcm9qZWN0LnltbGAg6YeM6YWN77yM5LiK5p6254mI5p6E5bu66Ieq5Yqo6Lez6L+H77yJ77ya5qCH5YeG5bqT5ou36L+bCiAgICAgYHB5dGhvbi1ob21lL2xpYi9weXRob24zLjEzYOOAgeS6jOi/m+WItuaooeWdl+i9rOaIkOetvuWQjeeahCBgLmZyYW1ld29ya2DjgIEKICAgICBgeXQtZGxwLnB5emAg5ZKMIGBjYWNlcnQucGVtYCDmlL4gQXBwIOagueebruW9leOAggogICAtIGBwcm9qZWN0LnltbGDvvJpDYXB0YWUg55uu5qCH5byx6ZO+5o6lIGBQeXRob24ueGNmcmFtZXdvcmtg77yI5LiK5p6254mI5rKh5pyJ56ym5Y+35byV55So77yMCiAgICAg5rKh5LiL6L29IFB5dGhvbiDkuZ/og73nvJbvvJvlrozmlbTniYjmnoTlu7rliY3lv4XpobvlhYjot5EgZmV0Y2gg6ISa5pys77yJ44CCCiAgIC0gYC5naXRodWIvd29ya2Zsb3dzL2lvcy1mdWxsLnltbGDvvIjmlrDlop7vvInvvJptYWNPUyDmnLrlmajkuIrnvJYgUnVzdCDmoLjlv4Mg4oaSCiAgICAgZmV0Y2ggUHl0aG9uIOKGkiBYY29kZUdlbiDihpIg5qih5ouf5Zmo57yW5a6M5pW054mI6aqM57yW6K+RIOKGkiDnnJ/mnLrnm67moIflh7rmnKrnrb7lkI0gSVBB44CCCgojIyDnjrDlnKjnmoTov5vluqblkozmsqHlgZrnmoQKCuW3suWBmu+8iOacrOacuuiDvemqjOeahOmDvemqjOS6hu+8ie+8mgotIFJ1c3Qg5L6n5o6l5Y+j5ZKMIHByb2JlIC8gYWRkIOS4pOadoei3r+aOpeWujO+8jGBjYXJnbyB0ZXN0IC1wIGNhcHRhZS1tb2JpbGVgIOmAmui/hwogIO+8iOWQq+aWsOWinueahOagvOW8j+aMkemAieOAgXByb2JlIOaYoOWwhOS4pOS4quWNlea1i++8ieOAggotIGBjYXB0YWVfeXRkbHAucHlgIOWcqOahjOmdoiBQeXRob24gKyDlrpjmlrkgeXQtZGxwIOS4iuWunua1i++8muagvOW8j+i/h+a7pOWSjOaOkuW6j+acieWNlea1i+W8jwogIOmqjOivge+8m+ecn+ermeivu+WPluWcqOeslOiAhei/meWPsOacuuWZqOeahOWHuuWPoyBJUCDkuIrooqsgWW91VHViZSAvIEIg56uZ55qE5py65Zmo5Lq65ZKM5Zyw5Yy6CiAg5qOA5p+l5oyh5LqG77yI5oql6ZSZ5Y6f5paH6IO95a6M5pW05Lyg5Zue5p2l77yJ77yMKirnnJ/mnLrlrp7mtYvov5jmsqHlgZoqKuOAggotIGZldGNoIOiEmuacrOWunui3kemAmui/h++8iOS4pOS4quS4i+i9veeahOagoemqjOmDvei/h++8ieOAggoK5rKh5YGaIC8g5bey55+l55qE5Z2O77yaCi0gKirmlbTkuKogaU9TIOaehOW7uui/mOayoeWcqCBNYWMg5LiK6LeR6L+HKirvvJpTd2lmdCDmoaXlkozlt6XnqIvphY3nva7opoHnrYkgR2l0SHViIEFjdGlvbnMKICDvvIhgaW9zLWZ1bGwueW1sYO+8ieaIluacrOWcsCBNYWMg55qE56ys5LiA5qyh5p6E5bu657uT5p6c77yM5oyJ5oql6ZSZ6L+t5Luj44CCCi0gKirlj6rkuIvljZXmtYHmoLzlvI8qKu+8mllvdVR1YmUg55qEIDEwODBwIOWPiuS7peS4iuWkp+WkmuaYr+mfs+inhumikeWIhuW8gOeahOa1ge+8jOayoSBmZm1wZWcKICDlkIjkuI3kuobigJTigJRgdmlzaW9ub3NgIOWuouaIt+err+iDvee7meWIsOmDqOWIhuWQiOS4gOeahOmrmOa4heagvOW8j++8jOe7meS4jeWIsOaXtuacgOmrmOWwseaYrwogIOWQiOS4gOagvOW8j+eahOacgOmrmOS4gOaho++8iOW4uOingSA3MjBw77yJ44CC6KaB56qB56C05bCx5b6X5o6lIEZGbXBlZ0tpdCDlgZrlkIjlubbvvIjkuIvkuIDpmLbmrrXvvInjgIIKLSAqKuimgeeZu+W9leeahOe9keermSoq77yaeXQtZGxwIOeahCBjb29raWVzIOi/mOayoeaOpe+8iENhcHRhZSDmoYzpnaLniYjnmoTnmbvlvZXnqpflj6PlnKjmiYvmnLrkuIoKICDmsqHmnInlr7nlupTnianvvInvvIzkvJrlkZggLyDlubTpvoTpmZDliLblhoXlrrnmmoLml7bkuIvkuI3kuobjgIIKLSAqKnl0LWRscCDkuI3og73oh6rmm7TmlrAqKu+8mumajyBBcHAg5omT5YyF77yM572R56uZ5pS554mI5pe26KaB6YeN5paw5omT5YyF5Y+R54mI77yI6Ieq562+5L2/55SoCiAg5b2x5ZON5LiN5aSn77yM6YeN5paw562+5LiA5qyh5bCx6KGM77yJ44CCCi0g6K+t6Z+z6L2s5paH5a2X44CB6L2s5o2i5qC85byP44CB5Ymq6L6R6L+Z5Lqb5qGM6Z2i56uv6Z2g5aSW6YOo56iL5bqP55qE5Yqf6IO977yM5omL5py65a6M5pW054mI5Lmf6L+Y5rKh5pyJ44CCCi0g5LiK5p6254mI77yIYENBUFRBRV9GVUxMYCDlhbPvvInooYzkuLrkuI3lj5jvvJrku6XkuIrlhajpg6jlj6rlnKjlrozmlbTniYjmnoTlu7rph4zlh7rnjrDjgIIKICDov5nkuKrlrozmlbTniYjmnKzmnaXkuZ/kuI3mmK/kuIrmnrbnmoTlvaLmgIHvvIhBcHAgU3RvcmUgMi41LjIg5ZKM5LiL6L2957G75bqU55So55qE5a6h5qC46Zeu6aKY77yJ77yMCiAg5a6a5L2N5piv6Ieq562+6Ieq55So44CCCgojIyDmnKzlnLDmnoTlu7rvvIhNYWPvvIkKCmBgYHNoCnNjcmlwdHMvbW9iaWxlL2J1aWxkLXJ1c3QtaW9zLnNoICAgICAgICAgICAgIyBSdXN0IOaguOW/gyDihpIgdGFyZ2V0L21vYmlsZS9DYXB0YWVDb3JlLnhjZnJhbWV3b3JrCnNjcmlwdHMvbW9iaWxlL2ZldGNoLXB5dGhvbi1pb3Muc2ggICAgICAgICAgIyBDUHl0aG9uICsgeXQtZGxwIOKGkiB0YXJnZXQvbW9iaWxlLwpjZCBhcHBzL2lvcyAmJiB4Y29kZWdlbiBnZW5lcmF0ZQp4Y29kZWJ1aWxkIC1wcm9qZWN0IENhcHRhZS54Y29kZXByb2ogLXNjaGVtZSBDYXB0YWUgXAogIC1kZXN0aW5hdGlvbiAnZ2VuZXJpYy9wbGF0Zm9ybT1pT1MnIFwKICBTV0lGVF9BQ1RJVkVfQ09NUElMQVRJT05fQ09ORElUSU9OUz0iQ0FQVEFFX0ZVTEwiIGJ1aWxkCmBgYAoK6K645Y+v6K+B77yaeXQtZGxwIOaYryBVbmxpY2Vuc2XvvIxCZWVXYXJlIFB5dGhvbi1BcHBsZS1zdXBwb3J0IOaYryBNSVTvvIhDUHl0aG9uIOacrOS9k+aYrwpQU0Yg6K645Y+v77yJ77yM6ZqP5YyF5YiG5Y+R5pe25oqKIGBsaWNlbnNlcy9gIOmHjOihpeS4iui/meS4pOS7ve+8iOWPkeeJiOWJjei3kQpgc2NyaXB0cy9nZW4tbGljZW5zZXMucHlgIOaXtuS4gOW5tuaguOWvue+8ieOAggo=
+# iOS 完整版（M6）：让 yt-dlp 这些「外部程序」在 iPhone 上跑
+
+这个分支（`ios-full-m6`，fork 自 sol1560/Captae）做的事：给仓库里已有的 iOS 版
+（`apps/ios`，原生 SwiftUI，上架版只能下直链 / M3U8 / 网页里写着的媒体地址）接上
+作者在 `crates/captae-core/src/tools.rs` 里预留的 M6——**yt-dlp 在进程里的 Python 跑、
+ffmpeg 调库函数**。本文记调研结论、接法和现在的进度。
+
+## 先说清根上的限制
+
+iOS 没有给 App 用的子进程：`fork` / `exec` / `posix_spawn` 都用不了，CPython 在 iOS 上
+调 `subprocess` 直接抛 `OSError: [Errno 45] ios does not support processes`
+（hermes-mobile 的 ADR-002 在 iOS 26.5 模拟器上实测过）。桌面版那套
+「随包带 yt-dlp、ffmpeg、aria2c、deno 四个程序、起子进程去跑」在 iOS 上整套不成立，
+Tauri 的 sidecar 机制同样是桌面限定。
+
+所以唯一的路是**把外部程序改成进程内的库**，逐个看：
+
+| 桌面端的程序 | iOS 上怎么办 | 结论 |
+| --- | --- | --- |
+| yt-dlp（Python） | 嵌 CPython 进 App 进程，yt-dlp 官方 zipapp 放进 `sys.path` 直接 import，只用它的 Python API | ✅ 本分支已接（只读信息，见下） |
+| ffmpeg / ffprobe | 编成库：FFmpegKit 那套（把 `ffmpeg main` 改成进程内调用），或 Captae 核心自带的 Rust remux（M3U8 封装 MP4 已经在用） | ⏳ 没接：v1 靠「只选音视频合一的格式」绕开合并需求 |
+| aria2c | 有人把 aria2 的 C++ API 嵌进 iOS App（flutter_aria2、AriaX 的完整版） | 不需要：核心没有 aria2 时本来就用 Rust 自己下直链 |
+| deno（JS 运行时） | 没有 iOS 版；Node / Bun 同样没有 | ❌ 用别的办法绕（见「YouTube 的 JS 验证」） |
+| python + faster-whisper（语音转文字） | CPython 能嵌（同 yt-dlp），但 faster-whisper 的 CTranslate2 没有 iOS 构建 | ❌ 本分支不做，手机版暂无转文字 |
+
+## 别人是怎么做到的（调研，2026-11-28）
+
+- **ytdlp_flutter**（pub.dev，statecs）：最接近的现成实现。iOS 路线就是
+  「BeeWare Python-Apple-support 的 CPython 3.13（PEP 730 官方 iOS 支持）+ 打包 yt-dlp
+  zipapp，进程内跑」。它总结的 iOS 约束和本分支一致：不能 `Ytdlp.update()`（App Store
+  2.5.2 不许下可执行代码，yt-dlp 随 App 版本更新）、没有 FFmpeg 就只用单流格式、
+  App 体积涨 20–40 MB。它的 `install_python_stdlib.sh` 是标准库进 App 的范本
+  （本分支 `apps/ios/scripts/install-python-stdlib.sh` 按它和 BeeWare USAGE.md 重写）。
+- **yt-dlp-ios**（yousif-toama，跑在 a-Shell 里）：证明 yt-dlp 本体在 iOS 的 Python 上
+  能跑通各大网站；关键经验是 YouTube 的 JS 验证——它用 a-Shell 自带的 `jsc`
+  （JavaScriptCore）注册成 yt-dlp 的 challenge solver。本分支没有 a-Shell 的 `jsc`
+  命令可用，先用它验证过的另一条路：`visionos` 客户端不需要 JS 运行时、也不需要
+  PO Token，格式能到 1080p60 以上，再加 `web_safari`、`web_embedded` 兜底
+  （写在 `captae_ytdlp.py` 的 `extractor_args` 里）。
+- **a-Shell / SW-DLT**（net00-1，1.1k star）：快捷指令 + a-Shell 的 shell 环境跑
+  yt-dlp 和 gallery-dl，是「借别人的进程」路线——Captae 是独立 App，借不了，
+  但它证明用户侧需求和 yt-dlp 在 iOS Python 上的兼容性都没问题。
+- **FFmpegKit**（arthenica，已停更，有社区续维护的 fork）：ffmpeg 在 iOS 上跑的
+  标准形态就是编成 xcframework 库、进程内 `FFmpegKit.execute("-i …")`。
+  以后要给完整版加合并 / 转码，走这条。
+- **flutter_aria2 / AriaX**：aria2 以 C++ 库 API 形式嵌进 iOS App 有先例；
+  Captae 用不上（见上表）。
+
+## 本分支的接法（顺着作者预留的缝）
+
+作者的设计本来就是这么分的（`tools.rs` 的 `Runner` trait + `types.rs` 的平台注释）：
+iOS 完整版和桌面一样「交给 yt-dlp」，只是 M6 才接上进程内的 Python，现在报 `tool` 错。
+本分支没有另起炉灶，按这个缝接：
+
+1. **Rust 侧**（`crates/captae-mobile/src/ytdlp.rs`，新增）：
+   - 加一个 UniFFI 外部接口 `YtDlpHost`：宿主（Swift）实现 `probe(url) -> JSON`。
+   - `MobileCore::set_ytdlp_host` 由 App 启动时调（`AppModel+Local.swift`，
+     只在 `CAPTAE_FULL` 下）。
+   - `probe`：完整版读网页时走宿主（同步慢调用放进 blocking 线程池），
+     返回的格式映射成 `MobileProbe`（`resolved_url` = 最高一档音视频合一格式的直链，
+     界面现有的「先 probe 再 add 直链」流程直接能用）。
+   - `add`：直接拿网页链接加任务时（分享扩展待发列表那条路），在这里经宿主挑一档
+     （按用户选的清晰度封顶），把任务换成那条直链、原网页记成来源并带 Referer，
+     下载仍走核心的直链引擎——队列、暂停、素材库全是现成的。
+2. **Python 侧**（`apps/ios/Captae/Python/captae_ytdlp.py`，新增）：
+   只做 `extract_info(download=False)`，只留音视频合一的格式。YouTube 客户端
+   按上面调研的结论指定。不用 yt-dlp 的下载器和后处理器（它们要子进程）。
+3. **Swift 侧**（`apps/ios/Captae/Engine/PythonYtDlpHost.swift`，新增，只在
+   `CAPTAE_FULL` 编译）：专用串行队列上启动一次 CPython（`PYTHONHOME` 指到包内
+   `python-home`、`SSL_CERT_FILE` 指到随包的 cacert.pem），实现 `YtDlpHost`，
+   把 Python 异常原文包成 `MobileError` 给界面（要登录、地区限制这些说法不丢）。
+4. **构建**：
+   - `scripts/mobile/fetch-python-ios.sh`（新增）：下载钉死版本的 BeeWare
+     CPython 3.13-b14 支持包（SHA256 已钉）和 yt-dlp 2026.10.26 zipapp
+     （官方 SHA2-256SUMS 校验，和桌面端同版本），放 `target/mobile/`（不入库）。
+   - `apps/ios/scripts/install-python-stdlib.sh`（新增）：完整版构建的最后一个
+     Run Script 阶段（`project.yml` 里配，上架版构建自动跳过）：标准库拷进
+     `python-home/lib/python3.13`、二进制模块转成签名的 `.framework`、
+     `yt-dlp.pyz` 和 `cacert.pem` 放 App 根目录。
+   - `project.yml`：Captae 目标弱链接 `Python.xcframework`（上架版没有符号引用，
+     没下载 Python 也能编；完整版构建前必须先跑 fetch 脚本）。
+   - `.github/workflows/ios-full.yml`（新增）：macOS 机器上编 Rust 核心 →
+     fetch Python → XcodeGen → 模拟器编完整版验编译 → 真机目标出未签名 IPA。
+
+## 现在的进度和没做的
+
+已做（本机能验的都验了）：
+- Rust 侧接口和 probe / add 两条路接完，`cargo test -p captae-mobile` 通过
+  （含新增的格式挑选、probe 映射两个单测）。
+- `captae_ytdlp.py` 在桌面 Python + 官方 yt-dlp 上实测：格式过滤和排序有单测式
+  验证；真站读取在笔者这台机器的出口 IP 上被 YouTube / B 站的机器人和地区
+  检查挡了（报错原文能完整传回来），**真机实测还没做**。
+- fetch 脚本实跑通过（两个下载的校验都过）。
+
+没做 / 已知的坎：
+- **整个 iOS 构建还没在 Mac 上跑过**：Swift 桥和工程配置要等 GitHub Actions
+  （`ios-full.yml`）或本地 Mac 的第一次构建结果，按报错迭代。
+- **只下单流格式**：YouTube 的 1080p 及以上大多是音视频分开的流，没 ffmpeg
+  合不了——`visionos` 客户端能给到部分合一的高清格式，给不到时最高就是
+  合一格式的最高一档（常见 720p）。要突破就得接 FFmpegKit 做合并（下一阶段）。
+- **要登录的网站**：yt-dlp 的 cookies 还没接（Captae 桌面版的登录窗口在手机上
+  没有对应物），会员 / 年龄限制内容暂时下不了。
+- **yt-dlp 不能自更新**：随 App 打包，网站改版时要重新打包发版（自签使用
+  影响不大，重新签一次就行）。
+- 语音转文字、转换格式、剪辑这些桌面端靠外部程序的功能，手机完整版也还没有。
+- 上架版（`CAPTAE_FULL` 关）行为不变：以上全部只在完整版构建里出现。
+  这个完整版本来也不是上架的形态（App Store 2.5.2 和下载类应用的审核问题），
+  定位是自签自用。
+
+## 本地构建（Mac）
+
+```sh
+scripts/mobile/build-rust-ios.sh            # Rust 核心 → target/mobile/CaptaeCore.xcframework
+scripts/mobile/fetch-python-ios.sh          # CPython + yt-dlp → target/mobile/
+cd apps/ios && xcodegen generate
+xcodebuild -project Captae.xcodeproj -scheme Captae \
+  -destination 'generic/platform=iOS' \
+  SWIFT_ACTIVE_COMPILATION_CONDITIONS="CAPTAE_FULL" build
+```
+
+许可证：yt-dlp 是 Unlicense，BeeWare Python-Apple-support 是 MIT（CPython 本体是
+PSF 许可），随包分发时把 `licenses/` 里补上这两份（发版前跑
+`scripts/gen-licenses.py` 时一并核对）。
