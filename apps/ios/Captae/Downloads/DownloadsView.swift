@@ -265,7 +265,13 @@ struct CenteredFlow: Layout {
     let sizes = subviews.map { $0.sizeThatFits(.unspecified) }
     let rows = lines(sizes, width: width)
     let height = rows.reduce(CGFloat(0)) { h, row in h + (row.map { sizes[$0].height }.max() ?? 0) } + lineSpacing * CGFloat(max(rows.count - 1, 0))
-    let widest = rows.map { row in row.reduce(CGFloat(0)) { $0 + sizes[$1].width } + spacing * CGFloat(max(row.count - 1, 0)) }.max() ?? 0
+    // 拆开写并标类型：原来的一行嵌套 reduce+map 在 Xcode 26 的类型检查器上会超时
+    // （Actions #17 实测报错 unable to type-check），语义不变
+    let rowWidths: [CGFloat] = rows.map { row in
+      let content: CGFloat = row.reduce(CGFloat(0)) { sum, i in sum + sizes[i].width }
+      return content + spacing * CGFloat(max(row.count - 1, 0))
+    }
+    let widest: CGFloat = rowWidths.max() ?? 0
     return CGSize(width: proposal.width ?? widest, height: height)
   }
 
