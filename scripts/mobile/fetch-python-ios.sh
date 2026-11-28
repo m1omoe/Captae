@@ -47,12 +47,16 @@ fi
 
 # BeeWare 把 module.modulemap 放在 Python.framework/Headers/ 里，Swift 显式模块扫描
 # 只认 Modules/module.modulemap，缺了它 import Python 报
-# "unable to resolve module dependency: 'Python'"（Actions #14 实测）。补一份过去。
+# "unable to resolve module dependency: 'Python'"（Actions #14 实测）。
+# 但也不能原样搬：原文件写的是普通 module 声明，搬进 Modules/ 后 clang 按
+# framework 模块处理、伞头文件 Python.h 找不到（#15 实测）。生成时把首行改成
+# framework module 声明，其余（伞头、export、link、exclude 名单）照旧。
 for fw in "$OUT/python/Python.xcframework"/*/Python.framework; do
-  if [[ -f "$fw/Headers/module.modulemap" && ! -f "$fw/Modules/module.modulemap" ]]; then
+  if [[ -f "$fw/Headers/module.modulemap" ]]; then
     mkdir -p "$fw/Modules"
-    cp "$fw/Headers/module.modulemap" "$fw/Modules/module.modulemap"
-    echo "  已补 Modules/module.modulemap：$fw"
+    sed '1s/^module Python {/framework module Python {/' \
+      "$fw/Headers/module.modulemap" > "$fw/Modules/module.modulemap"
+    echo "  已生成 Modules/module.modulemap（framework 声明）：$fw"
   fi
 done
 
