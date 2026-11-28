@@ -34,7 +34,7 @@ if [[ "$FORCE" == "--force" || ! -d "$OUT/python/Python.xcframework/lib" ]]; the
   curl -fsSL "$PY_URL" -o "$TMP/$PY_FILE"
   got="$(shasum -a 256 "$TMP/$PY_FILE" | awk '{print $1}')"
   if [[ "$got" != "$PY_SHA256" ]]; then
-    echo "Python 支持包校验失败（期望 $PY_SHA256，实际 $got）" >&2
+    echo "Python 支持包校验失败（期望 ${PY_SHA256}，实际 ${got}）" >&2
     exit 1
   fi
   rm -rf "$OUT/python"
@@ -62,13 +62,13 @@ done
 
 # ---------- yt-dlp ----------
 if [[ "$FORCE" == "--force" || ! -f "$OUT/ytdlp/yt-dlp.pyz" || "$(cat "$OUT/ytdlp/version" 2>/dev/null)" != "$YTDLP_VER" ]]; then
-  echo "下载 yt-dlp $YTDLP_VER（zipapp）…"
+  echo "下载 yt-dlp ${YTDLP_VER}（zipapp）…"
   curl -fsSL "$YTDLP_BASE/yt-dlp" -o "$TMP/yt-dlp.pyz"
   curl -fsSL "$YTDLP_BASE/SHA2-256SUMS" -o "$TMP/SHA2-256SUMS"
   want="$(awk '$2=="yt-dlp"{print $1}' "$TMP/SHA2-256SUMS")"
   got="$(shasum -a 256 "$TMP/yt-dlp.pyz" | awk '{print $1}')"
   if [[ -z "$want" || "$got" != "$want" ]]; then
-    echo "yt-dlp 校验失败（期望 $want，实际 $got）" >&2
+    echo "yt-dlp 校验失败（期望 ${want}，实际 ${got}）" >&2
     exit 1
   fi
   mkdir -p "$OUT/ytdlp"
