@@ -1,1 +1,70 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIGlPUyDlrozmlbTniYjvvIhNNu+8jOingSBkb2NzL0lPUy1GVUxMLm1k77yJ6KaB55qE5Lik5qC35Lic6KW/77yM5LiL6L295aW95pS+5ZyoIHRhcmdldC9tb2JpbGUvIOS4i++8iOS4jeWFpeW6k++8ie+8mgojICAgdGFyZ2V0L21vYmlsZS9weXRob24vUHl0aG9uLnhjZnJhbWV3b3JrICAgQmVlV2FyZSDnmoQgQ1B5dGhvbiAzLjEz77yIUEVQIDczMCDlrpjmlrkgaU9TIOaUr+aMgeWMhe+8mwojICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIOagh+WHhuW6k+WcqCB4Y2ZyYW1ld29yay9saWIvcHl0aG9uMy4xM++8jOS6jOi/m+WItuaooeWdl+WcqOWQhCBzbGljZSDnmoQKIyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBsaWItPGFyY2g+L3B5dGhvbjMuMTMvbGliLWR5bmxvYWTvvIzmnoTlu7rml7bnlLEKIyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBhcHBzL2lvcy9zY3JpcHRzL2luc3RhbGwtcHl0aG9uLXN0ZGxpYi5zaCDoo4Xov5sgQXBw77yJCiMgICB0YXJnZXQvbW9iaWxlL3l0ZGxwL3l0LWRscC5weXogICAgICAgICAgICB5dC1kbHAg5a6Y5pa5IHppcGFwcO+8iOe6ryBQeXRob27vvIzov5vnqIvph4wgaW1wb3J0IOeUqO+8iQojCiMg54mI5pys6YO96ZKJ5q2744CB6YO95qCh6aqM77yaCiMgICAtIEJlZVdhcmUg5pSv5oyB5YyF77ya5a6Y5pa55rKh57uZIFNIQTI1Nu+8jOS4i+mdoui/meS4quaYryAyMDI2LTExLTI4IOesrOS4gOasoeS4i+i9veaXtueul+WHuuadpeeahO+8jOaNoueJiOacrOimgemHjeaWsOeul+OAggojICAgLSB5dC1kbHDvvJrlkozmoYzpnaLnq6/lkIzkuIDkuKrniYjmnKzvvIhzY3JpcHRzL2ZldGNoLXNpZGVjYXJzLnNoIOeahCBZVERMUF9WRVLvvInvvIznlKjlrpjmlrkgU0hBMi0yNTZTVU1TIOaguOWvueOAggojIGlPUyDkuI3orrggQXBwIOWGheabtOaWsOS7o+egge+8mnl0LWRscCDkuI3og73lg4/moYzpnaLnq6/pgqPmoLfoh6rliqjmm7TmlrDvvIzljYfnuqfpnaDmlLnov5nph4znmoTniYjmnKzlj7fph43mlrDmiZPljIXjgIIKIwojIOeUqOazle+8mnNjcmlwdHMvbW9iaWxlL2ZldGNoLXB5dGhvbi1pb3Muc2ggWy0tZm9yY2VdCnNldCAtZXVvIHBpcGVmYWlsCgpST09UPSIkKGNkICIkKGRpcm5hbWUgIiQwIikvLi4vLi4iICYmIHB3ZCkiCk9VVD0iJFJPT1QvdGFyZ2V0L21vYmlsZSIKVE1QPSIkKG1rdGVtcCAtZCkiCnRyYXAgJ3JtIC1yZiAiJFRNUCInIEVYSVQKRk9SQ0U9IiR7MTotfSIKClBZX1RBRz0iMy4xMy1iMTQiClBZX0ZJTEU9IlB5dGhvbi0zLjEzLWlPUy1zdXBwb3J0LmIxNC50YXIuZ3oiClBZX1VSTD0iaHR0cHM6Ly9naXRodWIuY29tL2JlZXdhcmUvUHl0aG9uLUFwcGxlLXN1cHBvcnQvcmVsZWFzZXMvZG93bmxvYWQvJFBZX1RBRy8kUFlfRklMRSIKUFlfU0hBMjU2PSI4YjVjYjc2ZWY4ZDhhMjk0NjA1MjQ3OTM1OGVlZWM5ZDU0YjQ0OTZjYjYwOTIwZTE3NWVjMTQ4OWI1Y2Y3OTYzIgoKWVRETFBfVkVSPSIyMDI2LjEwLjI2IgpZVERMUF9CQVNFPSJodHRwczovL2dpdGh1Yi5jb20veXQtZGxwL3l0LWRscC9yZWxlYXNlcy9kb3dubG9hZC8kWVRETFBfVkVSIgoKIyAtLS0tLS0tLS0tIENQeXRob24gLS0tLS0tLS0tLQppZiBbWyAiJEZPUkNFIiA9PSAiLS1mb3JjZSIgfHwgISAtZCAiJE9VVC9weXRob24vUHl0aG9uLnhjZnJhbWV3b3JrL2xpYiIgXV07IHRoZW4KICBlY2hvICLkuIvovb0gQmVlV2FyZSBQeXRob24gJFBZX1RBRyDigKYiCiAgY3VybCAtZnNTTCAiJFBZX1VSTCIgLW8gIiRUTVAvJFBZX0ZJTEUiCiAgZ290PSIkKHNoYXN1bSAtYSAyNTYgIiRUTVAvJFBZX0ZJTEUiIHwgYXdrICd7cHJpbnQgJDF9JykiCiAgaWYgW1sgIiRnb3QiICE9ICIkUFlfU0hBMjU2IiBdXTsgdGhlbgogICAgZWNobyAiUHl0aG9uIOaUr+aMgeWMheagoemqjOWksei0pe+8iOacn+acmyAkUFlfU0hBMjU277yM5a6e6ZmFICRnb3TvvIkiID4mMgogICAgZXhpdCAxCiAgZmkKICBybSAtcmYgIiRPVVQvcHl0aG9uIgogIG1rZGlyIC1wICIkT1VUL3B5dGhvbiIKICB0YXIgLS1uby1zYW1lLW93bmVyIC14emYgIiRUTVAvJFBZX0ZJTEUiIC1DICIkT1VUL3B5dGhvbiIKICBlY2hvICIgIFB5dGhvbi54Y2ZyYW1ld29yayDlsLHkvY3vvIhTSEEyNTYg5qC45a+56YCa6L+H77yJIgplbHNlCiAgZWNobyAiUHl0aG9uIOW3suWcqCAkT1VUL3B5dGhvbu+8jOi3s+i/h++8iC0tZm9yY2Ug6YeN5paw5LiL77yJIgpmaQoKIyAtLS0tLS0tLS0tIHl0LWRscCAtLS0tLS0tLS0tCmlmIFtbICIkRk9SQ0UiID09ICItLWZvcmNlIiB8fCAhIC1mICIkT1VUL3l0ZGxwL3l0LWRscC5weXoiIHx8ICIkKGNhdCAiJE9VVC95dGRscC92ZXJzaW9uIiAyPi9kZXYvbnVsbCkiICE9ICIkWVRETFBfVkVSIiBdXTsgdGhlbgogIGVjaG8gIuS4i+i9vSB5dC1kbHAgJFlURExQX1ZFUu+8iHppcGFwcO+8ieKApiIKICBjdXJsIC1mc1NMICIkWVRETFBfQkFTRS95dC1kbHAiIC1vICIkVE1QL3l0LWRscC5weXoiCiAgY3VybCAtZnNTTCAiJFlURExQX0JBU0UvU0hBMi0yNTZTVU1TIiAtbyAiJFRNUC9TSEEyLTI1NlNVTVMiCiAgd2FudD0iJChhd2sgJyQyPT0ieXQtZGxwIntwcmludCAkMX0nICIkVE1QL1NIQTItMjU2U1VNUyIpIgogIGdvdD0iJChzaGFzdW0gLWEgMjU2ICIkVE1QL3l0LWRscC5weXoiIHwgYXdrICd7cHJpbnQgJDF9JykiCiAgaWYgW1sgLXogIiR3YW50IiB8fCAiJGdvdCIgIT0gIiR3YW50IiBdXTsgdGhlbgogICAgZWNobyAieXQtZGxwIOagoemqjOWksei0pe+8iOacn+acmyAkd2FudO+8jOWunumZhSAkZ29077yJIiA+JjIKICAgIGV4aXQgMQogIGZpCiAgbWtkaXIgLXAgIiRPVVQveXRkbHAiCiAgY3AgIiRUTVAveXQtZGxwLnB5eiIgIiRPVVQveXRkbHAveXQtZGxwLnB5eiIKICBlY2hvICIkWVRETFBfVkVSIiA+ICIkT1VUL3l0ZGxwL3ZlcnNpb24iCiAgIyBDQSDor4HkuabljIXvvJppT1Mg5LiK55qEIENQeXRob24g5rKh5pyJ57O757uf6K+B5Lmm6Lev5b6E77yMc3NsIOimgemdoCBTU0xfQ0VSVF9GSUxFIOaMh+S4gOS4qu+8iGN1cmwuc2Ug55qEIE1vemlsbGEg5YyF77yM6ZqP5q+P5qyh6YeN5paw5LiL6L295pu05paw77yM5LiN6ZKJ54mI5pys77yJCiAgY3VybCAtZnNTTCAiaHR0cHM6Ly9jdXJsLnNlL2NhL2NhY2VydC5wZW0iIC1vICIkT1VUL3l0ZGxwL2NhY2VydC5wZW0iCiAgZWNobyAiICB5dC1kbHAucHl6IOWwseS9je+8iFNIQTI1NiDmoLjlr7npgJrov4fvvIkrIGNhY2VydC5wZW0iCmVsc2UKICBlY2hvICJ5dC1kbHAg5bey5ZyoICRPVVQveXRkbHDvvIzot7Pov4fvvIgtLWZvcmNlIOmHjeaWsOS4i++8iSIKZmkKCmVjaG8gIuWujOaIkO+8miIKZHUgLXNoICIkT1VUL3B5dGhvbiIgIiRPVVQveXRkbHAiIHwgc2VkICdzL14vICAvJwo=
+#!/usr/bin/env bash
+# iOS 完整版（M6，见 docs/IOS-FULL.md）要的两样东西，下载好放在 target/mobile/ 下（不入库）：
+#   target/mobile/python/Python.xcframework   BeeWare 的 CPython 3.13（PEP 730 官方 iOS 支持包；
+#                                              标准库在 xcframework/lib/python3.13，二进制模块在各 slice 的
+#                                              lib-<arch>/python3.13/lib-dynload，构建时由
+#                                              apps/ios/scripts/install-python-stdlib.sh 装进 App）
+#   target/mobile/ytdlp/yt-dlp.pyz            yt-dlp 官方 zipapp（纯 Python，进程里 import 用）
+#
+# 版本都钉死、都校验：
+#   - BeeWare 支持包：官方没给 SHA256，下面这个是 2026-11-28 第一次下载时算出来的，换版本要重新算。
+#   - yt-dlp：和桌面端同一个版本（scripts/fetch-sidecars.sh 的 YTDLP_VER），用官方 SHA2-256SUMS 核对。
+# iOS 不许 App 内更新代码：yt-dlp 不能像桌面端那样自动更新，升级靠改这里的版本号重新打包。
+#
+# 用法：scripts/mobile/fetch-python-ios.sh [--force]
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
+OUT="$ROOT/target/mobile"
+TMP="$(mktemp -d)"
+trap 'rm -rf "$TMP"' EXIT
+FORCE="${1:-}"
+
+PY_TAG="3.13-b14"
+PY_FILE="Python-3.13-iOS-support.b14.tar.gz"
+PY_URL="https://github.com/beeware/Python-Apple-support/releases/download/$PY_TAG/$PY_FILE"
+PY_SHA256="8b5cb76ef8d8a2946052479358eeec9d54b4496cb60920e175ec1489b5cf7963"
+
+YTDLP_VER="2026.10.26"
+YTDLP_BASE="https://github.com/yt-dlp/yt-dlp/releases/download/$YTDLP_VER"
+
+# ---------- CPython ----------
+if [[ "$FORCE" == "--force" || ! -d "$OUT/python/Python.xcframework/lib" ]]; then
+  echo "下载 BeeWare Python $PY_TAG …"
+  curl -fsSL "$PY_URL" -o "$TMP/$PY_FILE"
+  got="$(shasum -a 256 "$TMP/$PY_FILE" | awk '{print $1}')"
+  if [[ "$got" != "$PY_SHA256" ]]; then
+    echo "Python 支持包校验失败（期望 $PY_SHA256，实际 $got）" >&2
+    exit 1
+  fi
+  rm -rf "$OUT/python"
+  mkdir -p "$OUT/python"
+  tar --no-same-owner -xzf "$TMP/$PY_FILE" -C "$OUT/python"
+  echo "  Python.xcframework 就位（SHA256 核对通过）"
+else
+  echo "Python 已在 $OUT/python，跳过（--force 重新下）"
+fi
+
+# ---------- yt-dlp ----------
+if [[ "$FORCE" == "--force" || ! -f "$OUT/ytdlp/yt-dlp.pyz" || "$(cat "$OUT/ytdlp/version" 2>/dev/null)" != "$YTDLP_VER" ]]; then
+  echo "下载 yt-dlp $YTDLP_VER（zipapp）…"
+  curl -fsSL "$YTDLP_BASE/yt-dlp" -o "$TMP/yt-dlp.pyz"
+  curl -fsSL "$YTDLP_BASE/SHA2-256SUMS" -o "$TMP/SHA2-256SUMS"
+  want="$(awk '$2=="yt-dlp"{print $1}' "$TMP/SHA2-256SUMS")"
+  got="$(shasum -a 256 "$TMP/yt-dlp.pyz" | awk '{print $1}')"
+  if [[ -z "$want" || "$got" != "$want" ]]; then
+    echo "yt-dlp 校验失败（期望 $want，实际 $got）" >&2
+    exit 1
+  fi
+  mkdir -p "$OUT/ytdlp"
+  cp "$TMP/yt-dlp.pyz" "$OUT/ytdlp/yt-dlp.pyz"
+  echo "$YTDLP_VER" > "$OUT/ytdlp/version"
+  # CA 证书包：iOS 上的 CPython 没有系统证书路径，ssl 要靠 SSL_CERT_FILE 指一个（curl.se 的 Mozilla 包，随每次重新下载更新，不钉版本）
+  curl -fsSL "https://curl.se/ca/cacert.pem" -o "$OUT/ytdlp/cacert.pem"
+  echo "  yt-dlp.pyz 就位（SHA256 核对通过）+ cacert.pem"
+else
+  echo "yt-dlp 已在 $OUT/ytdlp，跳过（--force 重新下）"
+fi
+
+echo "完成："
+du -sh "$OUT/python" "$OUT/ytdlp" | sed 's/^/  /'
