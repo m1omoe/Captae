@@ -1,1 +1,507 @@
-Ly8hIENhcHRhZSDmiYvmnLrnq6/nmoQgUnVzdCDlsYLvvJrnlKggVW5pRkZJIOaKiiBjYXB0YWUtY29yZSDkuqTnu5kgU3dpZnTvvIhpT1PvvInlkowgS290bGlu77yIQW5kcm9pZO+8ieOAggovLyEKLy8hIOS4gOS4qiBgTW9iaWxlQ29yZWAg5a+56LGh566h5LiA5Liq5pWw5o2u55uu5b2V77yMQXBwIOWQr+WKqOaXtuW7uuS4gOS4quOAgeS4gOebtOeUqOedgO+8mgovLyEgLSDliJ3lp4vljJbvvJpgTW9iaWxlQ29yZTo6bmV3KEluaXRPcHRpb25zKWDvvJrmlbDmja7nm67lvZXjgIHkuIvovb3nm67lvZXjgIHlubPlj7DvvIhpT1Mg5LiK5p6254mIIC8gaU9TIOWujOaVtOeJiCAvIEFuZHJvaWTvvInjgIHor63oqIDjgIFBbmRyb2lkIOeahOWOn+eUn+W6k+ebruW9lQovLyEgLSDku7vliqHvvJpgYWRkYOOAgWBqb2JzYOOAgWBqb2Jg44CBYGpvYl9sb2dg44CBYGFjdGlvbmDvvIhgSm9iQWN0aW9uYCDlhajpg6jliqjkvZzvvInjgIFgc2V0X3ZhcmlhbnRg77yITTNVOCDpgInmuIXmmbDluqbvvInjgIFgY2hvb3NlX2VudHJpZXNg77yI5pKt5pS+5YiX6KGo6YCJ5p2h55uu77yJ44CBCi8vISAgIGBwYXVzZV9hbGxg44CBYHJlc3VtZV9hbGxgCi8vISAtIOivu+WPluS/oeaBr++8mmBwcm9iZSjpk77mjqUsIENhbmNlbFRva2VuKWDvvIhhc3luY++8m1VuaUZGSSDnmoQgYXN5bmMg5LiN6IO95LuOIFN3aWZ0IC8gS290bGluIOmCo+i+ueWPlua2iO+8jOaJgOS7peWPpue7meS4gOS4qiBgQ2FuY2VsVG9rZW5g77yM5Y+W5raI5pe26LCD5a6D55qEIGBjYW5jZWwoKWDvvIkKLy8hIC0g5LqL5Lu277yaYHNldF9saXN0ZW5lcihDb3JlTGlzdGVuZXIpYO+8muS7u+WKoeWPmOWMluOAgeenu+mZpOOAgeWujOaIkOOAgee0oOadkOW6k+WPmOWMluOAgeWPquaPkOekuuS4gOasoeeahOS6iwovLyEgLSDntKDmnZDlupPvvJpgbGlicmFyeWDvvIjnsbvlnovjgIHmkJzntKLjgIHliIbpobXvvInjgIFgYXNzZXRg44CBYGRlbGV0ZV9hc3NldGDjgIFgdGh1bWJuYWlsX3BhdGhgCi8vISAtIOiuvue9ru+8mmBzZXR0aW5nc2DjgIFgc2V0X3NldHRpbmdzYOOAgWBzZXRfbGFuZ3VhZ2Vg77ybYGluZm9g77yI54mI5pys44CB6K+t6KiA44CB6K+B5Lmm5qCh6aqM44CB5aSW6YOo56iL5bqP77yJCi8vISAtIOWksei0pe+8mmBNb2JpbGVFcnJvci5GYWlsZWQoZGV0YWlsKWDvvIxgZGV0YWlsYCDmmK/lkozmoYzpnaLnq6/lkIzkuIDlpZfnmoTplJnor6/noIHjgIHor7Tms5XjgIHmjInpkq7jgIHnvZHnq5nlkI0KLy8hCi8vISDlpJbpg6jnqIvluo/vvIh5dC1kbHDjgIFmZm1wZWfigKbigKbvvInmjInlubPlj7Dmib7vvJpBbmRyb2lkIOWcqOWOn+eUn+W6k+ebruW9lemHjOaJviBgbGliKi5zb2DvvIxpT1Mg5LiA5Liq6YO95rKh5pyJ77yIYHRvb2xzOjpSdW5uZXJg77yJ44CCCi8vISDmsqHmnIkgYXJpYTJjIOaXtuebtOmTvueUqCBSdXN0IOiHquW3seS4i++8iGVuZ2luZS9kaXJlY3QucnPvvInvvIzmsqHmnIkgZmZtcGVnIOaXtiBNM1U4IOeUqCBSdXN0IOWwgeijheaIkCBNUDTvvIhlbmdpbmUvcmVtdXgucnPvvInjgIIKLy8hIHRva2lvIOeahCBSdW50aW1lIOeUsei/memHjOaMgeacieOAguWbnuiwg+WcqCBSdXN0IOeahOWQjuWPsOe6v+eoi+S4iuiwg++8jOeVjOmdoumCo+i+ueiHquW3seWIh+WbnuS4u+e6v+eoi+OAggoKdW5pZmZpOjpzZXR1cF9zY2FmZm9sZGluZyEoKTsKCiNbY2ZnKHRhcmdldF9vcyA9ICJhbmRyb2lkIildCm1vZCBhbmRyb2lkOwptb2QgZW5naW5lOwptb2QgaW1wb3J0Owptb2QgcGFnZTsKbW9kIHJlbW90ZTsKbW9kIHR5cGVzOwptb2QgeXRkbHA7CgpwdWIgdXNlIGVuZ2luZTo6KjsKcHViIHVzZSBpbXBvcnQ6Oio7CnB1YiB1c2UgcmVtb3RlOjoqOwpwdWIgdXNlIHR5cGVzOjoqOwpwdWIgdXNlIHl0ZGxwOjoqOwoKdXNlIGNhcHRhZV9jb3JlOjpkZXRlY3Q6OntzZWxmLCBLaW5kfTsKdXNlIGNhcHRhZV9jb3JlOjplcnJvcnM7CnVzZSBjYXB0YWVfY29yZTo6dG9vbHM6OntBbmRyb2lkUnVubmVyLCBJblByb2Nlc3NSdW5uZXIsIFJ1bm5lcn07CnVzZSBjYXB0YWVfY29yZTo6e2kxOG4sIHRyLCBBZGRSZXF1ZXN0LCBDb3JlLCBFdmVudCwgT3B0aW9ucywgUGF0aHMsIFNldHRpbmdzfTsKdXNlIHNlcmRlOjp7RGVzZXJpYWxpemUsIFNlcmlhbGl6ZX07CnVzZSBzdGQ6OnBhdGg6OntQYXRoLCBQYXRoQnVmfTsKdXNlIHN0ZDo6c3luYzo6e0FyYywgTXV0ZXh9Owp1c2UgdG9raW9fdXRpbDo6c3luYzo6Q2FuY2VsbGF0aW9uVG9rZW47CgovLy8g6K6+572u6YeM5Y+q5pyJ5omL5py656uv55So55qE5Yeg6aG577yI5qC45b+D5bqT55qEIHNldHRpbmdzLmpzb24g5rKh5pyJ6L+Z5Lqb77yJ77yM5a2Y5Zyo5pWw5o2u55uu5b2V55qEIG1vYmlsZS5qc29uCiNbZGVyaXZlKERlYnVnLCBDbG9uZSwgU2VyaWFsaXplLCBEZXNlcmlhbGl6ZSldCiNbc2VyZGUoZGVmYXVsdCwgcmVuYW1lX2FsbCA9ICJjYW1lbENhc2UiKV0Kc3RydWN0IFByZWZzIHsKICAgIGRlZmF1bHRfcXVhbGl0eTogU3RyaW5nLAogICAgZGVmYXVsdF9mb3JtYXQ6IFN0cmluZywKfQoKaW1wbCBEZWZhdWx0IGZvciBQcmVmcyB7CiAgICBmbiBkZWZhdWx0KCkgLT4gU2VsZiB7CiAgICAgICAgLy8g5Y2P6K6u5YC877yM5LiN57+76K+R77yIZG9jcy9JMThOLm1kIDIuNO+8iQogICAgICAgIFByZWZzIHsgZGVmYXVsdF9xdWFsaXR5OiAi5pyA6auY5Y+v55SoIi5pbnRvKCksIGRlZmF1bHRfZm9ybWF0OiAiTVA0Ii5pbnRvKCkgfQogICAgfQp9CgovLy8g6K+75Y+W5L+h5oGv6L+Z57G76ZW/6LCD55So55qE5Y+W5raI5byA5YWz77yaU3dpZnQgLyBLb3RsaW4g5bu65LiA5Liq5Lyg6L+b5Y6777yM6KaB5Y+W5raI5pe26LCDIGBjYW5jZWwoKWAKI1tkZXJpdmUoRGVidWcsIERlZmF1bHQsIHVuaWZmaTo6T2JqZWN0KV0KcHViIHN0cnVjdCBDYW5jZWxUb2tlbiB7CiAgICB0b2tlbjogQ2FuY2VsbGF0aW9uVG9rZW4sCn0KCiNbdW5pZmZpOjpleHBvcnRdCmltcGwgQ2FuY2VsVG9rZW4gewogICAgI1t1bmlmZmk6OmNvbnN0cnVjdG9yXQogICAgcHViIGZuIG5ldygpIC0+IEFyYzxTZWxmPiB7CiAgICAgICAgQXJjOjpuZXcoQ2FuY2VsVG9rZW46OmRlZmF1bHQoKSkKICAgIH0KICAgIHB1YiBmbiBjYW5jZWwoJnNlbGYpIHsKICAgICAgICBzZWxmLnRva2VuLmNhbmNlbCgpOwogICAgfQogICAgcHViIGZuIGlzX2NhbmNlbGxlZCgmc2VsZikgLT4gYm9vbCB7CiAgICAgICAgc2VsZi50b2tlbi5pc19jYW5jZWxsZWQoKQogICAgfQp9CgovLy8g5LqL5Lu25Zue6LCD77yMU3dpZnQgLyBLb3RsaW4g5a6e546w5a6D44CC5ZyoIFJ1c3Qg55qE5ZCO5Y+w57q/56iL5LiK6LCD77yM5LiN6KaB5Zyo6YeM6Z2i5YGa6ICX5pe255qE5LqLCiNbdW5pZmZpOjpleHBvcnQod2l0aF9mb3JlaWduKV0KcHViIHRyYWl0IENvcmVMaXN0ZW5lcjogU2VuZCArIFN5bmMgewogICAgLy8vIOafkOS4quS7u+WKoeWPmOS6hu+8iOi/m+W6puOAgeeKtuaAge+8ieOAgui/m+W6puacgOWkmuavjyAyNTAg5q+r56eS5LiA5qyhCiAgICBmbiBvbl9qb2IoJnNlbGYsIGpvYjogTW9iaWxlSm9iKTsKICAgIC8vLyDku7vliqHooqvlj5bmtoggLyDnp7vpmaTkuoYKICAgIGZuIG9uX3JlbW92ZWQoJnNlbGYsIGlkOiB1NjQpOwogICAgLy8vIOS4i+WujOOAgei/m+S6hue0oOadkOW6kwogICAgZm4gb25fZmluaXNoZWQoJnNlbGYsIGlkOiB1NjQsIHRpdGxlOiBTdHJpbmcsIHBhdGg6IFN0cmluZywgYXNzZXRfaWQ6IE9wdGlvbjxpNjQ+KTsKICAgIC8vLyDntKDmnZDlupPlj5jkuobvvIjmlrDntKDmnZDjgIHliKDkuobntKDmnZDvvInvvIzph43mlrDmn6XkuIDmrKEKICAgIGZuIG9uX2xpYnJhcnkoJnNlbGYpOwogICAgLy8vIOWPquaPkOekuuS4gOasoeeahOS6i++8iOavlOWmguS4iuasoemAgOWHuuaXtui/mOWcqOW9leeahOebtOaSreW3sue7j+S/neWtmOWlveS6hu+8iQogICAgZm4gb25fbm90aWNlKCZzZWxmLCBrZXk6IFN0cmluZywgdGl0bGU6IFN0cmluZywgdGV4dDogU3RyaW5nKTsKICAgIC8vLyDlm57osIPlpKrmhaLjgIHkuK3pl7TnmoTkuovku7booqvmjKTmjonkuobvvJrph43mlrDosIMgYGpvYnMoKWAg5a+56b2QCiAgICBmbiBvbl9yZXN5bmMoJnNlbGYpOwp9CgojW2Rlcml2ZSh1bmlmZmk6Ok9iamVjdCldCnB1YiBzdHJ1Y3QgTW9iaWxlQ29yZSB7CiAgICAvLyDlhYjkuKIgY29yZSDlho3kuKIgcnTvvIjlrZfmrrXmjInlo7DmmI7pobrluo/kuKLvvIkKICAgIGNvcmU6IENvcmUsCiAgICBwbGF0Zm9ybTogUGxhdGZvcm0sCiAgICBsaXN0ZW5lcjogTXV0ZXg8T3B0aW9uPHRva2lvOjp0YXNrOjpKb2luSGFuZGxlPCgpPj4+LAogICAgLy8vIGlPUyDlrozmlbTniYjnmoQgeXQtZGxwIOWuv+S4u++8iOi/m+eoi+WGhSBQeXRob27vvIzop4EgeXRkbHAucnPvvInvvJtBcHAg5ZCv5Yqo5pe257uPIGBzZXRfeXRkbHBfaG9zdGAg57uZCiAgICB5dGRscF9ob3N0OiBNdXRleDxPcHRpb248QXJjPGR5biBZdERscEhvc3Q+Pj4sCiAgICBydDogUnQsCn0KCi8vLyDmjIHmnIkgdG9raW8g55qEIFJ1bnRpbWXjgILpgaXmjqfnlLXohJHnmoTlkI7lj7Dku7vliqHvvIhyZW1vdGUv77yJ5Lmf5ou/552AIGBNb2JpbGVDb3JlYO+8jOacgOWQjuS4gOS4quW8leeUqOWPr+iDveWcqCBSdW50aW1lIOiHquW3seeahOe6v+eoi+S4iuaUvuaOie+8mgovLy8g6YKj5pe25LiN6IO954Wn5bi45LiiIFJ1bnRpbWXvvIh0b2tpbyDkvJogcGFuaWPvvInvvIzmlLnmiJAgYHNodXRkb3duX2JhY2tncm91bmRgCnN0cnVjdCBSdChPcHRpb248dG9raW86OnJ1bnRpbWU6OlJ1bnRpbWU+KTsKCmltcGwgc3RkOjpvcHM6OkRlcmVmIGZvciBSdCB7CiAgICB0eXBlIFRhcmdldCA9IHRva2lvOjpydW50aW1lOjpSdW50aW1lOwogICAgZm4gZGVyZWYoJnNlbGYpIC0+ICZ0b2tpbzo6cnVudGltZTo6UnVudGltZSB7CiAgICAgICAgc2VsZi4wLmFzX3JlZigpLmV4cGVjdCgiUnVudGltZSDlj6rlnKjkuKLmjonml7blj5botbAiKQogICAgfQp9CgppbXBsIERyb3AgZm9yIFJ0IHsKICAgIGZuIGRyb3AoJm11dCBzZWxmKSB7CiAgICAgICAgaWYgbGV0IFNvbWUocnQpID0gc2VsZi4wLnRha2UoKSB7CiAgICAgICAgICAgIGlmIHRva2lvOjpydW50aW1lOjpIYW5kbGU6OnRyeV9jdXJyZW50KCkuaXNfb2soKSB7CiAgICAgICAgICAgICAgICBydC5zaHV0ZG93bl9iYWNrZ3JvdW5kKCk7CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBkcm9wKHJ0KTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKLy8vIOiiq+S4ouaOieaXtue7k+adn+WQjuWPsOS7u+WKoe+8iFN3aWZ0IC8gS290bGluIOmCo+i+ueaUvuW8g+S6hiBhd2FpdCDml7bvvIzor7vlj5bkv6Hmga/kuZ/lgZzkuIvvvIkKc3RydWN0IEFib3J0T25Ecm9wPFQ+KHRva2lvOjp0YXNrOjpKb2luSGFuZGxlPFQ+KTsKCmltcGw8VD4gRHJvcCBmb3IgQWJvcnRPbkRyb3A8VD4gewogICAgZm4gZHJvcCgmbXV0IHNlbGYpIHsKICAgICAgICBzZWxmLjAuYWJvcnQoKTsKICAgIH0KfQoKZm4gY2FuY2VsbGVkKCkgLT4gTW9iaWxlRXJyb3IgewogICAgTW9iaWxlRXJyb3I6OkZhaWxlZCB7IGRldGFpbDogTW9iaWxlRmFpbHVyZTo6Y29kZWQoImNhbmNlbGxlZCIsIHRyISgi6K+75Y+W5L+h5oGv5bey5Y+W5raIIiksIE5vbmUpIH0KfQoKZm4gZmFpbChlOiBhbnlob3c6OkVycm9yLCB1cmw6ICZzdHIpIC0+IE1vYmlsZUVycm9yIHsKICAgIHR5cGVzOjp0b19tb2JpbGUoJmUsIHVybCkKfQoKaW1wbCBNb2JpbGVDb3JlIHsKICAgIGZuIHByZWZzX3BhdGgoJnNlbGYpIC0+IFBhdGhCdWYgewogICAgICAgIHNlbGYuY29yZS5wYXRocy5kYXRhLmpvaW4oIm1vYmlsZS5qc29uIikKICAgIH0KICAgIGZuIHByZWZzKCZzZWxmKSAtPiBQcmVmcyB7CiAgICAgICAgc3RkOjpmczo6cmVhZChzZWxmLnByZWZzX3BhdGgoKSkub2soKS5hbmRfdGhlbih8Ynwgc2VyZGVfanNvbjo6ZnJvbV9zbGljZSgmYikub2soKSkudW53cmFwX29yX2RlZmF1bHQoKQogICAgfQoKICAgIC8vLyDkuIrmnrbniYjnmoTop4Tnn6nvvJpZb3VUdWJlIOi/meexu+imgSB5dC1kbHAg55qE572R56uZ5Zyo55S16ISR5LiK5LiL77yb5Yir55qE572R6aG16KaB5YWI6K+75Y+W5L+h5oGv44CB5om+5Yiw6YeM6Z2i55qE5aqS5L2T5Zyw5Z2ACiAgICBmbiBzdG9yZV9ydWxlKCZzZWxmLCB1cmw6ICZzdHIpIC0+IFJlc3VsdDwoKSwgTW9iaWxlRXJyb3I+IHsKICAgICAgICBpZiBzZWxmLnBsYXRmb3JtICE9IFBsYXRmb3JtOjpJb3NTdG9yZSB8fCBkZXRlY3Q6OmRldGVjdCh1cmwpLmlzX25vbmVfb3IofGR8IGQua2luZCAhPSBLaW5kOjpQYWdlKSB7CiAgICAgICAgICAgIHJldHVybiBPaygoKSk7CiAgICAgICAgfQogICAgICAgIGlmIGxldCBTb21lKG5hbWUpID0gZGV0ZWN0Ojprbm93bl9zaXRlKHVybCkgewogICAgICAgICAgICBsZXQgc2l0ZSA9IGkxOG46OmR5bmFtaWMobmFtZSk7CiAgICAgICAgICAgIHJldHVybiBFcnIoZmFpbChlcnJvcnM6OmNvZGVkKCJ1bnN1cHBvcnRlZF9oZXJlIiwgdHIhKCJ7c2l0ZX3opoHlnKjnlLXohJHkuIrkuIvovb0iLCBzaXRlID0gc2l0ZSkpLCB1cmwpKTsKICAgICAgICB9CiAgICAgICAgRXJyKGZhaWwoZXJyb3JzOjpjb2RlZCgicHJvYmVfZmlyc3QiLCB0ciEoIui/meS4que9kemhteimgeWFiOivu+WPluS/oeaBr++8jOaJvuWIsOmHjOmdoueahOinhumikeWcsOWdgOWGjeS4i+i9vSIpKSwgdXJsKSkKICAgIH0KfQoKLy8vIOivu+WPluS/oeaBr++8iOWcqCBSdW50aW1lIOmHjOi3ke+8iQphc3luYyBmbiBwcm9iZV9pbm5lcihjb3JlOiBDb3JlLCBwbGF0Zm9ybTogUGxhdGZvcm0sIHVybDogU3RyaW5nLCB5dGRscF9ob3N0OiBPcHRpb248QXJjPGR5biBZdERscEhvc3Q+PikgLT4gUmVzdWx0PE1vYmlsZVByb2JlLCBNb2JpbGVFcnJvcj4gewogICAgbGV0IHVybCA9IGRldGVjdDo6Y2Fub25pY2FsKCZ1cmwpOwogICAgbGV0IGQgPSBkZXRlY3Q6OmRldGVjdCgmdXJsKS5va19vcl9lbHNlKHx8IGZhaWwoYW55aG93Ojphbnlob3chKHRyISgi6ZO+5o6l5aW95YOP5LiN5a6M5pW077yM5qOA5p+l5LiA5LiL5piv5LiN5piv5bCR5aSN5Yi25LqG5byA5aS055qEIGh0dHBzOi8vIikpLCAmdXJsKSk/OwogICAgLy8gaU9TIOWujOaVtOeJiOivu+e9kemhte+8muWuv+S4u+WcqOi/m+eoi+mHjOi3kSB5dC1kbHDvvIhNNu+8jOingSB5dGRscC5yc++8ieOAguWuv+S4u+eahCBwcm9iZSDmmK/lkIzmraXnmoTmhaLosIPnlKjvvIzmlL7ov5sgYmxvY2tpbmcg57q/56iL5rGgCiAgICBpZiBwbGF0Zm9ybSA9PSBQbGF0Zm9ybTo6SW9zRnVsbCAmJiBkLmtpbmQgPT0gS2luZDo6UGFnZSB7CiAgICAgICAgaWYgbGV0IFNvbWUoaG9zdCkgPSB5dGRscF9ob3N0IHsKICAgICAgICAgICAgbGV0IHUgPSB1cmwuY2xvbmUoKTsKICAgICAgICAgICAgbGV0IGpzb24gPSB0b2tpbzo6dGFzazo6c3Bhd25fYmxvY2tpbmcobW92ZSB8fCBob3N0LnByb2JlKHUpKS5hd2FpdC5tYXBfZXJyKHxlfCBmYWlsKGFueWhvdzo6YW55aG93ISgieXQtZGxwIHRhc2s6IHtlfSIpLCAmdXJsKSk/PzsKICAgICAgICAgICAgbGV0IGluZm8gPSBZdERscEluZm86OnBhcnNlKCZqc29uKT87CiAgICAgICAgICAgIGlmIGluZm8uZm9ybWF0cy5pc19lbXB0eSgpIHsKICAgICAgICAgICAgICAgIHJldHVybiBFcnIoZmFpbChhbnlob3c6OmFueWhvdyEodHIhKCLov5nkuKrop4bpopHmsqHmnInpn7Pop4bpopHlkIjkuIDnmoTmoLzlvI/vvIzmiYvmnLrkuIrov5jkuIvkuI3kuobvvIjliIblvIDnmoTpn7Pop4bpopHopoEgZmZtcGVnIOWQiOW5tu+8iSIpKSwgJnVybCkpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBPayhpbmZvLnRvX3Byb2JlKCZ1cmwpKTsKICAgICAgICB9CiAgICB9CiAgICBsZXQgdG9vbHMgPSBjb3JlLnRvb2xib3goKTsKICAgIGxldCBodHRwID0gY29yZS5odHRwKCk7CiAgICBsZXQgaGVhZGVycyA9IERlZmF1bHQ6OmRlZmF1bHQoKTsKICAgIGlmIHBsYXRmb3JtICE9IFBsYXRmb3JtOjpJb3NTdG9yZSB8fCBkLmtpbmQgIT0gS2luZDo6UGFnZSB7CiAgICAgICAgbGV0IHAgPSBjYXB0YWVfY29yZTo6cHJvYmU6OnByb2JlKCZ0b29scywgJmh0dHAsICZ1cmwsICZoZWFkZXJzKS5hd2FpdC5tYXBfZXJyKHxlfCBmYWlsKGUsICZ1cmwpKT87CiAgICAgICAgcmV0dXJuIE9rKHAuaW50bygpKTsKICAgIH0KICAgIC8vIOS4iuaetueJiOivu+e9kemhte+8muiupOW+l+eahCB5dC1kbHAg572R56uZ55u05o6l6K+044CM5Zyo55S16ISR5LiK5LiL44CN77yM5Yir55qE5om+572R6aG16YeM55u05o6l5YaZ552A55qE5aqS5L2T5Zyw5Z2ACiAgICBpZiBsZXQgU29tZShuYW1lKSA9IGRldGVjdDo6a25vd25fc2l0ZSgmdXJsKSB7CiAgICAgICAgbGV0IHNpdGUgPSBpMThuOjpkeW5hbWljKG5hbWUpOwogICAgICAgIHJldHVybiBFcnIoZmFpbChlcnJvcnM6OmNvZGVkKCJ1bnN1cHBvcnRlZF9oZXJlIiwgdHIhKCJ7c2l0ZX3opoHlnKjnlLXohJHkuIrkuIvovb0iLCBzaXRlID0gc2l0ZSkpLCAmdXJsKSk7CiAgICB9CiAgICBsZXQgZm91bmQgPSBwYWdlOjpzY2FuKCZodHRwLCAmdXJsKS5hd2FpdC5tYXBfZXJyKHxlfCBmYWlsKGUsICZ1cmwpKT87CiAgICBsZXQgU29tZShmaXJzdCkgPSBmb3VuZC5tZWRpYS5maXJzdCgpLmNsb25lZCgpIGVsc2UgewogICAgICAgIHJldHVybiBFcnIoZmFpbChlcnJvcnM6OmNvZGVkKCJ1bnN1cHBvcnRlZF9oZXJlIiwgdHIhKCLov5nkuKrnvZHpobXph4zmsqHmnInnm7TmjqXlhpnnnYDnmoTop4bpopHlnLDlnYDvvIzopoHlnKjnlLXohJHkuIrkuIvovb0iKSksICZ1cmwpKTsKICAgIH07CiAgICBsZXQgbXV0IGggPSBzdGQ6OmNvbGxlY3Rpb25zOjpCVHJlZU1hcDo6bmV3KCk7CiAgICBoLmluc2VydCgiUmVmZXJlciIudG9fc3RyaW5nKCksIHVybC5jbG9uZSgpKTsKICAgIGxldCBwID0gY2FwdGFlX2NvcmU6OnByb2JlOjpwcm9iZSgmdG9vbHMsICZodHRwLCAmZmlyc3QsICZoKS5hd2FpdC5tYXBfZXJyKHxlfCBmYWlsKGUsICZmaXJzdCkpPzsKICAgIGxldCBtdXQgcDogTW9iaWxlUHJvYmUgPSBwLmludG8oKTsKICAgIGlmIGZvdW5kLnRpdGxlLmlzX3NvbWUoKSB7CiAgICAgICAgcC50aXRsZSA9IGZvdW5kLnRpdGxlOwogICAgfQogICAgcC5raW5kID0gInBhZ2UiLmludG8oKTsKICAgIHAucmVzb2x2ZWRfdXJsID0gU29tZShmaXJzdCk7CiAgICBwLm1lZGlhX3VybHMgPSBmb3VuZC5tZWRpYTsKICAgIE9rKHApCn0KCiNbdW5pZmZpOjpleHBvcnRdCmltcGwgTW9iaWxlQ29yZSB7CiAgICAvLy8g5omT5byA5pWw5o2u55uu5b2V77yI5rKh5pyJ5bCx5bu677yJ44CC5oGi5aSN5LiK5qyh5rKh5LiL5a6M55qE5Lu75Yqh77yIQXBwIOiiq+ezu+e7n+e7k+adn+WQjuWGjeaJk+W8gO+8jOaOpeedgOS4i++8iQogICAgI1t1bmlmZmk6OmNvbnN0cnVjdG9yXQogICAgcHViIGZuIG5ldyhvOiBJbml0T3B0aW9ucykgLT4gUmVzdWx0PEFyYzxTZWxmPiwgTW9iaWxlRXJyb3I+IHsKICAgICAgICBsZXQgcnQgPSB0b2tpbzo6cnVudGltZTo6QnVpbGRlcjo6bmV3X211bHRpX3RocmVhZCgpLndvcmtlcl90aHJlYWRzKDIpLnRocmVhZF9uYW1lKCJjYXB0YWUiKS5lbmFibGVfYWxsKCkuYnVpbGQoKS5tYXBfZXJyKGFueWhvdzo6RXJyb3I6OmZyb20pPzsKICAgICAgICBsZXQgZGF0YSA9IFBhdGhCdWY6OmZyb20oJm8uZGF0YV9kaXIpOwogICAgICAgIGxldCBkbCA9IFBhdGhCdWY6OmZyb20oJm8uZG93bmxvYWRzX2Rpcik7CiAgICAgICAgLy8g5omL5py65LiK6KeG6aKR44CB5aOw6Z+z44CB5Zu+54mH5YWI5pS+5ZCM5LiA5Liq5LiL6L2955uu5b2V77yI5a2Y55u45YaMIC8g44CM5paH5Lu244CN5pivIEFwcCDpgqPovrnnmoTkuovvvIzop4EgUExBTiA1LjTjgIzkv53lrZjjgI3vvIkKICAgICAgICBsZXQgcGF0aHMgPSBQYXRocyB7IHdvcms6IGRhdGEuam9pbigid29yayIpLCB0aHVtYnM6IGRhdGEuam9pbigidGh1bWJzIiksIHNoYXJlczogZGF0YS5qb2luKCJzaGFyZXMiKSwgZGF0YSwgbW92aWVzOiBkbC5jbG9uZSgpLCBtdXNpYzogZGwuY2xvbmUoKSwgcGljdHVyZXM6IGRsIH07CiAgICAgICAgcGF0aHMuZW5zdXJlKCk/OwogICAgICAgIC8vIOivreiogOWGmei/m+iuvue9ru+8iOaguOW/g+W6k+aJk+W8gOaXtuOAgeaUueiuvue9ruaXtumDveaMieiuvue9rumHjOeahOivreiogOadpe+8ie+8m2lPUyDkuI3orrjlnKggQXBwIOmHjOabtOaWsOS7o+egge+8jOiHquWKqOabtOaWsOaBkuS4uuWFswogICAgICAgIGxldCBzcCA9IHBhdGhzLnNldHRpbmdzKCk7CiAgICAgICAgbGV0IG11dCBzID0gU2V0dGluZ3M6OmxvYWQoJnNwKTsKICAgICAgICBsZXQgZnJlc2ggPSAhc3AuZXhpc3RzKCk7CiAgICAgICAgbGV0IG11dCBjaGFuZ2VkID0gZnJlc2ggfHwgcy5sYW5ndWFnZSAhPSBvLmxhbmd1YWdlOwogICAgICAgIHMubGFuZ3VhZ2UgPSBvLmxhbmd1YWdlLmNsb25lKCk7CiAgICAgICAgaWYgby5wbGF0Zm9ybS5pb3MoKSAmJiBzLmF1dG9fdXBkYXRlIHsKICAgICAgICAgICAgcy5hdXRvX3VwZGF0ZSA9IGZhbHNlOwogICAgICAgICAgICBjaGFuZ2VkID0gdHJ1ZTsKICAgICAgICB9CiAgICAgICAgaWYgZnJlc2ggewogICAgICAgICAgICAvLyDmiYvmnLrkuIror7vkuI3liLDns7vnu5/ku6PnkIbvvIhzY3V0aWwg5Y+q5ZyoIG1hY09TIOS4iuacie+8ie+8jOm7mOiupOS4jeeUqOS7o+eQhu+8m0FuZHJvaWQg55qE6Ieq5Yqo5pu05pawIE0zIOaJjeaOpeS4iu+8jOWFiOWFs+edgAogICAgICAgICAgICBzLnByb3h5X21vZGUgPSAibm9uZSIuaW50bygpOwogICAgICAgICAgICBzLmF1dG9fdXBkYXRlID0gZmFsc2U7CiAgICAgICAgfQogICAgICAgIGlmIGNoYW5nZWQgewogICAgICAgICAgICBzLnNhdmUoJnNwKT87CiAgICAgICAgfQogICAgICAgIGxldCBydW5uZXI6IEFyYzxkeW4gUnVubmVyPiA9IG1hdGNoIG8ucGxhdGZvcm0gewogICAgICAgICAgICBQbGF0Zm9ybTo6QW5kcm9pZCA9PiBBcmM6Om5ldyhBbmRyb2lkUnVubmVyOjpuZXcoby5uYXRpdmVfbGliX2Rpci5jbG9uZSgpLnVud3JhcF9vcl9kZWZhdWx0KCkpKSwKICAgICAgICAgICAgUGxhdGZvcm06Oklvc1N0b3JlIHwgUGxhdGZvcm06Oklvc0Z1bGwgPT4gQXJjOjpuZXcoSW5Qcm9jZXNzUnVubmVyKSwKICAgICAgICB9OwogICAgICAgIGxldCBjb3JlID0gcnQuYmxvY2tfb24oQ29yZTo6b3Blbl93aXRoKE9wdGlvbnMgeyBwYXRocywgc2lkZWNhcl9kaXI6IE5vbmUsIHJlc3RvcmU6IHRydWUgfSwgcnVubmVyKSk/OwogICAgICAgIE9rKEFyYzo6bmV3KE1vYmlsZUNvcmUgeyBjb3JlLCBwbGF0Zm9ybTogby5wbGF0Zm9ybSwgbGlzdGVuZXI6IE11dGV4OjpuZXcoTm9uZSksIHl0ZGxwX2hvc3Q6IE11dGV4OjpuZXcoTm9uZSksIHJ0OiBSdChTb21lKHJ0KSkgfSkpCiAgICB9CgogICAgLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIOS7u+WKoQoKICAgIC8vLyDliqDkuIDkuKrkuIvovb3ku7vliqHjgILkuIrmnrbniYjkuI3mlLbopoEgeXQtZGxwIOeahOe9kemhte+8iGB1bnN1cHBvcnRlZF9oZXJlYO+8ie+8jOWIq+eahOe9kemhteimgeWFiCBgcHJvYmVgIOaLv+WIsCBgcmVzb2x2ZWRfdXJsYCDlho3liqDvvIhgcHJvYmVfZmlyc3Rg77yJCiAgICBwdWIgZm4gYWRkKCZzZWxmLCBvOiBBZGRPcHRpb25zKSAtPiBSZXN1bHQ8TW9iaWxlSm9iLCBNb2JpbGVFcnJvcj4gewogICAgICAgIGxldCBfZyA9IHNlbGYucnQuZW50ZXIoKTsKICAgICAgICBsZXQgdXJsID0gZGV0ZWN0OjpjYW5vbmljYWwoby51cmwudHJpbSgpKTsKICAgICAgICBzZWxmLnN0b3JlX3J1bGUoJnVybCk/OwogICAgICAgIGxldCBwcmVmcyA9IHNlbGYucHJlZnMoKTsKICAgICAgICBsZXQgcGFnZV9saW5rID0gZGV0ZWN0OjpkZXRlY3QoJnVybCkuaXNfc29tZV9hbmQofGR8IGQua2luZCA9PSBLaW5kOjpQYWdlKTsKICAgICAgICBsZXQgbXV0IGhlYWRlcnMgPSBzdGQ6OmNvbGxlY3Rpb25zOjpCVHJlZU1hcDo6bmV3KCk7CiAgICAgICAgaWYgbGV0IFNvbWUocCkgPSBvLnBhZ2VfdXJsLmFzX3JlZigpLmZpbHRlcih8cHwgIXAuaXNfZW1wdHkoKSkgewogICAgICAgICAgICBoZWFkZXJzLmluc2VydCgiUmVmZXJlciIudG9fc3RyaW5nKCksIHAuY2xvbmUoKSk7CiAgICAgICAgfQogICAgICAgIGxldCByZXEgPSBBZGRSZXF1ZXN0IHsKICAgICAgICAgICAgdXJsOiB1cmwuY2xvbmUoKSwKICAgICAgICAgICAgcXVhbGl0eTogby5xdWFsaXR5Lm9yX2Vsc2UofHwgcGFnZV9saW5rLnRoZW4ofHwgcHJlZnMuZGVmYXVsdF9xdWFsaXR5LmNsb25lKCkpKSwKICAgICAgICAgICAgZm9ybWF0OiBvLmZvcm1hdC5vcl9lbHNlKHx8IChwYWdlX2xpbmsgJiYgIW8uYXVkaW9fb25seSkudGhlbih8fCBwcmVmcy5kZWZhdWx0X2Zvcm1hdC5jbG9uZSgpKSksCiAgICAgICAgICAgIGF1ZGlvX29ubHk6IG8uYXVkaW9fb25seSwKICAgICAgICAgICAgcGFnZV91cmw6IG8ucGFnZV91cmwsCiAgICAgICAgICAgIHBhZ2VfdGl0bGU6IG8ucGFnZV90aXRsZSwKICAgICAgICAgICAgaGVhZGVycywKICAgICAgICAgICAgLy8g55So5oi35ZyoIEFwcCDph4zkurLmiYvngrnnmoTkuIvovb3vvJrlkozmoYzpnaLnq6/nlYzpnaLkuIrnspjotLTpk77mjqXkuIDmoLfvvIzkuI3mjpLpmJ8KICAgICAgICAgICAgb3JpZ2luOiBTb21lKCJ1aSIuaW50bygpKSwKICAgICAgICAgICAgLi5EZWZhdWx0OjpkZWZhdWx0KCkKICAgICAgICB9OwogICAgICAgIC8vIGlPUyDlrozmlbTniYjliqDnvZHpobXku7vliqHvvJrlhYjnu4/lrr/kuLvlnKjov5vnqIvph4zot5EgeXQtZGxwIOaMkeS4gOaho+mfs+inhumikeWQiOS4gOeahOebtOmTvu+8jAogICAgICAgIC8vIOWGjeaKiuS7u+WKoeaNouaIkOmCo+adoeebtOmTvu+8iOS4i+i9vei1sOaguOW/g+eahOebtOmTvuW8leaTju+8ie+8jOWOn+e9kemhteiusOaIkOadpea6kOOAgeW4puS4iiBSZWZlcmVyIOmYsuebl+mTvuOAggogICAgICAgIC8vIOeVjOmdouWFiCBwcm9iZSDlho0gYWRkIOaXtuS8oOeahOW3sue7j+aYr+ebtOmTvu+8iOS4jeaYr+e9kemhte+8ie+8jOS4jeS8mui1sOWIsOi/memHjOOAggogICAgICAgIGxldCBtdXQgcmVxID0gcmVxOwogICAgICAgIGlmIHNlbGYucGxhdGZvcm0gPT0gUGxhdGZvcm06Oklvc0Z1bGwgJiYgcGFnZV9saW5rIHsKICAgICAgICAgICAgaWYgbGV0IFNvbWUoaG9zdCkgPSBzZWxmLnl0ZGxwX2hvc3QubG9jaygpLnVud3JhcCgpLmNsb25lKCkgewogICAgICAgICAgICAgICAgbGV0IGpzb24gPSBob3N0LnByb2JlKHVybC5jbG9uZSgpKT87CiAgICAgICAgICAgICAgICBsZXQgaW5mbyA9IFl0RGxwSW5mbzo6cGFyc2UoJmpzb24pPzsKICAgICAgICAgICAgICAgIGxldCBmbXQgPSBpbmZvLnBpY2socmVxLnF1YWxpdHkuYXNfZGVyZWYoKSkub2tfb3JfZWxzZSh8fCB7CiAgICAgICAgICAgICAgICAgICAgZmFpbChhbnlob3c6OmFueWhvdyEodHIhKCLov5nkuKrop4bpopHmsqHmnInpn7Pop4bpopHlkIjkuIDnmoTmoLzlvI/vvIzmiYvmnLrkuIrov5jkuIvkuI3kuobvvIjliIblvIDnmoTpn7Pop4bpopHopoEgZmZtcGVnIOWQiOW5tu+8iSIpKSwgJnVybCkKICAgICAgICAgICAgICAgIH0pPzsKICAgICAgICAgICAgICAgIHJlcS5oZWFkZXJzLmVudHJ5KCJSZWZlcmVyIi50b19zdHJpbmcoKSkub3JfaW5zZXJ0X3dpdGgofHwgdXJsLmNsb25lKCkpOwogICAgICAgICAgICAgICAgaWYgcmVxLnBhZ2VfdXJsLmlzX25vbmUoKSB7CiAgICAgICAgICAgICAgICAgICAgcmVxLnBhZ2VfdXJsID0gU29tZSh1cmwuY2xvbmUoKSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiByZXEucGFnZV90aXRsZS5pc19ub25lKCkgewogICAgICAgICAgICAgICAgICAgIHJlcS5wYWdlX3RpdGxlID0gaW5mby50aXRsZS5jbG9uZSgpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcmVxLnVybCA9IGZtdC51cmwuY2xvbmUoKTsKICAgICAgICAgICAgICAgIHJlcS5xdWFsaXR5ID0gTm9uZTsKICAgICAgICAgICAgICAgIHJlcS5mb3JtYXQgPSBOb25lOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGxldCBqID0gc2VsZi5jb3JlLmFkZChyZXEpLm1hcF9lcnIofGV8IGZhaWwoZSwgJnVybCkpPzsKICAgICAgICBPayhNb2JpbGVKb2I6OmZyb20oJmopKQogICAgfQoKICAgIC8vLyDlhajpg6jku7vliqHvvIjmjIkgaWQg5o6S77yJCiAgICBwdWIgZm4gam9icygmc2VsZikgLT4gVmVjPE1vYmlsZUpvYj4gewogICAgICAgIGxldCBtdXQgdjogVmVjPE1vYmlsZUpvYj4gPSBzZWxmLmNvcmUuam9icygpLml0ZXIoKS5tYXAoTW9iaWxlSm9iOjpmcm9tKS5jb2xsZWN0KCk7CiAgICAgICAgdi5zb3J0X2J5X2tleSh8anwgai5pZCk7CiAgICAgICAgdgogICAgfQoKICAgIHB1YiBmbiBqb2IoJnNlbGYsIGlkOiB1NjQpIC0+IE9wdGlvbjxNb2JpbGVKb2I+IHsKICAgICAgICBzZWxmLmNvcmUuam9iKGlkKS5hc19yZWYoKS5tYXAoTW9iaWxlSm9iOjpmcm9tKQogICAgfQoKICAgIC8vLyDku7vliqHorrDlvZXvvIjku7vliqHor6bmg4Xph4znmoTjgIzkuIvovb3orrDlvZXjgI3vvIkKICAgIHB1YiBmbiBqb2JfbG9nKCZzZWxmLCBpZDogdTY0KSAtPiBWZWM8TW9iaWxlTG9nTGluZT4gewogICAgICAgIHNlbGYuY29yZS5qb2IoaWQpLm1hcCh8anwgai5sb2cuaXRlcigpLm1hcCh8bHwgTW9iaWxlTG9nTGluZSB7IGF0OiBsLjAsIHRleHQ6IGwuMS5jbG9uZSgpLCBsZXZlbDogbC4yLnRvX3N0cmluZygpIH0pLmNvbGxlY3QoKSkudW53cmFwX29yX2RlZmF1bHQoKQogICAgfQoKICAgIHB1YiBmbiBhY3Rpb24oJnNlbGYsIGlkOiB1NjQsIGFjdGlvbjogTW9iaWxlQWN0aW9uKSAtPiBSZXN1bHQ8KCksIE1vYmlsZUVycm9yPiB7CiAgICAgICAgbGV0IF9nID0gc2VsZi5ydC5lbnRlcigpOwogICAgICAgIHNlbGYuY29yZS5hY3QoaWQsIGFjdGlvbi5jb3JlKCkpLm1hcF9lcnIofGV8IGZhaWwoZSwgIiIpKQogICAgfQoKICAgIC8vLyBNM1U4IOetiemAiea4heaZsOW6puaXtumAieesrOWHoOS4qu+8iGBNb2JpbGVKb2IudmFyaWFudHNgIOeahOS4i+agh++8ieOAguWAkuiuoeaXtueFp+i1sO+8jOimgemprOS4iuW8gOWni+WGjeiwgyBgYWN0aW9uKFBpY2tHbylgCiAgICBwdWIgZm4gc2V0X3ZhcmlhbnQoJnNlbGYsIGlkOiB1NjQsIGluZGV4OiB1MzIpIC0+IFJlc3VsdDwoKSwgTW9iaWxlRXJyb3I+IHsKICAgICAgICBsZXQgX2cgPSBzZWxmLnJ0LmVudGVyKCk7CiAgICAgICAgc2VsZi5jb3JlLnNldF92YXJpYW50KGlkLCBpbmRleCBhcyB1c2l6ZSkubWFwX2Vycih8ZXwgZmFpbChlLCAiIikpCiAgICB9CgogICAgLy8vIOaSreaUvuWIl+ihqOmAieWlveadoeebru+8iGBNb2JpbGVFbnRyeS5pZGDvvInvvJrmr4/kuKrmnaHnm67kuIDkuKrmlrDku7vliqHvvIzov5Tlm57mlrDku7vliqEKICAgIHB1YiBmbiBjaG9vc2VfZW50cmllcygmc2VsZiwgaWQ6IHU2NCwgaWRzOiBWZWM8U3RyaW5nPikgLT4gUmVzdWx0PFZlYzxNb2JpbGVKb2I+LCBNb2JpbGVFcnJvcj4gewogICAgICAgIGxldCBfZyA9IHNlbGYucnQuZW50ZXIoKTsKICAgICAgICBPayhzZWxmLmNvcmUuY2hvb3NlKGlkLCAmaWRzKS5tYXBfZXJyKHxlfCBmYWlsKGUsICIiKSk/Lml0ZXIoKS5tYXAoTW9iaWxlSm9iOjpmcm9tKS5jb2xsZWN0KCkpCiAgICB9CgogICAgcHViIGZuIHBhdXNlX2FsbCgmc2VsZikgewogICAgICAgIGxldCBfZyA9IHNlbGYucnQuZW50ZXIoKTsKICAgICAgICBzZWxmLmNvcmUucGF1c2VfYWxsKCk7CiAgICB9CgogICAgcHViIGZuIHJlc3VtZV9hbGwoJnNlbGYpIHsKICAgICAgICBsZXQgX2cgPSBzZWxmLnJ0LmVudGVyKCk7CiAgICAgICAgc2VsZi5jb3JlLnJlc3VtZV9hbGwoKTsKICAgIH0KCiAgICAvLy8g6K+75Y+W5L+h5oGv77yI5qCH6aKY44CB5pe26ZW/44CB5bCB6Z2i44CB5riF5pmw5bqm5ZKM5aSn5bCP77yJ44CCYGNhbmNlbGAg5Y+W5raI5pe26ams5LiK6L+U5ZueIGBjYW5jZWxsZWRg77yM5q2j5Zyo6LeR55qE6K+75Y+W5LiA6LW35YGc5LiL44CCCiAgICAvLy8g5LiK5p6254mI6K+7572R6aG15pe25Y+q5om+572R6aG16YeM55u05o6l5YaZ552A55qE5aqS5L2T5Zyw5Z2A77yI57uT5p6c6YeM55qEIGByZXNvbHZlZF91cmxg77yJCiAgICBwdWIgYXN5bmMgZm4gcHJvYmUoJnNlbGYsIHVybDogU3RyaW5nLCBjYW5jZWw6IE9wdGlvbjxBcmM8Q2FuY2VsVG9rZW4+PikgLT4gUmVzdWx0PE1vYmlsZVByb2JlLCBNb2JpbGVFcnJvcj4gewogICAgICAgIGxldCB0b2tlbiA9IGNhbmNlbC5tYXAofGN8IGMudG9rZW4uY2xvbmUoKSkudW53cmFwX29yX2RlZmF1bHQoKTsKICAgICAgICBsZXQgKGNvcmUsIHBsYXRmb3JtKSA9IChzZWxmLmNvcmUuY2xvbmUoKSwgc2VsZi5wbGF0Zm9ybSk7CiAgICAgICAgbGV0IGhvc3QgPSBzZWxmLnl0ZGxwX2hvc3QubG9jaygpLnVud3JhcCgpLmNsb25lKCk7CiAgICAgICAgbGV0IG11dCB0YXNrID0gQWJvcnRPbkRyb3Aoc2VsZi5ydC5zcGF3bihhc3luYyBtb3ZlIHsKICAgICAgICAgICAgdG9raW86OnNlbGVjdCEgewogICAgICAgICAgICAgICAgYmlhc2VkOwogICAgICAgICAgICAgICAgXyA9IHRva2VuLmNhbmNlbGxlZCgpID0+IEVycihjYW5jZWxsZWQoKSksCiAgICAgICAgICAgICAgICByID0gcHJvYmVfaW5uZXIoY29yZSwgcGxhdGZvcm0sIHVybCwgaG9zdCkgPT4gciwKICAgICAgICAgICAgfQogICAgICAgIH0pKTsKICAgICAgICBtYXRjaCAoJm11dCB0YXNrLjApLmF3YWl0IHsKICAgICAgICAgICAgT2socikgPT4gciwKICAgICAgICAgICAgRXJyKGUpID0+IEVycihmYWlsKGFueWhvdzo6YW55aG93ISgicHJvYmUgdGFzazoge2V9IiksICIiKSksCiAgICAgICAgfQogICAgfQoKICAgIC8vIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSDkuovku7YKCiAgICAvLy8g57uZIGlPUyDlrozmlbTniYjorr7nva4geXQtZGxwIOWuv+S4u++8iOi/m+eoi+WGhSBQeXRob27vvIzop4EgeXRkbHAucnPvvInjgILkuIrmnrbniYjkuI3nlKjvvIzkuI3orr7ml7blrozmlbTniYjor7vnvZHpobXnhafml6fmiqUgYHRvb2xgCiAgICBwdWIgZm4gc2V0X3l0ZGxwX2hvc3QoJnNlbGYsIGhvc3Q6IEFyYzxkeW4gWXREbHBIb3N0PikgewogICAgICAgICpzZWxmLnl0ZGxwX2hvc3QubG9jaygpLnVud3JhcCgpID0gU29tZShob3N0KTsKICAgIH0KCiAgICAvLy8g6K6+572u5Zue6LCD77yI5YaN6K6+5LiA5qyh5Lya5o2i5o6J5LiK5LiA5Liq77yJCiAgICBwdWIgZm4gc2V0X2xpc3RlbmVyKCZzZWxmLCBsaXN0ZW5lcjogQXJjPGR5biBDb3JlTGlzdGVuZXI+KSB7CiAgICAgICAgbGV0IG11dCByeCA9IHNlbGYuY29yZS5zdWJzY3JpYmUoKTsKICAgICAgICBsZXQgdGFzayA9IHNlbGYucnQuc3Bhd24oYXN5bmMgbW92ZSB7CiAgICAgICAgICAgIHVzZSB0b2tpbzo6c3luYzo6YnJvYWRjYXN0OjplcnJvcjo6UmVjdkVycm9yOwogICAgICAgICAgICBsb29wIHsKICAgICAgICAgICAgICAgIG1hdGNoIHJ4LnJlY3YoKS5hd2FpdCB7CiAgICAgICAgICAgICAgICAgICAgT2soRXZlbnQ6OkpvYiB7IGpvYiB9KSA9PiBsaXN0ZW5lci5vbl9qb2IoTW9iaWxlSm9iOjpmcm9tKGpvYi5hc19yZWYoKSkpLAogICAgICAgICAgICAgICAgICAgIE9rKEV2ZW50OjpKb2JSZW1vdmVkIHsgaWQgfSkgPT4gbGlzdGVuZXIub25fcmVtb3ZlZChpZCksCiAgICAgICAgICAgICAgICAgICAgT2soRXZlbnQ6OkZpbmlzaGVkIHsgaWQsIHRpdGxlLCBwYXRoLCBhc3NldF9pZCB9KSA9PiBsaXN0ZW5lci5vbl9maW5pc2hlZChpZCwgdGl0bGUsIHBhdGguZGlzcGxheSgpLnRvX3N0cmluZygpLCBhc3NldF9pZCksCiAgICAgICAgICAgICAgICAgICAgT2soRXZlbnQ6OkxpYnJhcnkpID0+IGxpc3RlbmVyLm9uX2xpYnJhcnkoKSwKICAgICAgICAgICAgICAgICAgICBPayhFdmVudDo6Tm90aWNlIHsga2V5LCB0aXRsZSwgdGV4dCB9KSA9PiBsaXN0ZW5lci5vbl9ub3RpY2Uoa2V5LCB0aXRsZSwgdGV4dCksCiAgICAgICAgICAgICAgICAgICAgT2soXykgPT4ge30KICAgICAgICAgICAgICAgICAgICBFcnIoUmVjdkVycm9yOjpMYWdnZWQoXykpID0+IGxpc3RlbmVyLm9uX3Jlc3luYygpLAogICAgICAgICAgICAgICAgICAgIEVycihSZWN2RXJyb3I6OkNsb3NlZCkgPT4gYnJlYWssCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9KTsKICAgICAgICBpZiBsZXQgU29tZShvbGQpID0gc2VsZi5saXN0ZW5lci5sb2NrKCkudW53cmFwKCkucmVwbGFjZSh0YXNrKSB7CiAgICAgICAgICAgIG9sZC5hYm9ydCgpOwogICAgICAgIH0KICAgIH0KCiAgICAvLyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0g57Sg5p2Q5bqTCgogICAgLy8vIOafpee0oOadkOW6k++8iOaMieS4i+i9veaXtumXtOS7juaWsOWIsOaXp++8iQogICAgcHViIGZuIGxpYnJhcnkoJnNlbGYsIHE6IExpYnJhcnlRdWVyeSkgLT4gUmVzdWx0PExpYnJhcnlQYWdlLCBNb2JpbGVFcnJvcj4gewogICAgICAgIGxldCBxdWVyeSA9IGNhcHRhZV9jb3JlOjpsaWJyYXJ5OjpRdWVyeSB7CiAgICAgICAgICAgIGtpbmQ6IHEua2luZC5maWx0ZXIofGt8ICFrLmlzX2VtcHR5KCkgJiYgayAhPSAiYWxsIiksCiAgICAgICAgICAgIHE6IHEuc2VhcmNoLmZpbHRlcih8c3wgIXMudHJpbSgpLmlzX2VtcHR5KCkpLAogICAgICAgICAgICBsaW1pdDogKHEubGltaXQgPiAwKS50aGVuX3NvbWUocS5saW1pdCksCiAgICAgICAgICAgIG9mZnNldDogKHEub2Zmc2V0ID4gMCkudGhlbl9zb21lKHEub2Zmc2V0KSwKICAgICAgICAgICAgLi5EZWZhdWx0OjpkZWZhdWx0KCkKICAgICAgICB9OwogICAgICAgIGxldCAoaXRlbXMsIHRvdGFsKSA9IHNlbGYuY29yZS5saWIucXVlcnkoJnF1ZXJ5KT87CiAgICAgICAgT2soTGlicmFyeVBhZ2UgeyBpdGVtczogaXRlbXMuaXRlcigpLm1hcChNb2JpbGVBc3NldDo6ZnJvbSkuY29sbGVjdCgpLCB0b3RhbCB9KQogICAgfQoKICAgIHB1YiBmbiBhc3NldCgmc2VsZiwgaWQ6IGk2NCkgLT4gUmVzdWx0PE9wdGlvbjxNb2JpbGVBc3NldD4sIE1vYmlsZUVycm9yPiB7CiAgICAgICAgT2soc2VsZi5jb3JlLmxpYi5nZXQoaWQpPy5hc19yZWYoKS5tYXAoTW9iaWxlQXNzZXQ6OmZyb20pKQogICAgfQoKICAgIC8vLyDku47ntKDmnZDlupPph4zljrvmjonjgIJgZGVsZXRlX2ZpbGVg77ya5ZCM5pe25Yig5o6J5paH5Lu25ZKM57yp55Wl5Zu+77yI5bey57uP5a2Y6L+b55u45YaM55qE5LiN5Y+X5b2x5ZON77yJCiAgICBwdWIgZm4gZGVsZXRlX2Fzc2V0KCZzZWxmLCBpZDogaTY0LCBkZWxldGVfZmlsZTogYm9vbCkgLT4gUmVzdWx0PCgpLCBNb2JpbGVFcnJvcj4gewogICAgICAgIGxldCBhID0gc2VsZi5jb3JlLmxpYi5nZXQoaWQpPzsKICAgICAgICBzZWxmLmNvcmUubGliLnJlbW92ZShpZCk/OwogICAgICAgIGlmIGxldCBTb21lKGEpID0gYSB7CiAgICAgICAgICAgIGlmIGxldCBTb21lKHQpID0gJmEudGh1bWIgewogICAgICAgICAgICAgICAgbGV0IF8gPSBzdGQ6OmZzOjpyZW1vdmVfZmlsZSh0KTsKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiBkZWxldGVfZmlsZSB7CiAgICAgICAgICAgICAgICBpZiBsZXQgRXJyKGUpID0gc3RkOjpmczo6cmVtb3ZlX2ZpbGUoJmEucGF0aCkgewogICAgICAgICAgICAgICAgICAgIGlmIGUua2luZCgpICE9IHN0ZDo6aW86OkVycm9yS2luZDo6Tm90Rm91bmQgewogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gRXJyKGZhaWwoZS5pbnRvKCksICIiKSk7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHNlbGYuY29yZS5lbWl0X2xpYnJhcnkoKTsKICAgICAgICBPaygoKSkKICAgIH0KCiAgICAvLy8g57yp55Wl5Zu+5paH5Lu277yI6L+Y5Zyo55qE6K+d77yJCiAgICBwdWIgZm4gdGh1bWJuYWlsX3BhdGgoJnNlbGYsIGlkOiBpNjQpIC0+IE9wdGlvbjxTdHJpbmc+IHsKICAgICAgICBsZXQgYSA9IHNlbGYuY29yZS5saWIuZ2V0KGlkKS5vaygpLmZsYXR0ZW4oKT87CiAgICAgICAgYS50aHVtYi5maWx0ZXIofHR8IHQuaXNfZmlsZSgpKS5tYXAofHR8IHQuZGlzcGxheSgpLnRvX3N0cmluZygpKQogICAgfQoKICAgIC8vIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSDorr7nva4KCiAgICBwdWIgZm4gc2V0dGluZ3MoJnNlbGYpIC0+IE1vYmlsZVNldHRpbmdzIHsKICAgICAgICBsZXQgcyA9IHNlbGYuY29yZS5zZXR0aW5ncygpOwogICAgICAgIGxldCBwID0gc2VsZi5wcmVmcygpOwogICAgICAgIE1vYmlsZVNldHRpbmdzIHsKICAgICAgICAgICAgY29uY3VycmVuY3k6IHMuY29uY3VycmVuY3ksCiAgICAgICAgICAgIHBpY2tfc2Vjb25kczogcy5waWNrX3NlY29uZHMsCiAgICAgICAgICAgIHByb3h5X21vZGU6IHMucHJveHlfbW9kZSwKICAgICAgICAgICAgcHJveHlfdXJsOiBzLnByb3h5X3VybCwKICAgICAgICAgICAgYXV0b191cGRhdGU6IHMuYXV0b191cGRhdGUgJiYgIXNlbGYucGxhdGZvcm0uaW9zKCksCiAgICAgICAgICAgIGRlZmF1bHRfcXVhbGl0eTogcC5kZWZhdWx0X3F1YWxpdHksCiAgICAgICAgICAgIGRlZmF1bHRfZm9ybWF0OiBwLmRlZmF1bHRfZm9ybWF0LAogICAgICAgICAgICBsYW5ndWFnZTogcy5sYW5ndWFnZSwKICAgICAgICB9CiAgICB9CgogICAgLy8vIOaUueiuvue9ru+8iOWFqOmDqOWHoOmhueS4gOi1t+e7me+8jGBzZXR0aW5ncygpYCDmi7/liLDnmoTmlLnlrozlho3kvKDlm57mnaXvvInjgILotoXlh7rojIPlm7TnmoTlgLzmlLbliLDojIPlm7Tph4zvvIxpT1Mg5LiKIGBhdXRvX3VwZGF0ZWAg5oGS5Li6IGZhbHNlCiAgICBwdWIgZm4gc2V0X3NldHRpbmdzKCZzZWxmLCBzOiBNb2JpbGVTZXR0aW5ncykgLT4gUmVzdWx0PE1vYmlsZVNldHRpbmdzLCBNb2JpbGVFcnJvcj4gewogICAgICAgIGxldCBfZyA9IHNlbGYucnQuZW50ZXIoKTsKICAgICAgICBsZXQgbW9kZSA9IGlmIG1hdGNoZXMhKHMucHJveHlfbW9kZS5hc19zdHIoKSwgInN5c3RlbSIgfCAibm9uZSIgfCAibWFudWFsIikgeyBzLnByb3h5X21vZGUuY2xvbmUoKSB9IGVsc2UgeyAibm9uZSIuaW50bygpIH07CiAgICAgICAgbGV0IHBhdGNoID0gc2VyZGVfanNvbjo6anNvbiEoewogICAgICAgICAgICAiY29uY3VycmVuY3kiOiBzLmNvbmN1cnJlbmN5LmNsYW1wKDEsIDEwKSwKICAgICAgICAgICAgInBpY2tTZWNvbmRzIjogcy5waWNrX3NlY29uZHMuY2xhbXAoMSwgNjApLAogICAgICAgICAgICAicHJveHlNb2RlIjogbW9kZSwKICAgICAgICAgICAgInByb3h5VXJsIjogcy5wcm94eV91cmwudHJpbSgpLAogICAgICAgICAgICAiYXV0b1VwZGF0ZSI6IHMuYXV0b191cGRhdGUgJiYgIXNlbGYucGxhdGZvcm0uaW9zKCksCiAgICAgICAgICAgICJsYW5ndWFnZSI6IHMubGFuZ3VhZ2UsCiAgICAgICAgfSk7CiAgICAgICAgc2VsZi5jb3JlLnBhdGNoX3NldHRpbmdzKCZwYXRjaCk/OwogICAgICAgIGxldCBwID0gUHJlZnMgeyBkZWZhdWx0X3F1YWxpdHk6IHMuZGVmYXVsdF9xdWFsaXR5LCBkZWZhdWx0X2Zvcm1hdDogcy5kZWZhdWx0X2Zvcm1hdCB9OwogICAgICAgIHN0ZDo6ZnM6OndyaXRlKHNlbGYucHJlZnNfcGF0aCgpLCBzZXJkZV9qc29uOjp0b192ZWNfcHJldHR5KCZwKS5tYXBfZXJyKGFueWhvdzo6RXJyb3I6OmZyb20pPykubWFwX2Vycih8ZXwgZmFpbChlLmludG8oKSwgIiIpKT87CiAgICAgICAgT2soc2VsZi5zZXR0aW5ncygpKQogICAgfQoKICAgIC8vLyDmjaLnlYzpnaLor63oqIDvvIjnqbogPSDot5/pmo/ns7vnu5/vvInvvIzov5Tlm57lrp7pmYXnlKjnmoTor63oqIDku6PnoIHjgILkuYvlkI7nlJ/miJDnmoTor7Tms5XjgIHku7vliqHorrDlvZXnlKjmlrDor63oqIDvvIzlt7Lnu4/nlJ/miJDnmoTkuI3lj5gKICAgIHB1YiBmbiBzZXRfbGFuZ3VhZ2UoJnNlbGYsIGxhbmd1YWdlOiBTdHJpbmcpIC0+IFJlc3VsdDxTdHJpbmcsIE1vYmlsZUVycm9yPiB7CiAgICAgICAgbGV0IF9nID0gc2VsZi5ydC5lbnRlcigpOwogICAgICAgIHNlbGYuY29yZS5wYXRjaF9zZXR0aW5ncygmc2VyZGVfanNvbjo6anNvbiEoeyAibGFuZ3VhZ2UiOiBsYW5ndWFnZSB9KSk/OwogICAgICAgIE9rKGkxOG46OmN1cnJlbnQoKS5jb2RlKCkudG9fc3RyaW5nKCkpCiAgICB9CgogICAgcHViIGZuIGluZm8oJnNlbGYpIC0+IE1vYmlsZUluZm8gewogICAgICAgIE1vYmlsZUluZm8gewogICAgICAgICAgICB2ZXJzaW9uOiBlbnYhKCJDQVJHT19QS0dfVkVSU0lPTiIpLnRvX3N0cmluZygpLAogICAgICAgICAgICBwbGF0Zm9ybTogc2VsZi5wbGF0Zm9ybS5jb2RlKCkudG9fc3RyaW5nKCksCiAgICAgICAgICAgIGxhbmd1YWdlOiBpMThuOjpjdXJyZW50KCkuY29kZSgpLnRvX3N0cmluZygpLAogICAgICAgICAgICB0bHM6IGNhcHRhZV9jb3JlOjpuZXQ6OnRsc19raW5kKCkudG9fc3RyaW5nKCksCiAgICAgICAgICAgIHJ1bm5lcjogc2VsZi5jb3JlLnRvb2xib3goKS5ydW5uZXIua2luZCgpLnRvX3N0cmluZygpLAogICAgICAgIH0KICAgIH0KfQoKaW1wbCBNb2JpbGVDb3JlIHsKICAgIC8vLyDmlbDmja7nm67lvZXvvIjmtYvor5XjgIHlhpLng5/nqIvluo/nlKjvvIkKICAgIHB1YiBmbiBkYXRhX2Rpcigmc2VsZikgLT4gJlBhdGggewogICAgICAgICZzZWxmLmNvcmUucGF0aHMuZGF0YQogICAgfQp9CgppbXBsIERyb3AgZm9yIE1vYmlsZUNvcmUgewogICAgZm4gZHJvcCgmbXV0IHNlbGYpIHsKICAgICAgICBpZiBsZXQgU29tZSh0KSA9IHNlbGYubGlzdGVuZXIubG9jaygpLnVud3JhcCgpLnRha2UoKSB7CiAgICAgICAgICAgIHQuYWJvcnQoKTsKICAgICAgICB9CiAgICB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHM7Cg==
+//! Captae 手机端的 Rust 层：用 UniFFI 把 captae-core 交给 Swift（iOS）和 Kotlin（Android）。
+//!
+//! 一个 `MobileCore` 对象管一个数据目录，App 启动时建一个、一直用着：
+//! - 初始化：`MobileCore::new(InitOptions)`：数据目录、下载目录、平台（iOS 上架版 / iOS 完整版 / Android）、语言、Android 的原生库目录
+//! - 任务：`add`、`jobs`、`job`、`job_log`、`action`（`JobAction` 全部动作）、`set_variant`（M3U8 选清晰度）、`choose_entries`（播放列表选条目）、
+//!   `pause_all`、`resume_all`
+//! - 读取信息：`probe(链接, CancelToken)`（async；UniFFI 的 async 不能从 Swift / Kotlin 那边取消，所以另给一个 `CancelToken`，取消时调它的 `cancel()`）
+//! - 事件：`set_listener(CoreListener)`：任务变化、移除、完成、素材库变化、只提示一次的事
+//! - 素材库：`library`（类型、搜索、分页）、`asset`、`delete_asset`、`thumbnail_path`
+//! - 设置：`settings`、`set_settings`、`set_language`；`info`（版本、语言、证书校验、外部程序）
+//! - 失败：`MobileError.Failed(detail)`，`detail` 是和桌面端同一套的错误码、说法、按钮、网站名
+//!
+//! 外部程序（yt-dlp、ffmpeg……）按平台找：Android 在原生库目录里找 `lib*.so`，iOS 一个都没有（`tools::Runner`）。
+//! 没有 aria2c 时直链用 Rust 自己下（engine/direct.rs），没有 ffmpeg 时 M3U8 用 Rust 封装成 MP4（engine/remux.rs）。
+//! tokio 的 Runtime 由这里持有。回调在 Rust 的后台线程上调，界面那边自己切回主线程。
+
+uniffi::setup_scaffolding!();
+
+#[cfg(target_os = "android")]
+mod android;
+mod engine;
+mod import;
+mod page;
+mod remote;
+mod types;
+mod ytdlp;
+
+pub use engine::*;
+pub use import::*;
+pub use remote::*;
+pub use types::*;
+pub use ytdlp::*;
+
+use captae_core::detect::{self, Kind};
+use captae_core::errors;
+use captae_core::tools::{AndroidRunner, InProcessRunner, Runner};
+use captae_core::{i18n, tr, AddRequest, Core, Event, Options, Paths, Settings};
+use serde::{Deserialize, Serialize};
+use std::path::{Path, PathBuf};
+use std::sync::{Arc, Mutex};
+use tokio_util::sync::CancellationToken;
+
+/// 设置里只有手机端用的几项（核心库的 settings.json 没有这些），存在数据目录的 mobile.json
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(default, rename_all = "camelCase")]
+struct Prefs {
+    default_quality: String,
+    default_format: String,
+}
+
+impl Default for Prefs {
+    fn default() -> Self {
+        // 协议值，不翻译（docs/I18N.md 2.4）
+        Prefs { default_quality: "最高可用".into(), default_format: "MP4".into() }
+    }
+}
+
+/// 读取信息这类长调用的取消开关：Swift / Kotlin 建一个传进去，要取消时调 `cancel()`
+#[derive(Debug, Default, uniffi::Object)]
+pub struct CancelToken {
+    token: CancellationToken,
+}
+
+#[uniffi::export]
+impl CancelToken {
+    #[uniffi::constructor]
+    pub fn new() -> Arc<Self> {
+        Arc::new(CancelToken::default())
+    }
+    pub fn cancel(&self) {
+        self.token.cancel();
+    }
+    pub fn is_cancelled(&self) -> bool {
+        self.token.is_cancelled()
+    }
+}
+
+/// 事件回调，Swift / Kotlin 实现它。在 Rust 的后台线程上调，不要在里面做耗时的事
+#[uniffi::export(with_foreign)]
+pub trait CoreListener: Send + Sync {
+    /// 某个任务变了（进度、状态）。进度最多每 250 毫秒一次
+    fn on_job(&self, job: MobileJob);
+    /// 任务被取消 / 移除了
+    fn on_removed(&self, id: u64);
+    /// 下完、进了素材库
+    fn on_finished(&self, id: u64, title: String, path: String, asset_id: Option<i64>);
+    /// 素材库变了（新素材、删了素材），重新查一次
+    fn on_library(&self);
+    /// 只提示一次的事（比如上次退出时还在录的直播已经保存好了）
+    fn on_notice(&self, key: String, title: String, text: String);
+    /// 回调太慢、中间的事件被挤掉了：重新调 `jobs()` 对齐
+    fn on_resync(&self);
+}
+
+#[derive(uniffi::Object)]
+pub struct MobileCore {
+    // 先丢 core 再丢 rt（字段按声明顺序丢）
+    core: Core,
+    platform: Platform,
+    listener: Mutex<Option<tokio::task::JoinHandle<()>>>,
+    /// iOS 完整版的 yt-dlp 宿主（进程内 Python，见 ytdlp.rs）；App 启动时经 `set_ytdlp_host` 给
+    ytdlp_host: Mutex<Option<Arc<dyn YtDlpHost>>>,
+    rt: Rt,
+}
+
+/// 持有 tokio 的 Runtime。遥控电脑的后台任务（remote/）也拿着 `MobileCore`，最后一个引用可能在 Runtime 自己的线程上放掉：
+/// 那时不能照常丢 Runtime（tokio 会 panic），改成 `shutdown_background`
+struct Rt(Option<tokio::runtime::Runtime>);
+
+impl std::ops::Deref for Rt {
+    type Target = tokio::runtime::Runtime;
+    fn deref(&self) -> &tokio::runtime::Runtime {
+        self.0.as_ref().expect("Runtime 只在丢掉时取走")
+    }
+}
+
+impl Drop for Rt {
+    fn drop(&mut self) {
+        if let Some(rt) = self.0.take() {
+            if tokio::runtime::Handle::try_current().is_ok() {
+                rt.shutdown_background();
+            } else {
+                drop(rt);
+            }
+        }
+    }
+}
+
+/// 被丢掉时结束后台任务（Swift / Kotlin 那边放弃了 await 时，读取信息也停下）
+struct AbortOnDrop<T>(tokio::task::JoinHandle<T>);
+
+impl<T> Drop for AbortOnDrop<T> {
+    fn drop(&mut self) {
+        self.0.abort();
+    }
+}
+
+fn cancelled() -> MobileError {
+    MobileError::Failed { detail: MobileFailure::coded("cancelled", tr!("读取信息已取消"), None) }
+}
+
+fn fail(e: anyhow::Error, url: &str) -> MobileError {
+    types::to_mobile(&e, url)
+}
+
+impl MobileCore {
+    fn prefs_path(&self) -> PathBuf {
+        self.core.paths.data.join("mobile.json")
+    }
+    fn prefs(&self) -> Prefs {
+        std::fs::read(self.prefs_path()).ok().and_then(|b| serde_json::from_slice(&b).ok()).unwrap_or_default()
+    }
+
+    /// 上架版的规矩：YouTube 这类要 yt-dlp 的网站在电脑上下；别的网页要先读取信息、找到里面的媒体地址
+    fn store_rule(&self, url: &str) -> Result<(), MobileError> {
+        if self.platform != Platform::IosStore || detect::detect(url).is_none_or(|d| d.kind != Kind::Page) {
+            return Ok(());
+        }
+        if let Some(name) = detect::known_site(url) {
+            let site = i18n::dynamic(name);
+            return Err(fail(errors::coded("unsupported_here", tr!("{site}要在电脑上下载", site = site)), url));
+        }
+        Err(fail(errors::coded("probe_first", tr!("这个网页要先读取信息，找到里面的视频地址再下载")), url))
+    }
+}
+
+/// 读取信息（在 Runtime 里跑）
+async fn probe_inner(core: Core, platform: Platform, url: String, ytdlp_host: Option<Arc<dyn YtDlpHost>>) -> Result<MobileProbe, MobileError> {
+    let url = detect::canonical(&url);
+    let d = detect::detect(&url).ok_or_else(|| fail(anyhow::anyhow!(tr!("链接好像不完整，检查一下是不是少复制了开头的 https://")), &url))?;
+    // iOS 完整版读网页：宿主在进程里跑 yt-dlp（M6，见 ytdlp.rs）。宿主的 probe 是同步的慢调用，放进 blocking 线程池
+    if platform == Platform::IosFull && d.kind == Kind::Page {
+        if let Some(host) = ytdlp_host {
+            let u = url.clone();
+            let json = tokio::task::spawn_blocking(move || host.probe(u)).await.map_err(|e| fail(anyhow::anyhow!("yt-dlp task: {e}"), &url))??;
+            let info = YtDlpInfo::parse(&json)?;
+            if info.formats.is_empty() {
+                return Err(fail(anyhow::anyhow!(tr!("这个视频没有音视频合一的格式，手机上还下不了（分开的音视频要 ffmpeg 合并）")), &url));
+            }
+            return Ok(info.to_probe(&url));
+        }
+    }
+    let tools = core.toolbox();
+    let http = core.http();
+    let headers = Default::default();
+    if platform != Platform::IosStore || d.kind != Kind::Page {
+        let p = captae_core::probe::probe(&tools, &http, &url, &headers).await.map_err(|e| fail(e, &url))?;
+        return Ok(p.into());
+    }
+    // 上架版读网页：认得的 yt-dlp 网站直接说「在电脑上下」，别的找网页里直接写着的媒体地址
+    if let Some(name) = detect::known_site(&url) {
+        let site = i18n::dynamic(name);
+        return Err(fail(errors::coded("unsupported_here", tr!("{site}要在电脑上下载", site = site)), &url));
+    }
+    let found = page::scan(&http, &url).await.map_err(|e| fail(e, &url))?;
+    let Some(first) = found.media.first().cloned() else {
+        return Err(fail(errors::coded("unsupported_here", tr!("这个网页里没有直接写着的视频地址，要在电脑上下载")), &url));
+    };
+    let mut h = std::collections::BTreeMap::new();
+    h.insert("Referer".to_string(), url.clone());
+    let p = captae_core::probe::probe(&tools, &http, &first, &h).await.map_err(|e| fail(e, &first))?;
+    let mut p: MobileProbe = p.into();
+    if found.title.is_some() {
+        p.title = found.title;
+    }
+    p.kind = "page".into();
+    p.resolved_url = Some(first);
+    p.media_urls = found.media;
+    Ok(p)
+}
+
+#[uniffi::export]
+impl MobileCore {
+    /// 打开数据目录（没有就建）。恢复上次没下完的任务（App 被系统结束后再打开，接着下）
+    #[uniffi::constructor]
+    pub fn new(o: InitOptions) -> Result<Arc<Self>, MobileError> {
+        let rt = tokio::runtime::Builder::new_multi_thread().worker_threads(2).thread_name("captae").enable_all().build().map_err(anyhow::Error::from)?;
+        let data = PathBuf::from(&o.data_dir);
+        let dl = PathBuf::from(&o.downloads_dir);
+        // 手机上视频、声音、图片先放同一个下载目录（存相册 / 「文件」是 App 那边的事，见 PLAN 5.4「保存」）
+        let paths = Paths { work: data.join("work"), thumbs: data.join("thumbs"), shares: data.join("shares"), data, movies: dl.clone(), music: dl.clone(), pictures: dl };
+        paths.ensure()?;
+        // 语言写进设置（核心库打开时、改设置时都按设置里的语言来）；iOS 不许在 App 里更新代码，自动更新恒为关
+        let sp = paths.settings();
+        let mut s = Settings::load(&sp);
+        let fresh = !sp.exists();
+        let mut changed = fresh || s.language != o.language;
+        s.language = o.language.clone();
+        if o.platform.ios() && s.auto_update {
+            s.auto_update = false;
+            changed = true;
+        }
+        if fresh {
+            // 手机上读不到系统代理（scutil 只在 macOS 上有），默认不用代理；Android 的自动更新 M3 才接上，先关着
+            s.proxy_mode = "none".into();
+            s.auto_update = false;
+        }
+        if changed {
+            s.save(&sp)?;
+        }
+        let runner: Arc<dyn Runner> = match o.platform {
+            Platform::Android => Arc::new(AndroidRunner::new(o.native_lib_dir.clone().unwrap_or_default())),
+            Platform::IosStore | Platform::IosFull => Arc::new(InProcessRunner),
+        };
+        let core = rt.block_on(Core::open_with(Options { paths, sidecar_dir: None, restore: true }, runner))?;
+        Ok(Arc::new(MobileCore { core, platform: o.platform, listener: Mutex::new(None), ytdlp_host: Mutex::new(None), rt: Rt(Some(rt)) }))
+    }
+
+    // ------------------------------------------------------------------ 任务
+
+    /// 加一个下载任务。上架版不收要 yt-dlp 的网页（`unsupported_here`），别的网页要先 `probe` 拿到 `resolved_url` 再加（`probe_first`）
+    pub fn add(&self, o: AddOptions) -> Result<MobileJob, MobileError> {
+        let _g = self.rt.enter();
+        let url = detect::canonical(o.url.trim());
+        self.store_rule(&url)?;
+        let prefs = self.prefs();
+        let page_link = detect::detect(&url).is_some_and(|d| d.kind == Kind::Page);
+        let mut headers = std::collections::BTreeMap::new();
+        if let Some(p) = o.page_url.as_ref().filter(|p| !p.is_empty()) {
+            headers.insert("Referer".to_string(), p.clone());
+        }
+        let req = AddRequest {
+            url: url.clone(),
+            quality: o.quality.or_else(|| page_link.then(|| prefs.default_quality.clone())),
+            format: o.format.or_else(|| (page_link && !o.audio_only).then(|| prefs.default_format.clone())),
+            audio_only: o.audio_only,
+            page_url: o.page_url,
+            page_title: o.page_title,
+            headers,
+            // 用户在 App 里亲手点的下载：和桌面端界面上粘贴链接一样，不排队
+            origin: Some("ui".into()),
+            ..Default::default()
+        };
+        // iOS 完整版加网页任务：先经宿主在进程里跑 yt-dlp 挑一档音视频合一的直链，
+        // 再把任务换成那条直链（下载走核心的直链引擎），原网页记成来源、带上 Referer 防盗链。
+        // 界面先 probe 再 add 时传的已经是直链（不是网页），不会走到这里。
+        let mut req = req;
+        if self.platform == Platform::IosFull && page_link {
+            if let Some(host) = self.ytdlp_host.lock().unwrap().clone() {
+                let json = host.probe(url.clone())?;
+                let info = YtDlpInfo::parse(&json)?;
+                let fmt = info.pick(req.quality.as_deref()).ok_or_else(|| {
+                    fail(anyhow::anyhow!(tr!("这个视频没有音视频合一的格式，手机上还下不了（分开的音视频要 ffmpeg 合并）")), &url)
+                })?;
+                req.headers.entry("Referer".to_string()).or_insert_with(|| url.clone());
+                if req.page_url.is_none() {
+                    req.page_url = Some(url.clone());
+                }
+                if req.page_title.is_none() {
+                    req.page_title = info.title.clone();
+                }
+                req.url = fmt.url.clone();
+                req.quality = None;
+                req.format = None;
+            }
+        }
+        let j = self.core.add(req).map_err(|e| fail(e, &url))?;
+        Ok(MobileJob::from(&j))
+    }
+
+    /// 全部任务（按 id 排）
+    pub fn jobs(&self) -> Vec<MobileJob> {
+        let mut v: Vec<MobileJob> = self.core.jobs().iter().map(MobileJob::from).collect();
+        v.sort_by_key(|j| j.id);
+        v
+    }
+
+    pub fn job(&self, id: u64) -> Option<MobileJob> {
+        self.core.job(id).as_ref().map(MobileJob::from)
+    }
+
+    /// 任务记录（任务详情里的「下载记录」）
+    pub fn job_log(&self, id: u64) -> Vec<MobileLogLine> {
+        self.core.job(id).map(|j| j.log.iter().map(|l| MobileLogLine { at: l.0, text: l.1.clone(), level: l.2.to_string() }).collect()).unwrap_or_default()
+    }
+
+    pub fn action(&self, id: u64, action: MobileAction) -> Result<(), MobileError> {
+        let _g = self.rt.enter();
+        self.core.act(id, action.core()).map_err(|e| fail(e, ""))
+    }
+
+    /// M3U8 等选清晰度时选第几个（`MobileJob.variants` 的下标）。倒计时照走，要马上开始再调 `action(PickGo)`
+    pub fn set_variant(&self, id: u64, index: u32) -> Result<(), MobileError> {
+        let _g = self.rt.enter();
+        self.core.set_variant(id, index as usize).map_err(|e| fail(e, ""))
+    }
+
+    /// 播放列表选好条目（`MobileEntry.id`）：每个条目一个新任务，返回新任务
+    pub fn choose_entries(&self, id: u64, ids: Vec<String>) -> Result<Vec<MobileJob>, MobileError> {
+        let _g = self.rt.enter();
+        Ok(self.core.choose(id, &ids).map_err(|e| fail(e, ""))?.iter().map(MobileJob::from).collect())
+    }
+
+    pub fn pause_all(&self) {
+        let _g = self.rt.enter();
+        self.core.pause_all();
+    }
+
+    pub fn resume_all(&self) {
+        let _g = self.rt.enter();
+        self.core.resume_all();
+    }
+
+    /// 读取信息（标题、时长、封面、清晰度和大小）。`cancel` 取消时马上返回 `cancelled`，正在跑的读取一起停下。
+    /// 上架版读网页时只找网页里直接写着的媒体地址（结果里的 `resolved_url`）
+    pub async fn probe(&self, url: String, cancel: Option<Arc<CancelToken>>) -> Result<MobileProbe, MobileError> {
+        let token = cancel.map(|c| c.token.clone()).unwrap_or_default();
+        let (core, platform) = (self.core.clone(), self.platform);
+        let host = self.ytdlp_host.lock().unwrap().clone();
+        let mut task = AbortOnDrop(self.rt.spawn(async move {
+            tokio::select! {
+                biased;
+                _ = token.cancelled() => Err(cancelled()),
+                r = probe_inner(core, platform, url, host) => r,
+            }
+        }));
+        match (&mut task.0).await {
+            Ok(r) => r,
+            Err(e) => Err(fail(anyhow::anyhow!("probe task: {e}"), "")),
+        }
+    }
+
+    // ------------------------------------------------------------------ 事件
+
+    /// 给 iOS 完整版设置 yt-dlp 宿主（进程内 Python，见 ytdlp.rs）。上架版不用，不设时完整版读网页照旧报 `tool`
+    pub fn set_ytdlp_host(&self, host: Arc<dyn YtDlpHost>) {
+        *self.ytdlp_host.lock().unwrap() = Some(host);
+    }
+
+    /// 设置回调（再设一次会换掉上一个）
+    pub fn set_listener(&self, listener: Arc<dyn CoreListener>) {
+        let mut rx = self.core.subscribe();
+        let task = self.rt.spawn(async move {
+            use tokio::sync::broadcast::error::RecvError;
+            loop {
+                match rx.recv().await {
+                    Ok(Event::Job { job }) => listener.on_job(MobileJob::from(job.as_ref())),
+                    Ok(Event::JobRemoved { id }) => listener.on_removed(id),
+                    Ok(Event::Finished { id, title, path, asset_id }) => listener.on_finished(id, title, path.display().to_string(), asset_id),
+                    Ok(Event::Library) => listener.on_library(),
+                    Ok(Event::Notice { key, title, text }) => listener.on_notice(key, title, text),
+                    Ok(_) => {}
+                    Err(RecvError::Lagged(_)) => listener.on_resync(),
+                    Err(RecvError::Closed) => break,
+                }
+            }
+        });
+        if let Some(old) = self.listener.lock().unwrap().replace(task) {
+            old.abort();
+        }
+    }
+
+    // ------------------------------------------------------------------ 素材库
+
+    /// 查素材库（按下载时间从新到旧）
+    pub fn library(&self, q: LibraryQuery) -> Result<LibraryPage, MobileError> {
+        let query = captae_core::library::Query {
+            kind: q.kind.filter(|k| !k.is_empty() && k != "all"),
+            q: q.search.filter(|s| !s.trim().is_empty()),
+            limit: (q.limit > 0).then_some(q.limit),
+            offset: (q.offset > 0).then_some(q.offset),
+            ..Default::default()
+        };
+        let (items, total) = self.core.lib.query(&query)?;
+        Ok(LibraryPage { items: items.iter().map(MobileAsset::from).collect(), total })
+    }
+
+    pub fn asset(&self, id: i64) -> Result<Option<MobileAsset>, MobileError> {
+        Ok(self.core.lib.get(id)?.as_ref().map(MobileAsset::from))
+    }
+
+    /// 从素材库里去掉。`delete_file`：同时删掉文件和缩略图（已经存进相册的不受影响）
+    pub fn delete_asset(&self, id: i64, delete_file: bool) -> Result<(), MobileError> {
+        let a = self.core.lib.get(id)?;
+        self.core.lib.remove(id)?;
+        if let Some(a) = a {
+            if let Some(t) = &a.thumb {
+                let _ = std::fs::remove_file(t);
+            }
+            if delete_file {
+                if let Err(e) = std::fs::remove_file(&a.path) {
+                    if e.kind() != std::io::ErrorKind::NotFound {
+                        return Err(fail(e.into(), ""));
+                    }
+                }
+            }
+        }
+        self.core.emit_library();
+        Ok(())
+    }
+
+    /// 缩略图文件（还在的话）
+    pub fn thumbnail_path(&self, id: i64) -> Option<String> {
+        let a = self.core.lib.get(id).ok().flatten()?;
+        a.thumb.filter(|t| t.is_file()).map(|t| t.display().to_string())
+    }
+
+    // ------------------------------------------------------------------ 设置
+
+    pub fn settings(&self) -> MobileSettings {
+        let s = self.core.settings();
+        let p = self.prefs();
+        MobileSettings {
+            concurrency: s.concurrency,
+            pick_seconds: s.pick_seconds,
+            proxy_mode: s.proxy_mode,
+            proxy_url: s.proxy_url,
+            auto_update: s.auto_update && !self.platform.ios(),
+            default_quality: p.default_quality,
+            default_format: p.default_format,
+            language: s.language,
+        }
+    }
+
+    /// 改设置（全部几项一起给，`settings()` 拿到的改完再传回来）。超出范围的值收到范围里，iOS 上 `auto_update` 恒为 false
+    pub fn set_settings(&self, s: MobileSettings) -> Result<MobileSettings, MobileError> {
+        let _g = self.rt.enter();
+        let mode = if matches!(s.proxy_mode.as_str(), "system" | "none" | "manual") { s.proxy_mode.clone() } else { "none".into() };
+        let patch = serde_json::json!({
+            "concurrency": s.concurrency.clamp(1, 10),
+            "pickSeconds": s.pick_seconds.clamp(1, 60),
+            "proxyMode": mode,
+            "proxyUrl": s.proxy_url.trim(),
+            "autoUpdate": s.auto_update && !self.platform.ios(),
+            "language": s.language,
+        });
+        self.core.patch_settings(&patch)?;
+        let p = Prefs { default_quality: s.default_quality, default_format: s.default_format };
+        std::fs::write(self.prefs_path(), serde_json::to_vec_pretty(&p).map_err(anyhow::Error::from)?).map_err(|e| fail(e.into(), ""))?;
+        Ok(self.settings())
+    }
+
+    /// 换界面语言（空 = 跟随系统），返回实际用的语言代码。之后生成的说法、任务记录用新语言，已经生成的不变
+    pub fn set_language(&self, language: String) -> Result<String, MobileError> {
+        let _g = self.rt.enter();
+        self.core.patch_settings(&serde_json::json!({ "language": language }))?;
+        Ok(i18n::current().code().to_string())
+    }
+
+    pub fn info(&self) -> MobileInfo {
+        MobileInfo {
+            version: env!("CARGO_PKG_VERSION").to_string(),
+            platform: self.platform.code().to_string(),
+            language: i18n::current().code().to_string(),
+            tls: captae_core::net::tls_kind().to_string(),
+            runner: self.core.toolbox().runner.kind().to_string(),
+        }
+    }
+}
+
+impl MobileCore {
+    /// 数据目录（测试、冒烟程序用）
+    pub fn data_dir(&self) -> &Path {
+        &self.core.paths.data
+    }
+}
+
+impl Drop for MobileCore {
+    fn drop(&mut self) {
+        if let Some(t) = self.listener.lock().unwrap().take() {
+            t.abort();
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests;
