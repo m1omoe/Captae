@@ -77,9 +77,11 @@
         throw Self.fail(String(localized: "yt-dlp 桥里没有 probe：\(Self.pythonError())"))
       }
       defer { Py_DecRef(fn) }
-      guard let args = PyTuple_Pack(1, PyUnicode_FromString(url)) else {
+      // PyTuple_Pack 是 C 的可变参数函数，Swift 调不了，用 PyTuple_New + SetItem（后者接管引用）
+      guard let args = PyTuple_New(1), let arg = PyUnicode_FromString(url) else {
         throw Self.fail(Self.pythonError())
       }
+      PyTuple_SetItem(args, 0, arg)
       defer { Py_DecRef(args) }
       guard let result = PyObject_CallObject(fn, args) else {
         // yt-dlp 自己的报错（要登录、地区限制、视频删除……）原文带回去给界面
