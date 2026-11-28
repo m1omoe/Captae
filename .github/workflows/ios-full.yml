@@ -37,10 +37,12 @@ jobs:
       - name: 编模拟器版（完整版，验 Swift / Python 桥能过编译）
         working-directory: apps/ios
         run: |
+          # ONLY_ACTIVE_ARCH=YES：只编 arm64。Rust 核心的模拟器 slice 只有 arm64
+          # （aarch64-apple-ios-sim），generic 目标默认连 x86_64 一起编会链接失败
           xcodebuild -project Captae.xcodeproj -scheme Captae \
             -destination 'generic/platform=iOS Simulator' \
             -derivedDataPath ../../target/ios-dd \
-            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_ALLOWED=NO ONLY_ACTIVE_ARCH=YES \
             SWIFT_ACTIVE_COMPILATION_CONDITIONS="DEBUG CAPTAE_FULL" \
             build
 
