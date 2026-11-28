@@ -20,11 +20,11 @@ XCFRAMEWORK="$ROOT/target/mobile/python/Python.xcframework"
 YTDLP_PYZ="$ROOT/target/mobile/ytdlp/yt-dlp.pyz"
 
 if [ ! -d "$XCFRAMEWORK" ]; then
-  echo "error: 找不到 $XCFRAMEWORK，先在仓库根目录运行 scripts/mobile/fetch-python-ios.sh" >&2
+  echo "error: 找不到 ${XCFRAMEWORK}，先在仓库根目录运行 scripts/mobile/fetch-python-ios.sh" >&2
   exit 1
 fi
 if [ ! -f "$YTDLP_PYZ" ]; then
-  echo "error: 找不到 $YTDLP_PYZ，先在仓库根目录运行 scripts/mobile/fetch-python-ios.sh" >&2
+  echo "error: 找不到 ${YTDLP_PYZ}，先在仓库根目录运行 scripts/mobile/fetch-python-ios.sh" >&2
   exit 1
 fi
 
