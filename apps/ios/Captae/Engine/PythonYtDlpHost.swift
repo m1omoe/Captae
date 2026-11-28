@@ -17,8 +17,10 @@
   /// 解释器整个 App 生命周期只启动一次（CPython 不支持反复初始化）。
   final class PythonYtDlpHost: YtDlpHost {
     private let queue = DispatchQueue(label: "app.captae.python")
-    private var started = false
-    private var startError: String?
+    // 这两个只在 queue 里读写（probeLocked → startIfNeeded），串行队列就是锁；
+    // UniFFI 的协议要求 Sendable，Swift 6 不认口头保证，用 nonisolated(unsafe) 明示
+    nonisolated(unsafe) private var started = false
+    nonisolated(unsafe) private var startError: String?
 
     func probe(url: String) throws -> String {
       try queue.sync { try probeLocked(url: url) }
