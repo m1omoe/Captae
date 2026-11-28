@@ -1,1 +1,537 @@
-Ly8gQXBwTW9kZWwg5o6lIFJ1c3Qg5qC45b+D77ya5omL5py65pys5Zyw5LiL6L2955qE5YWo6YOo55yf5pWw5o2u77yITTPvvInjgIIKLy8gLSDku7vliqHvvJrmoLjlv4PmjqjmnaXnmoTkuovku7Yg4oaSIHBob25lSm9icyDihpIg5LiL6L296aG155qEIGl0ZW1z77yI5paw55qE5Zyo5LiK6Z2i77yJ77yb5pqC5YGc44CB57un57ut44CB5Y+W5raI44CB6YeN6K+V44CB6YCJ5riF5pmw5bqm44CB6YCJ5p2h55uu6YO96LWw5qC45b+DCi8vIC0g5b6F5Y+R5YiX6KGo77yIQXBwIEdyb3VwIOeahCBvdXRib3guanNvbu+8ie+8muWIhuS6q+aJqeWxleWtmOi/m+adpeeahOOAgeWPquiDveWcqOeUteiEkeS4iuS4i+eahOOAgeetieeUteiEkeS4iue6v+eahO+8jOWSjOaJi+acuuS7u+WKoeaOkuWcqOS4gOi1t+aYvuekugovLyAtIOe0oOadkOW6k++8muWIhumhteafpeivouOAgeaMieexu+Wei+OAgeaQnOe0ouOAgeWIoOmZpO+8m+S4i+WujOeahOWtmOebuOWGjCAv44CM5paH5Lu244CN77yIU2F2ZVNlcnZpY2XvvIkKLy8gLSDorr7nva7vvJror7vlhpnmoLjlv4PnmoTorr7nva7vvIjlkIzml7bkuIvovb3jgIHlgJLorqHml7bjgIHku6PnkIbjgIHpu5jorqTmuIXmmbDluqblkozmoLzlvI/vvInvvIzjgIzlrZjliLDjgI3orrDlnKggVXNlckRlZmF1bHRzCi8vIC0g5ZCO5Y+w77ya5pyJ5omL5py65Lu75Yqh5Zyo5LiL5bCx55Sz6K+3IEJHQ29udGludWVkUHJvY2Vzc2luZ1Rhc2vvvIhCYWNrZ3JvdW5kRG93bmxvYWRz77yJ77yb6KKr57O757uf5YGc5LqG77yM5LiL5qyh5Zue5Yiw5YmN5Y+w5o6l552A5LiLCmltcG9ydCBDYXB0YWVLaXQKaW1wb3J0IFN3aWZ0VUkKaW1wb3J0IFVJS2l0CmltcG9ydCBvcwoKLy8vIOW8ueS4gOS4quezu+e7n+aPkOmGkgpzdHJ1Y3QgQXBwTm90aWNlOiBJZGVudGlmaWFibGUsIEhhc2hhYmxlIHsKICB2YXIgaWQgPSBVVUlEKCkKICB2YXIgdGl0bGU6IFN0cmluZwogIHZhciB0ZXh0OiBTdHJpbmcKfQoKLy8vIOi+k+WFpeWNoeWPkemAgeS7peWQjueahOe7k+aenAplbnVtIFN1Ym1pdE91dGNvbWUgewogIC8vLyDkuqTnu5nmoLjlv4PlvIDlp4vkuIvkuoYKICBjYXNlIGFkZGVkCiAgLy8vIOS4iuaetueJiO+8mui/meS4que9keermeimgeWcqOeUteiEkeS4iuS4i++8jOWtmOi/m+S6huW+heWPkeWIl+ihqAogIGNhc2UgaGVsZEZvckNvbXB1dGVyKHNpdGU6IFN0cmluZz8pCiAgLy8vIOWOu+WQkeaYr+eUteiEke+8muWtmOi/m+S6huW+heWPkeWIl+ihqO+8jOetieeUteiEkeS4iue6vwogIGNhc2Ugd2FpdGluZ0NvbXB1dGVyCn0KCmV4dGVuc2lvbiBBcHBNb2RlbCB7CiAgcHJpdmF0ZSBzdGF0aWMgbGV0IGxvZyA9IExvZ2dlcihzdWJzeXN0ZW06ICJhcHAuY2FwdGFlLm1vYmlsZSIsIGNhdGVnb3J5OiAiY29yZSIpCiAgLy8vIOS4gOmhtee0oOadkOWHoOadoe+8iERlYnVnIOWMheWPr+S7peeUqOWQr+WKqOWPguaVsCBgLWNhcHRhZVBhZ2VTaXplIDzmnaHmlbA+YCDosIPlsI/vvIzmtYvnv7vpobXvvIkKICBzdGF0aWMgdmFyIGxpYnJhcnlQYWdlOiBVSW50MzIgewogICAgI2lmIERFQlVHCiAgICAgIGxldCBuID0gVXNlckRlZmF1bHRzLnN0YW5kYXJkLmludGVnZXIoZm9yS2V5OiAiY2FwdGFlUGFnZVNpemUiKQogICAgICBpZiBuID4gMCB7IHJldHVybiBVSW50MzIobikgfQogICAgI2VuZGlmCiAgICByZXR1cm4gNjAKICB9CiAgLy8vIOiiq+ezu+e7n+WBnOaOieaXtuaaguWBnOeahOS7u+WKoe+8iOS4i+asoeWbnuWIsOWJjeWPsOaOpeedgOS4i++8iQogIHByaXZhdGUgc3RhdGljIGxldCBpbnRlcnJ1cHRlZEtleSA9ICJpbnRlcnJ1cHRlZEpvYnMiCgogIC8vIE1BUks6IOaJk+W8gAoKICAvLy8g5omT5byA5qC45b+D44CB6K+75LiA6YGN5Lu75Yqh44CB57Sg5p2Q5bqT44CB6K6+572u77yM5Y+W6LWw5YiG5Lqr5omp5bGV5a2Y55qE5b6F5Y+R5Lu75YqhCiAgZnVuYyBzdGFydExvY2FsKCkgewogICAgZ3VhcmQgY29yZSA9PSBuaWwgZWxzZSB7IHJldHVybiB9CiAgICBkbyB7CiAgICAgIGxldCBjb3JlID0gdHJ5IExvY2FsRW5naW5lLm9wZW4oKQogICAgICBzZWxmLmNvcmUgPSBjb3JlCiAgICAgIGNvcmUuc2V0TGlzdGVuZXIobGlzdGVuZXI6IENvcmVFdmVudHMgeyBbd2VhayBzZWxmXSBlIGluIHNlbGY/LmFwcGx5KGUpIH0pCiAgICAgICNpZiBDQVBUQUVfRlVMTAogICAgICAgIC8vIOWujOaVtOeJiO+8muaKiui/m+eoi+WGhSBQeXRob24g55qEIHl0LWRscCDnu5nmoLjlv4PvvIhNNu+8jEVuZ2luZS9QeXRob25ZdERscEhvc3Quc3dpZnTvvIkKICAgICAgICBjb3JlLnNldFl0ZGxwSG9zdChob3N0OiBQeXRob25ZdERscEhvc3QoKSkKICAgICAgI2VuZGlmCiAgICAgIGxldCBpbmZvID0gY29yZS5pbmZvKCkKICAgICAgU2VsZi5sb2cuaW5mbygi5qC45b+DIFwoaW5mby52ZXJzaW9uLCBwcml2YWN5OiAucHVibGljKSDlubPlj7AgXChpbmZvLnBsYXRmb3JtLCBwcml2YWN5OiAucHVibGljKSDor63oqIAgXChpbmZvLmxhbmd1YWdlLCBwcml2YWN5OiAucHVibGljKSDor4HkuaYgXChpbmZvLnRscywgcHJpdmFjeTogLnB1YmxpYykiKQogICAgfSBjYXRjaCB7CiAgICAgIGNvcmVFcnJvciA9IGVycm9yLmxvY2FsaXplZERlc2NyaXB0aW9uCiAgICAgIFNlbGYubG9nLmVycm9yKCLmiZPlvIDmoLjlv4PlpLHotKXvvJpcKGVycm9yLmxvY2FsaXplZERlc2NyaXB0aW9uLCBwcml2YWN5OiAucHVibGljKSIpCiAgICAgIHJldHVybgogICAgfQogICAgYmFja2dyb3VuZC5vbkV4cGlyZSA9IHsgW3dlYWsgc2VsZl0gaW4gc2VsZj8ucGF1c2VGb3JJbnRlcnJ1cHRpb24oKSB9CiAgICBsb2FkU2V0dGluZ3MoKQogICAgc3RhcnRSZW1vdGUoKQogICAgcmVsb2FkSm9icygpCiAgICByZWxvYWRMaWJyYXJ5KCkKICAgIGJlY2FtZUFjdGl2ZSgpCiAgfQoKICAvLy8gQXBwIOWbnuWIsOWJjeWPsO+8muWPlui1sOW+heWPkeS7u+WKoeOAgeaOpeedgOS4i+iiq+ezu+e7n+WBnOaOieeahOOAgeeUs+ivt+WQjuWPsOe7p+e7rQogIGZ1bmMgYmVjYW1lQWN0aXZlKCkgewogICAgYWN0aXZlID0gdHJ1ZQogICAgZ3VhcmQgY29yZSAhPSBuaWwgZWxzZSB7IHJldHVybiB9CiAgICBiYWNrZ3JvdW5kLmVudGVyZWRGb3JlZ3JvdW5kKCkKICAgIHNldFJlbW90ZUFjdGl2ZSh0cnVlKQogICAgdGFrZU91dGJveCgpCiAgICByZXN1bWVJbnRlcnJ1cHRlZCgpCiAgICB1cGRhdGVCYWNrZ3JvdW5kKCkKICB9CgogIGZ1bmMgcmVzaWduZWRBY3RpdmUoKSB7CiAgICBhY3RpdmUgPSBmYWxzZQogICAgc2V0UmVtb3RlQWN0aXZlKGZhbHNlKQogICAgYmFja2dyb3VuZC5lbnRlcmVkQmFja2dyb3VuZChoYXNSdW5uaW5nOiBwaG9uZUpvYnMudmFsdWVzLmNvbnRhaW5zIHsgJDAuc3RhdGUgPT0gLnJ1biB8fCAkMC5zdGF0ZSA9PSAucXVldWUgfSkKICB9CgogIC8vIE1BUks6IOS6i+S7tgoKICBmdW5jIGFwcGx5KF8gZTogQ29yZUV2ZW50KSB7CiAgICBzd2l0Y2ggZSB7CiAgICBjYXNlIGxldCAuam9iKG0pOgogICAgICBsZXQgaXNOZXcgPSBwaG9uZUpvYnNbbS5pZF0gPT0gbmlsCiAgICAgIHBob25lSm9ic1ttLmlkXSA9IEpvYihtKQogICAgICByZWJ1aWxkSXRlbXMoYW5pbWF0ZWQ6IGlzTmV3KQogICAgICB1cGRhdGVCYWNrZ3JvdW5kKCkKICAgIGNhc2UgbGV0IC5yZW1vdmVkKGlkKToKICAgICAgcGhvbmVKb2JzW2lkXSA9IG5pbAogICAgICByZWJ1aWxkSXRlbXMoYW5pbWF0ZWQ6IHRydWUpCiAgICAgIHVwZGF0ZUJhY2tncm91bmQoKQogICAgY2FzZSBsZXQgLmZpbmlzaGVkKGlkLCBfLCBfLCBhc3NldElkKToKICAgICAgaWYgbGV0IGFzc2V0SWQgeyBUYXNrIHsgYXdhaXQgc2F2ZUZpbmlzaGVkKGpvYklEOiBpZCwgYXNzZXRJRDogYXNzZXRJZCkgfSB9CiAgICBjYXNlIC5saWJyYXJ5OgogICAgICByZWxvYWRMaWJyYXJ5KCkKICAgIGNhc2UgbGV0IC5ub3RpY2UoXywgdGl0bGUsIHRleHQpOgogICAgICBub3RpY2UgPSBBcHBOb3RpY2UodGl0bGU6IHRpdGxlLCB0ZXh0OiB0ZXh0KQogICAgY2FzZSAucmVzeW5jOgogICAgICByZWxvYWRKb2JzKCkKICAgIH0KICB9CgogIGZ1bmMgcmVsb2FkSm9icygpIHsKICAgIGd1YXJkIGxldCBjb3JlIGVsc2UgeyByZXR1cm4gfQogICAgcGhvbmVKb2JzID0gRGljdGlvbmFyeSh1bmlxdWVLZXlzV2l0aFZhbHVlczogY29yZS5qb2JzKCkubWFwIHsgKCQwLmlkLCBKb2IoJDApKSB9KQogICAgcmVidWlsZEl0ZW1zKGFuaW1hdGVkOiBmYWxzZSkKICB9CgogIC8vLyDkuIvovb3pobXnmoTooYzvvJrlvoXlj5HliJfooajph4znmoQgKyDmiYvmnLrkuIrnmoTku7vliqHvvIzmlrDnmoTlnKjkuIrpnaLjgILlop7liKDml7bluKbliqjnlLvvvIhNT1RJT04gYzEgLyBjM++8ie+8jOi/m+W6puWPmOWMluS4jeW4pgogIGZ1bmMgcmVidWlsZEl0ZW1zKGFuaW1hdGVkOiBCb29sKSB7CiAgICBsZXQgcXVldWVkID0gcGhvbmVKb2JzLnZhbHVlcy5maWx0ZXIgeyAkMC5zdGF0ZSA9PSAucXVldWUgfS5tYXAoXC5pZCkuc29ydGVkKCkKICAgIHZhciBsaXN0OiBbRG93bmxvYWRJdGVtXSA9IHJlbW90ZUl0ZW1zKCkgKyBvdXRib3gucmV2ZXJzZWQoKS5tYXAob3V0Ym94SXRlbSkKICAgIGxpc3QgKz0gcGhvbmVKb2JzLnZhbHVlcy5zb3J0ZWQgeyAkMC5pZCA+ICQxLmlkIH0ubWFwIHsgam9iIGluCiAgICAgIERvd25sb2FkSXRlbShqb2I6IGpvYiwgcGxhY2VtZW50OiAucGhvbmUsIGFoZWFkOiBxdWV1ZWQuZmlyc3RJbmRleChvZjogam9iLmlkKSA/PyAwKQogICAgfQogICAgd2FpdGluZyA9IGxpc3QuZmlsdGVyIHsgJDAuaG9sZCA9PSAud2FpdGluZ0NvbXB1dGVyIH0KICAgIC8vIOihjOWkquWkmuaXtuS4jeWBmuWinuWIoOWKqOeUu++8iOW4g+WxgOiuqeS9jeW+iOi0te+8jE1PVElPTiAxLjbvvIkKICAgIGlmIGFuaW1hdGVkICYmIGxpc3QuY291bnQgPD0gNDAgJiYgU2V0KGxpc3QubWFwKFwuaWQpKSAhPSBTZXQoaXRlbXMubWFwKFwuaWQpKSB7CiAgICAgIHdpdGhBbmltYXRpb24oTW90aW9uLmxpc3RDaGFuZ2UpIHsgaXRlbXMgPSBsaXN0IH0KICAgIH0gZWxzZSB7CiAgICAgIGl0ZW1zID0gbGlzdAogICAgfQogIH0KCiAgLy8vIOW+heWPkeWIl+ihqOeahOS4gOadoSDihpIg5LiL6L296aG155qE5LiA6KGM44CC6YWN5a+56L+H55S16ISR5pe25pS+6L+b55S16ISR6YKj5LiA57uE77yI562J55S16ISR5LiK57q/77yJ77yM5rKh6YWN5a+55pe25pS+5Zyo5omL5py66L+Z5LiA57uE77yM5o+Q56S644CM5Zyo55S16ISR5LiK5LiL44CNCiAgcHJpdmF0ZSBmdW5jIG91dGJveEl0ZW0oXyBwOiBQZW5kaW5nRG93bmxvYWQpIC0+IERvd25sb2FkSXRlbSB7CiAgICBsZXQgaWQgPSBvdXRib3hJRHNbcC5pZF0gPz8gewogICAgICBsZXQgbmV4dCA9IEpvYklEKDEgPDwgNjIpICsgSm9iSUQob3V0Ym94SURzLmNvdW50KQogICAgICBvdXRib3hJRHNbcC5pZF0gPSBuZXh0CiAgICAgIHJldHVybiBuZXh0CiAgICB9KCkKICAgIGxldCBqb2IgPSBKb2IoCiAgICAgIGlkOiBpZCwgdGl0bGU6IHAudGl0bGUgPz8gU2VsZi5zaG9ydExpbmsocC51cmwpLCBzcmM6IFNlbGYuc2hvcnRMaW5rKHAudXJsKSwKICAgICAgdXJsOiBwLnVybCwgZW5nOiAueXREbHAsIGZtdDogIiIsIHRodW1iOiBwLnRodW1iLCBhdWRpbzogcC5hdWRpb09ubHksIHN0YXRlOiAucXVldWUsIHBoYXNlOiAucHJvYmUsCiAgICAgIGZhaWw6IHAuc2l0ZS5tYXAgeyBGYWlsdXJlKGNvZGU6IC51bnN1cHBvcnRlZEhlcmUsIG1lc3NhZ2U6ICIiLCBzaXRlOiAkMCkgfSkKICAgIGlmIGNvbXB1dGVyICE9IG5pbCB7CiAgICAgIHJldHVybiBEb3dubG9hZEl0ZW0oam9iOiBqb2IsIHBsYWNlbWVudDogLmNvbXB1dGVyLCBob2xkOiAud2FpdGluZ0NvbXB1dGVyKQogICAgfQogICAgcmV0dXJuIERvd25sb2FkSXRlbShqb2I6IGpvYiwgcGxhY2VtZW50OiAucGhvbmUsIGhvbGQ6IHAuY29tcHV0ZXJPbmx5IHx8IHAudGFyZ2V0ID09IC5jb21wdXRlciA/IC5jb21wdXRlck9ubHkgOiBuaWwpCiAgfQoKICBmdW5jIHBlbmRpbmcoZm9yIGl0ZW06IERvd25sb2FkSXRlbSkgLT4gUGVuZGluZ0Rvd25sb2FkPyB7CiAgICBndWFyZCBpdGVtLmRldmljZSA9PSBuaWwsIGxldCB1dWlkID0gb3V0Ym94SURzLmZpcnN0KHdoZXJlOiB7ICQwLnZhbHVlID09IGl0ZW0uam9iLmlkIH0pPy5rZXkgZWxzZSB7IHJldHVybiBuaWwgfQogICAgcmV0dXJuIG91dGJveC5maXJzdCB7ICQwLmlkID09IHV1aWQgfQogIH0KCiAgLy8gTUFSSzog5b6F5Y+R5YiX6KGoCgogIC8vLyDliIbkuqvmianlsZXlrZjnmoTvvJrljrvlkJHmmK/miYvmnLrnmoTkuqTnu5nmoLjlv4PvvIjkuIrmnrbniYjpgYfliLDlj6rog73lnKjnlLXohJHkuIrkuIvnmoTnvZHnq5nvvIzmoIfmiJDlj6rog73lnKjnlLXohJHkuIrkuIvjgIHnlZnnnYDvvInvvJsKICAvLy8g5Y675ZCR5piv55S16ISR55qE44CB5Y+q6IO95Zyo55S16ISR5LiK5LiL55qE77ya6YWN5a+56L+H55S16ISR5bCx6LWwIFJlbW90ZUh1YiDnmoQgc2VuZO+8iOemu+e6v+i/m+Wug+eahOOAjOetieeUteiEkeS4iue6v+OAje+8ie+8jOayoemFjeWvueeahOeVmeedgAogIGZ1bmMgdGFrZU91dGJveCgpIHsKICAgIGd1YXJkIGxldCBjb3JlIGVsc2UgeyByZXR1cm4gfQogICAgZGVmZXIgeyBzZW5kT3V0Ym94VG9Db21wdXRlcigpIH0KICAgIHZhciBmYWlsdXJlczogW1N0cmluZ10gPSBbXQogICAgbGV0IGxlZnQgPSBPdXRib3gudXBkYXRlIHsgbGlzdCBpbgogICAgICBsaXN0ID0gbGlzdC5maWx0ZXIgeyBwIGluCiAgICAgICAgZ3VhcmQgcC50YXJnZXQgPT0gLnBob25lLCAhcC5jb21wdXRlck9ubHkgZWxzZSB7IHJldHVybiB0cnVlIH0KICAgICAgICBkbyB7CiAgICAgICAgICBfID0gdHJ5IGNvcmUuYWRkKAogICAgICAgICAgICBvOiBBZGRPcHRpb25zKHVybDogcC51cmwsIHF1YWxpdHk6IHAucXVhbGl0eSwgZm9ybWF0OiBuaWwsIGF1ZGlvT25seTogcC5hdWRpb09ubHksIHBhZ2VVcmw6IHAucGFnZVVSTCwgcGFnZVRpdGxlOiBwLnBhZ2VVUkwgPT0gbmlsID8gbmlsIDogcC50aXRsZSkpCiAgICAgICAgICByZXR1cm4gZmFsc2UKICAgICAgICB9IGNhdGNoIE1vYmlsZUVycm9yLkZhaWxlZChsZXQgZikgd2hlcmUgZi5jb2RlID09ICJ1bnN1cHBvcnRlZF9oZXJlIiB7CiAgICAgICAgICByZXR1cm4gdHJ1ZQogICAgICAgIH0gY2F0Y2ggewogICAgICAgICAgZmFpbHVyZXMuYXBwZW5kKGVycm9yLmxvY2FsaXplZERlc2NyaXB0aW9uKQogICAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgICAgfQogICAgICB9CiAgICAgIGZvciBpIGluIGxpc3QuaW5kaWNlcyB3aGVyZSBsaXN0W2ldLnRhcmdldCA9PSAucGhvbmUgeyBsaXN0W2ldLmNvbXB1dGVyT25seSA9IHRydWUgfQogICAgfQogICAgb3V0Ym94ID0gbGVmdAogICAgcmVidWlsZEl0ZW1zKGFuaW1hdGVkOiB0cnVlKQogICAgaWYgbGV0IGZpcnN0ID0gZmFpbHVyZXMuZmlyc3QgewogICAgICBub3RpY2UgPSBBcHBOb3RpY2UodGl0bGU6IFN0cmluZyhsb2NhbGl6ZWQ6ICLmnInkuIDmnaHliIbkuqvov5vmnaXnmoTpk77mjqXmsqHog73lvIDlp4siKSwgdGV4dDogZmlyc3QpCiAgICB9CiAgfQoKICAvLy8g5b6F5Y+R5YiX6KGo6YeM6KaB5Lqk57uZ55S16ISR55qE77yM6YWN5a+56L+H55S16ISR5bCx5Lqk57uZIFJlbW90ZUh1Yu+8iOWug+i0n+i0o+WcqOe6v+WwseWPkeOAgeemu+e6v+aOkumYn++8iQogIGZ1bmMgc2VuZE91dGJveFRvQ29tcHV0ZXIoKSB7CiAgICBndWFyZCBodWIgIT0gbmlsLCBjb21wdXRlciAhPSBuaWwgZWxzZSB7IHJldHVybiB9CiAgICBsZXQgdG9TZW5kID0gb3V0Ym94LmZpbHRlciB7ICQwLnRhcmdldCA9PSAuY29tcHV0ZXIgfHwgJDAuY29tcHV0ZXJPbmx5IH0KICAgIGd1YXJkICF0b1NlbmQuaXNFbXB0eSBlbHNlIHsgcmV0dXJuIH0KICAgIFRhc2sgewogICAgICBmb3IgcCBpbiB0b1NlbmQgewogICAgICAgIGRvIHsKICAgICAgICAgIHRyeSBhd2FpdCBzZW5kVG9Db21wdXRlcih1cmw6IHAucGFnZVVSTCA/PyBwLnVybCwgdGl0bGU6IHAudGl0bGUsIHF1YWxpdHk6IHAucXVhbGl0eSwgYXVkaW9Pbmx5OiBwLmF1ZGlvT25seSkKICAgICAgICAgIG91dGJveCA9IE91dGJveC51cGRhdGUgeyAkMC5yZW1vdmVBbGwgeyAkMC5pZCA9PSBwLmlkIH0gfQogICAgICAgIH0gY2F0Y2ggewogICAgICAgICAgbm90aWNlID0gQXBwTm90aWNlKHRpdGxlOiBTdHJpbmcobG9jYWxpemVkOiAi5rKh6IO95Y+R5Yiw55S16ISRIiksIHRleHQ6IGVycm9yLmxvY2FsaXplZERlc2NyaXB0aW9uKQogICAgICAgICAgYnJlYWsKICAgICAgICB9CiAgICAgIH0KICAgICAgcmVidWlsZEl0ZW1zKGFuaW1hdGVkOiB0cnVlKQogICAgfQogIH0KCiAgLy8vIOWtmOi/m+W+heWPkeWIl+ihqO+8iOWPquiDveWcqOeUteiEkeS4iuS4i+eahOOAgeWPkeWIsOS4jeWcqOe6v+eahOeUteiEkeeahO+8iQogIGZ1bmMgaG9sZChfIHA6IFBlbmRpbmdEb3dubG9hZCkgewogICAgb3V0Ym94ID0gT3V0Ym94LnVwZGF0ZSB7ICQwLmFwcGVuZChwKSB9CiAgICByZWJ1aWxkSXRlbXMoYW5pbWF0ZWQ6IHRydWUpCiAgfQoKICBmdW5jIGRyb3BQZW5kaW5nKF8gaXRlbTogRG93bmxvYWRJdGVtKSB7CiAgICBndWFyZCBsZXQgcCA9IHBlbmRpbmcoZm9yOiBpdGVtKSBlbHNlIHsgcmV0dXJuIH0KICAgIG91dGJveCA9IE91dGJveC51cGRhdGUgeyAkMC5yZW1vdmVBbGwgeyAkMC5pZCA9PSBwLmlkIH0gfQogICAgcmVidWlsZEl0ZW1zKGFuaW1hdGVkOiB0cnVlKQogIH0KCiAgLy8gTUFSSzog5Yqg5Lu75Yqh77yI6L6T5YWl5Y2h77yJCgogIC8vLyDor7vlj5bkv6Hmga/vvIjlj6/ku6XnlKggYHRva2VuYCDlj5bmtojvvInvvIzor7vliLDkuoblsLHliqDov5vmoLjlv4PjgILkuIrmnrbniYjpgYfliLAgWW91VHViZSDov5nnsbvnvZHnq5nlrZjov5vlvoXlj5HliJfooagKICBmdW5jIHN1Ym1pdCh1cmwgcmF3OiBTdHJpbmcsIHRhcmdldDogUGxhY2VtZW50LCBmb3JtYXQ6IEZvcm1hdENob2ljZSwgdG9rZW46IENhbmNlbFRva2VuLCBvblByb2JlOiAoTW9iaWxlUHJvYmUpIC0+IFZvaWQpCiAgICBhc3luYyB0aHJvd3MgLT4gU3VibWl0T3V0Y29tZQogIHsKICAgIGxldCB1cmwgPSByYXcudHJpbW1pbmdDaGFyYWN0ZXJzKGluOiAud2hpdGVzcGFjZXNBbmROZXdsaW5lcykKICAgIGlmIHRhcmdldCA9PSAuY29tcHV0ZXIgewogICAgICAvLyDphY3lr7nov4fvvJrkuqTnu5kgUmVtb3RlSHVi77yI5Zyo57q/5bCx5Y+R77yM56a757q/6L+b44CM562J55S16ISR5LiK57q/44CN77yJ77yb5rKh6YWN5a+577ya5a2Y6L+b5b6F5Y+R5YiX6KGo77yM6YWN5a+55Lul5ZCO5Y+R6L+H5Y67CiAgICAgIGlmIHRyeSBhd2FpdCBzZW5kVG9Db21wdXRlcih1cmw6IHVybCwgcXVhbGl0eTogZm9ybWF0LnF1YWxpdHksIGZvcm1hdDogZm9ybWF0LmZvcm1hdCwgYXVkaW9Pbmx5OiBmb3JtYXQuYXVkaW9Pbmx5KSB7CiAgICAgICAgcmV0dXJuIC53YWl0aW5nQ29tcHV0ZXIKICAgICAgfQogICAgICBob2xkKFBlbmRpbmdEb3dubG9hZCh1cmw6IHVybCwgdGFyZ2V0OiAuY29tcHV0ZXIsIHF1YWxpdHk6IGZvcm1hdC5xdWFsaXR5LCBhdWRpb09ubHk6IGZvcm1hdC5hdWRpb09ubHkpKQogICAgICByZXR1cm4gLndhaXRpbmdDb21wdXRlcgogICAgfQogICAgZ3VhcmQgbGV0IGNvcmUgZWxzZSB7CiAgICAgIHRocm93IE1vYmlsZUVycm9yLkZhaWxlZChkZXRhaWw6IE1vYmlsZUZhaWx1cmUoY29kZTogInVua25vd24iLCBtZXNzYWdlOiBjb3JlRXJyb3IgPz8gIiIsIGFjdGlvbjogIm5vbmUiLCByYXc6ICIiLCBzaXRlOiBuaWwsIHJlYXNvbjogbmlsLCBicmllZjogbmlsLCBzdGFydHNBdDogbmlsKSkKICAgIH0KICAgIGRvIHsKICAgICAgbGV0IHByb2JlID0gdHJ5IGF3YWl0IGNvcmUucHJvYmUodXJsOiB1cmwsIGNhbmNlbDogdG9rZW4pCiAgICAgIG9uUHJvYmUocHJvYmUpCiAgICAgIGxldCBtZWRpYSA9IHByb2JlLnJlc29sdmVkVXJsID8/IHVybAogICAgICBsZXQgam9iID0gdHJ5IGNvcmUuYWRkKAogICAgICAgIG86IEFkZE9wdGlvbnMoCiAgICAgICAgICB1cmw6IG1lZGlhLCBxdWFsaXR5OiBmb3JtYXQucXVhbGl0eSwgZm9ybWF0OiBmb3JtYXQuZm9ybWF0LCBhdWRpb09ubHk6IGZvcm1hdC5hdWRpb09ubHksCiAgICAgICAgICBwYWdlVXJsOiBwcm9iZS5yZXNvbHZlZFVybCA9PSBuaWwgPyBuaWwgOiB1cmwsIHBhZ2VUaXRsZTogcHJvYmUucmVzb2x2ZWRVcmwgPT0gbmlsID8gbmlsIDogcHJvYmUudGl0bGUpKQogICAgICBhcHBseSguam9iKGpvYikpCiAgICAgIHJldHVybiAuYWRkZWQKICAgIH0gY2F0Y2ggTW9iaWxlRXJyb3IuRmFpbGVkKGxldCBmKSB3aGVyZSBmLmNvZGUgPT0gInVuc3VwcG9ydGVkX2hlcmUiIHsKICAgICAgLy8g5LiK5p6254mI77ya6L+Z5Liq572R56uZ6KaB5Zyo55S16ISR5LiK5LiL44CC6YWN5a+56L+H5bCx55u05o6l5Y+R57uZ55S16ISR77yM5rKh6YWN5a+55a2Y552ACiAgICAgIGlmIHRyeSBhd2FpdCBzZW5kVG9Db21wdXRlcih1cmw6IHVybCwgcXVhbGl0eTogZm9ybWF0LnF1YWxpdHksIGZvcm1hdDogZm9ybWF0LmZvcm1hdCwgYXVkaW9Pbmx5OiBmb3JtYXQuYXVkaW9Pbmx5KSB7CiAgICAgICAgcmV0dXJuIC5oZWxkRm9yQ29tcHV0ZXIoc2l0ZTogZi5zaXRlKQogICAgICB9CiAgICAgIGhvbGQoUGVuZGluZ0Rvd25sb2FkKHVybDogdXJsLCBzaXRlOiBmLnNpdGUsIHRhcmdldDogLmNvbXB1dGVyLCBxdWFsaXR5OiBmb3JtYXQucXVhbGl0eSwgYXVkaW9Pbmx5OiBmb3JtYXQuYXVkaW9Pbmx5LCBjb21wdXRlck9ubHk6IHRydWUpKQogICAgICByZXR1cm4gLmhlbGRGb3JDb21wdXRlcihzaXRlOiBmLnNpdGUpCiAgICB9CiAgfQoKICAvLyBNQVJLOiDku7vliqHmk43kvZwKCiAgLy8vIOS7u+WKoeWNoeOAgeivpuaDheOAgemVv+aMieiPnOWNleS4iueahOaTjeS9nAogIGZ1bmMgcGVyZm9ybShfIGFjdGlvbjogSm9iQ2FyZEFjdGlvbiwgb24gaXRlbTogRG93bmxvYWRJdGVtKSB7CiAgICBpZiBjYXNlIC5vcGVuID0gYWN0aW9uIHsKICAgICAgZGV0YWlsID0gaXRlbQogICAgICByZXR1cm4KICAgIH0KICAgIGlmIGNhc2UgLm1vdmVUb0NvbXB1dGVyID0gYWN0aW9uIHsKICAgICAgLy8g5omL5py65LiK55qE5Lqk57uZ55S16ISR77ya5Y+R6L+H5Y6777yI56a757q/6L+b44CM562J55S16ISR5LiK57q/44CN77yJ77yM5omL5py65LiK6L+Z5LiA5p2h5Y+W5raI5o6JCiAgICAgIFRhc2sgewogICAgICAgIGRvIHsKICAgICAgICAgIGd1YXJkIHRyeSBhd2FpdCBzZW5kVG9Db21wdXRlcih1cmw6IGl0ZW0uam9iLnVybCwgdGl0bGU6IGl0ZW0uam9iLnVudGl0bGVkID8gbmlsIDogaXRlbS5qb2IudGl0bGUsIHF1YWxpdHk6IG5pbCwgYXVkaW9Pbmx5OiBpdGVtLmpvYi5hdWRpbykgZWxzZSB7IHJldHVybiB9CiAgICAgICAgICBpZiBpdGVtLmhvbGQgPT0gbmlsIHsgdHJ5PyBjb3JlPy5hY3Rpb24oaWQ6IGl0ZW0uam9iLmlkLCBhY3Rpb246IGl0ZW0uam9iLnN0YXRlLmlzQWN0aXZlID8gLmNhbmNlbCA6IC5yZW1vdmUpIH0gZWxzZSB7IGRyb3BQZW5kaW5nKGl0ZW0pIH0KICAgICAgICB9IGNhdGNoIHsKICAgICAgICAgIG5vdGljZSA9IEFwcE5vdGljZSh0aXRsZTogU3RyaW5nKGxvY2FsaXplZDogIuayoeiDveWPkeWIsOeUteiEkSIpLCB0ZXh0OiBlcnJvci5sb2NhbGl6ZWREZXNjcmlwdGlvbikKICAgICAgICB9CiAgICAgIH0KICAgICAgcmV0dXJuCiAgICB9CiAgICBpZiBpdGVtLnBsYWNlbWVudCA9PSAuY29tcHV0ZXIgJiYgaXRlbS5kZXZpY2UgIT0gbmlsIHsKICAgICAgcGVyZm9ybVJlbW90ZShhY3Rpb24sIG9uOiBpdGVtKQogICAgICByZXR1cm4KICAgIH0KICAgIGlmIGl0ZW0uaG9sZCAhPSBuaWwgewogICAgICBzd2l0Y2ggYWN0aW9uIHsKICAgICAgY2FzZSAuY2FuY2VsOiBkcm9wUGVuZGluZyhpdGVtKQogICAgICBjYXNlIC5jb3B5TGluazogVUlQYXN0ZWJvYXJkLmdlbmVyYWwuc3RyaW5nID0gaXRlbS5qb2IudXJsCiAgICAgIGNhc2UgLm5vdGU6IG9wZW5QYWlyaW5nKCkKICAgICAgZGVmYXVsdDogYnJlYWsKICAgICAgfQogICAgICByZXR1cm4KICAgIH0KICAgIGd1YXJkIGxldCBjb3JlLCBpdGVtLnBsYWNlbWVudCA9PSAucGhvbmUgZWxzZSB7IHJldHVybiB9CiAgICBsZXQgaiA9IGl0ZW0uam9iCiAgICBkbyB7CiAgICAgIHN3aXRjaCBhY3Rpb24gewogICAgICBjYXNlIC5vcGVuOgogICAgICAgIGJyZWFrCiAgICAgIGNhc2UgLnRvZ2dsZToKICAgICAgICB0cnkgY29yZS5hY3Rpb24oaWQ6IGouaWQsIGFjdGlvbjogLnRvZ2dsZSkKICAgICAgY2FzZSAuY2FuY2VsOgogICAgICAgIHRyeSBjb3JlLmFjdGlvbihpZDogai5pZCwgYWN0aW9uOiBqLnN0YXRlLmlzQWN0aXZlID8gLmNhbmNlbCA6IC5yZW1vdmUpCiAgICAgIGNhc2UgbGV0IC5waWNrKGspOgogICAgICAgIHRyeSBjb3JlLnNldFZhcmlhbnQoaWQ6IGouaWQsIGluZGV4OiBVSW50MzIoaykpCiAgICAgIGNhc2UgLnBpY2tOb3c6CiAgICAgICAgdHJ5IGNvcmUuYWN0aW9uKGlkOiBqLmlkLCBhY3Rpb246IC5waWNrR28pCiAgICAgIGNhc2UgLnN0YXJ0Tm93OgogICAgICAgIHRyeSBjb3JlLmFjdGlvbihpZDogai5pZCwgYWN0aW9uOiAubm93KQogICAgICBjYXNlIC5zdG9wOgogICAgICAgIHRyeSBjb3JlLmFjdGlvbihpZDogai5pZCwgYWN0aW9uOiAuc3RvcCkKICAgICAgY2FzZSAubW92ZVRvUGhvbmUsIC5tb3ZlVG9Db21wdXRlcjoKICAgICAgICBicmVhawogICAgICBjYXNlIC5jb3B5TGluazoKICAgICAgICBVSVBhc3RlYm9hcmQuZ2VuZXJhbC5zdHJpbmcgPSBqLnVybAogICAgICBjYXNlIC5ub3RlOgogICAgICAgIHN3aXRjaCBqLmZhaWxBY3Rpb24gewogICAgICAgIGNhc2UgLmxvZ2luLCAudmVyaWZ5LCAudXNlQ29tcHV0ZXIsIC51c2VFeHRlbnNpb246IG9wZW5QYWlyaW5nKCkKICAgICAgICBjYXNlIC5jb3B5RXJyb3I6IFVJUGFzdGVib2FyZC5nZW5lcmFsLnN0cmluZyA9IGouZmFpbD8ucmF3LmlzRW1wdHkgPT0gZmFsc2UgPyBqLmZhaWw/LnJhdyA6IGouZmFpbD8ubWVzc2FnZQogICAgICAgIGRlZmF1bHQ6IHRyeSBjb3JlLmFjdGlvbihpZDogai5pZCwgYWN0aW9uOiAucmV0cnkpCiAgICAgICAgfQogICAgICB9CiAgICB9IGNhdGNoIHsKICAgICAgbm90aWNlID0gQXBwTm90aWNlKHRpdGxlOiBTdHJpbmcobG9jYWxpemVkOiAi5rKh6IO95a6M5oiQIiksIHRleHQ6IGVycm9yLmxvY2FsaXplZERlc2NyaXB0aW9uKQogICAgfQogIH0KCiAgLy8vIOaSreaUvuWIl+ihqO+8mumAieWlveeahOadoeebruWQhOaIkOS4gOS4quS7u+WKoQogIGZ1bmMgY2hvb3NlKF8gZW50cnlJRHM6IFtTdHJpbmddLCBpbiBpdGVtOiBEb3dubG9hZEl0ZW0pIHsKICAgIGlmIGxldCBkZXZpY2UgPSBpdGVtLmRldmljZSwgbGV0IGh1YiB7CiAgICAgIFRhc2sgewogICAgICAgIGRvIHsgXyA9IHRyeSBhd2FpdCBodWIucmVtb3RlQ2hvb3NlRW50cmllcyhkZXZpY2U6IGRldmljZSwgaWQ6IGl0ZW0uam9iLmlkLCBpZHM6IGVudHJ5SURzKSB9IGNhdGNoIHsKICAgICAgICAgIG5vdGljZSA9IEFwcE5vdGljZSh0aXRsZTogU3RyaW5nKGxvY2FsaXplZDogIuayoeiDveWujOaIkCIpLCB0ZXh0OiBlcnJvci5sb2NhbGl6ZWREZXNjcmlwdGlvbikKICAgICAgICB9CiAgICAgIH0KICAgICAgcmV0dXJuCiAgICB9CiAgICBndWFyZCBsZXQgY29yZSBlbHNlIHsgcmV0dXJuIH0KICAgIGRvIHsKICAgICAgZm9yIGogaW4gdHJ5IGNvcmUuY2hvb3NlRW50cmllcyhpZDogaXRlbS5qb2IuaWQsIGlkczogZW50cnlJRHMpIHsgYXBwbHkoLmpvYihqKSkgfQogICAgfSBjYXRjaCB7CiAgICAgIG5vdGljZSA9IEFwcE5vdGljZSh0aXRsZTogU3RyaW5nKGxvY2FsaXplZDogIuayoeiDveWujOaIkCIpLCB0ZXh0OiBlcnJvci5sb2NhbGl6ZWREZXNjcmlwdGlvbikKICAgIH0KICB9CgogIGZ1bmMgbG9nKG9mIGl0ZW06IERvd25sb2FkSXRlbSkgLT4gW01vYmlsZUxvZ0xpbmVdIHsKICAgIGd1YXJkIGl0ZW0uaG9sZCA9PSBuaWwgZWxzZSB7IHJldHVybiBbXSB9CiAgICBpZiBsZXQgZGV2aWNlID0gaXRlbS5kZXZpY2UgeyByZXR1cm4gaHViPy5yZW1vdGVKb2JMb2coZGV2aWNlOiBkZXZpY2UsIGlkOiBpdGVtLmpvYi5pZCkgPz8gW10gfQogICAgcmV0dXJuIGl0ZW0ucGxhY2VtZW50ID09IC5waG9uZSA/IGNvcmU/LmpvYkxvZyhpZDogaXRlbS5qb2IuaWQpID8/IFtdIDogW10KICB9CgogIGZ1bmMgcGF1c2VBbGwoKSB7IGNvcmU/LnBhdXNlQWxsKCkgfQogIGZ1bmMgcmVzdW1lQWxsKCkgeyBjb3JlPy5yZXN1bWVBbGwoKSB9CgogIC8vLyDmuIXnqbrlt7LlrozmiJDvvJrku47liJfooajph4zljrvmjonkuIvlroznmoTvvIjntKDmnZDlupPph4znmoTkuI3liqjvvIkKICBmdW5jIGNsZWFyRG9uZSgpIHsKICAgIGd1YXJkIGxldCBjb3JlIGVsc2UgeyByZXR1cm4gfQogICAgZm9yIGogaW4gcGhvbmVKb2JzLnZhbHVlcyB3aGVyZSBqLnN0YXRlID09IC5kb25lIHsKICAgICAgdHJ5PyBjb3JlLmFjdGlvbihpZDogai5pZCwgYWN0aW9uOiAucmVtb3ZlKQogICAgfQogIH0KCiAgZnVuYyBvcGVuUGFpcmluZygpIHsKICAgIHBhaXJpbmcgPSBQYWlyaW5nU2Vzc2lvbihzdGFydDogLnNjYW4pCiAgfQoKICAvLyBNQVJLOiDlkI7lj7AKCiAgZnVuYyB1cGRhdGVCYWNrZ3JvdW5kKCkgewogICAgYmFja2dyb3VuZC51cGRhdGUocnVubmluZzogcGhvbmVKb2JzLnZhbHVlcy5maWx0ZXIgeyAkMC5zdGF0ZSA9PSAucnVuIH0uc29ydGVkIHsgJDAuaWQgPCAkMS5pZCB9LCBhY3RpdmU6IGFjdGl2ZSkKICB9CgogIC8vLyDns7vnu5/lgZzmjonkuoblkI7lj7Dnu6fnu63vvJrmmoLlgZzlnKjkuIvnmoTvvIjkuIvliLDkuIDljYrnmoTmlofku7bjgIHliIbniYfpg73nlZnnnYDvvInvvIzorrDkuIvmnaXkuIvmrKHmjqXnnYDkuIsKICBwcml2YXRlIGZ1bmMgcGF1c2VGb3JJbnRlcnJ1cHRpb24oKSB7CiAgICBndWFyZCBsZXQgY29yZSBlbHNlIHsgcmV0dXJuIH0KICAgIGxldCBpZHMgPSBwaG9uZUpvYnMudmFsdWVzLmZpbHRlciB7ICQwLnN0YXRlID09IC5ydW4gfHwgJDAuc3RhdGUgPT0gLnF1ZXVlIH0ubWFwKFwuaWQpCiAgICBmb3IgaWQgaW4gaWRzIHsgdHJ5PyBjb3JlLmFjdGlvbihpZDogaWQsIGFjdGlvbjogLnBhdXNlKSB9CiAgICBVc2VyRGVmYXVsdHMuc3RhbmRhcmQuc2V0KGlkcy5tYXAgeyBOU051bWJlcih2YWx1ZTogJDApIH0sIGZvcktleTogU2VsZi5pbnRlcnJ1cHRlZEtleSkKICB9CgogIC8vLyDmjqXnnYDkuIvkuIrmrKHooqvns7vnu5/lgZzmjonnmoTvvIjnlKjmiLfoh6rlt7HmmoLlgZznmoTkuI3liqjvvInvvJvnvZHnu5zmlq3kuoblpLHotKXnmoTlho3or5XkuIDmrKEKICBwcml2YXRlIGZ1bmMgcmVzdW1lSW50ZXJydXB0ZWQoKSB7CiAgICBndWFyZCBsZXQgY29yZSwgbGV0IGlkcyA9IFVzZXJEZWZhdWx0cy5zdGFuZGFyZC5hcnJheShmb3JLZXk6IFNlbGYuaW50ZXJydXB0ZWRLZXkpIGFzPyBbTlNOdW1iZXJdIGVsc2UgeyByZXR1cm4gfQogICAgVXNlckRlZmF1bHRzLnN0YW5kYXJkLnJlbW92ZU9iamVjdChmb3JLZXk6IFNlbGYuaW50ZXJydXB0ZWRLZXkpCiAgICBmb3IgbiBpbiBpZHMgewogICAgICBndWFyZCBsZXQgaiA9IHBob25lSm9ic1tuLnVpbnQ2NFZhbHVlXSBlbHNlIHsgY29udGludWUgfQogICAgICBpZiBqLnN0YXRlID09IC5wYXVzZSB7CiAgICAgICAgdHJ5PyBjb3JlLmFjdGlvbihpZDogai5pZCwgYWN0aW9uOiAucmVzdW1lKQogICAgICB9IGVsc2UgaWYgai5zdGF0ZSA9PSAuZmFpbGVkLCBqLmZhaWw/LmNvZGUgPT0gLm5ldHdvcmsgewogICAgICAgIHRyeT8gY29yZS5hY3Rpb24oaWQ6IGouaWQsIGFjdGlvbjogLnJldHJ5KQogICAgICB9CiAgICB9CiAgfQoKICAvLyBNQVJLOiDlrZjnm7jlhowgL+OAjOaWh+S7tuOAjQoKICBwcml2YXRlIGZ1bmMgc2F2ZUZpbmlzaGVkKGpvYklEOiBKb2JJRCwgYXNzZXRJRDogSW50NjQpIGFzeW5jIHsKICAgIGd1YXJkIGxldCBjb3JlLCBsZXQgbSA9IHRyeT8gY29yZS5hc3NldChpZDogYXNzZXRJRCkgZWxzZSB7IHJldHVybiB9CiAgICBsZXQgYXNzZXQgPSBBc3NldChtKQogICAgbGV0IHBob3RvcyA9IHNldHRpbmdzLnNhdmVUbyA9PSAucGhvdG9zQW5kRmlsZXMKICAgIGxldCBwbGFjZSA9IGF3YWl0IHNhdmVyLnNhdmUoYXNzZXQsIHBob3RvczogcGhvdG9zKQogICAgaWYgcGxhY2UgPT0gbmlsIHsKICAgICAgbm90aWNlID0gQXBwTm90aWNlKHRpdGxlOiBTdHJpbmcobG9jYWxpemVkOiAi5rKh6IO95a2Y5aW9IiksIHRleHQ6IFN0cmluZyhsb2NhbGl6ZWQ6ICLmlofku7blnKjntKDmnZDlupPph4zvvIzlj6/ku6XlnKjntKDmnZDor6bmg4Xph4zliIbkuqvlh7rljrsiKSkKICAgIH0gZWxzZSBpZiBwaG90b3MgJiYgYXNzZXQua2luZCAhPSAuYXVkaW8gJiYgcGxhY2U/LmtpbmQgPT0gLmZpbGVzIHsKICAgICAgbm90aWNlID0gQXBwTm90aWNlKAogICAgICAgIHRpdGxlOiBTdHJpbmcobG9jYWxpemVkOiAi5a2Y5Yiw5LqG44CM5paH5Lu244CN4oC6IENhcHRhZSIpLCB0ZXh0OiBTdHJpbmcobG9jYWxpemVkOiAi5rKh6IO95a2Y6L+b55u45YaM77yI5rKh5pyJ57uZ55u45YaM55qE5re75Yqg5p2D6ZmQ77yM5oiW6ICF55u45YaM5LiN6K6k6L+Z56eN5qC85byP77yJIikpCiAgICB9CiAgICByZWJ1aWxkSXRlbXMoYW5pbWF0ZWQ6IGZhbHNlKQogIH0KCiAgLy8vIOS7u+WKoeWNoeOAjOW3suWujOaIkOOAjeWQjumdoumCo+WPpe+8muW3suWtmOi/m+ebuOWGjCAvIOW3suWtmOWIsOOAjOaWh+S7tuOAjQogIGZ1bmMgc2F2ZWROb3RlKGZvciBqb2I6IEpvYikgLT4gU3RyaW5nPyB7CiAgICBndWFyZCBsZXQgaWQgPSBqb2IuYXNzZXRJZCwgbGV0IHBsYWNlID0gc2F2ZXIucGxhY2VzW2lkXSBlbHNlIHsgcmV0dXJuIG5pbCB9CiAgICByZXR1cm4gcGxhY2Uua2luZCA9PSAucGhvdG9zID8gU3RyaW5nKGxvY2FsaXplZDogIuW3suWtmOi/m+ebuOWGjCIpIDogU3RyaW5nKGxvY2FsaXplZDogIuW3suWtmOWIsOOAjOaWh+S7tuOAjSIpCiAgfQoKICAvLyBNQVJLOiDntKDmnZDlupMKCiAgLy8vIOmHjeaWsOafpeesrOS4gOmhte+8iOe0oOadkOW6k+WPmOS6huOAgeaNouS6huexu+Wei++8ieOAguW3sue7j+W+gOS4i+e/u+i/h+eahOadoeaVsOeFp+aXp+eVmeedgAogIGZ1bmMgcmVsb2FkTGlicmFyeSgpIHsKICAgIGd1YXJkIGxldCBjb3JlIGVsc2UgeyByZXR1cm4gfQogICAgbGV0IGxpbWl0ID0gbWF4KFNlbGYubGlicmFyeVBhZ2UsIFVJbnQzMihwaG9uZUFzc2V0cy5jb3VudCkpCiAgICBsZXQgcSA9IExpYnJhcnlRdWVyeShraW5kOiBsaWJyYXJ5S2luZC5jb3JlS2luZCwgc2VhcmNoOiBuaWwsIGxpbWl0OiBsaW1pdCwgb2Zmc2V0OiAwKQogICAgZ3VhcmQgbGV0IHBhZ2UgPSB0cnk/IGNvcmUubGlicmFyeShxOiBxKSBlbHNlIHsgcmV0dXJuIH0KICAgIHBob25lQXNzZXRzID0gcGFnZS5pdGVtcy5tYXAoQXNzZXQuaW5pdCkKICAgIHBob25lQXNzZXRUb3RhbCA9IEludChwYWdlLnRvdGFsKQogIH0KCiAgLy8vIOe/u+WIsOW6leS6hu+8muWGjeivu+S4gOmhtQogIGZ1bmMgbG9hZE1vcmVMaWJyYXJ5KCkgewogICAgZ3VhcmQgbGV0IGNvcmUsIHBob25lQXNzZXRzLmNvdW50IDwgcGhvbmVBc3NldFRvdGFsIGVsc2UgeyByZXR1cm4gfQogICAgbGV0IHEgPSBMaWJyYXJ5UXVlcnkoa2luZDogbGlicmFyeUtpbmQuY29yZUtpbmQsIHNlYXJjaDogbmlsLCBsaW1pdDogU2VsZi5saWJyYXJ5UGFnZSwgb2Zmc2V0OiBVSW50MzIocGhvbmVBc3NldHMuY291bnQpKQogICAgZ3VhcmQgbGV0IHBhZ2UgPSB0cnk/IGNvcmUubGlicmFyeShxOiBxKSBlbHNlIHsgcmV0dXJuIH0KICAgIGxldCBrbm93biA9IFNldChwaG9uZUFzc2V0cy5tYXAoXC5pZCkpCiAgICBwaG9uZUFzc2V0cyArPSBwYWdlLml0ZW1zLm1hcChBc3NldC5pbml0KS5maWx0ZXIgeyAha25vd24uY29udGFpbnMoJDAuaWQpIH0KICAgIHBob25lQXNzZXRUb3RhbCA9IEludChwYWdlLnRvdGFsKQogIH0KCiAgZnVuYyBzZXRMaWJyYXJ5S2luZChfIGtpbmQ6IEtpbmRGaWx0ZXIpIHsKICAgIGd1YXJkIGtpbmQgIT0gbGlicmFyeUtpbmQgZWxzZSB7IHJldHVybiB9CiAgICBsaWJyYXJ5S2luZCA9IGtpbmQKICAgIHBob25lQXNzZXRzID0gW10KICAgIHJlbG9hZExpYnJhcnkoKQogICAgcmVsb2FkQ29tcHV0ZXJMaWJyYXJ5KCkKICB9CgogIC8vLyDmkJzntKLmoIfnrb7vvJrlnKjmoLjlv4Pph4zmkJzmiYvmnLrkuIrnmoTntKDmnZDvvIjmoIfpopjjgIHnroDku4vjgIHmoIfnrb7jgIHmnaXmupDvvIkKICBmdW5jIHNlYXJjaExpYnJhcnkoXyB0ZXh0OiBTdHJpbmcpIHsKICAgIGd1YXJkIGxldCBjb3JlIGVsc2UgeyByZXR1cm4gfQogICAgbGV0IHMgPSB0ZXh0LnRyaW1taW5nQ2hhcmFjdGVycyhpbjogLndoaXRlc3BhY2VzKQogICAgZ3VhcmQgIXMuaXNFbXB0eSwgbGV0IHBhZ2UgPSB0cnk/IGNvcmUubGlicmFyeShxOiBMaWJyYXJ5UXVlcnkoa2luZDogbmlsLCBzZWFyY2g6IHMsIGxpbWl0OiA1MCwgb2Zmc2V0OiAwKSkgZWxzZSB7CiAgICAgIHNlYXJjaEhpdHMgPSBbXQogICAgICByZXR1cm4KICAgIH0KICAgIHNlYXJjaEhpdHMgPSBwYWdlLml0ZW1zLm1hcChBc3NldC5pbml0KQogIH0KCiAgLy8vIOS7jue0oOadkOW6k+mHjOWIoOaOie+8iOaWh+S7tuWSjOOAjOaWh+S7tuOAjemHjOmCo+S7veS4gOi1t+WIoO+8m+ebuOWGjOmHjOeahOS4jeWKqO+8iQogIGZ1bmMgZGVsZXRlQXNzZXQoXyBhc3NldDogQXNzZXQpIHsKICAgIGd1YXJkIGxldCBjb3JlIGVsc2UgeyByZXR1cm4gfQogICAgZG8gewogICAgICB0cnkgY29yZS5kZWxldGVBc3NldChpZDogYXNzZXQuaWQsIGRlbGV0ZUZpbGU6IHRydWUpCiAgICAgIHNhdmVyLmZvcmdldChhc3NldC5pZCkKICAgICAgbGlicmFyeVBhdGgucmVtb3ZlQWxsIHsgaWYgY2FzZSBsZXQgLmFzc2V0KGEsIF8pID0gJDAgeyBhLmlkID09IGFzc2V0LmlkIH0gZWxzZSB7IGZhbHNlIH0gfQogICAgfSBjYXRjaCB7CiAgICAgIG5vdGljZSA9IEFwcE5vdGljZSh0aXRsZTogU3RyaW5nKGxvY2FsaXplZDogIuayoeiDveWIoOaOiSIpLCB0ZXh0OiBlcnJvci5sb2NhbGl6ZWREZXNjcmlwdGlvbikKICAgIH0KICB9CgogIC8vIE1BUks6IOiuvue9rgoKICBwcml2YXRlIHN0YXRpYyBsZXQgc2F2ZVRvS2V5ID0gInNhdmVUbyIKCiAgZnVuYyBsb2FkU2V0dGluZ3MoKSB7CiAgICBndWFyZCBsZXQgY29yZSBlbHNlIHsgcmV0dXJuIH0KICAgIGxldCBzID0gY29yZS5zZXR0aW5ncygpCiAgICB2YXIgcCA9IFBob25lU2V0dGluZ3MoKQogICAgcC5jb25jdXJyZW5jeSA9IEludChzLmNvbmN1cnJlbmN5KQogICAgcC5waWNrU2Vjb25kcyA9IEludChzLnBpY2tTZWNvbmRzKQogICAgcC5wcm94eSA9IHMucHJveHlNb2RlID09ICJtYW51YWwiID8gLm1hbnVhbCA6IC5ub25lCiAgICBwLnByb3h5VVJMID0gcy5wcm94eVVybAogICAgcC5xdWFsaXR5ID0gUGhvbmVTZXR0aW5ncy5xdWFsaXRpZXMuZmlyc3QgeyAkMC52YWx1ZSA9PSBzLmRlZmF1bHRRdWFsaXR5IH0/LmxhYmVsID8/ICLmnIDmuIXmmbAiCiAgICBwLmZvcm1hdCA9IFBob25lU2V0dGluZ3MuZm9ybWF0cy5maXJzdCB7ICQwLnZhbHVlID09IHMuZGVmYXVsdEZvcm1hdCB9Py5sYWJlbCA/PyAiTVA0IgogICAgcC5zYXZlVG8gPSBVc2VyRGVmYXVsdHMuc3RhbmRhcmQuc3RyaW5nKGZvcktleTogU2VsZi5zYXZlVG9LZXkpLmZsYXRNYXAoUGhvbmVTZXR0aW5ncy5TYXZlVG8uaW5pdCkgPz8gLnBob3Rvc0FuZEZpbGVzCiAgICBzZXR0aW5ncyA9IHAKICB9CgogIC8vLyDorr7nva7pobXmlLnkuobkuIDpobnvvJrmlbTku73lhpnlm57moLjlv4PvvIjmoLjlv4PmiorotoXlh7rojIPlm7TnmoTlgLzmlLblm57ojIPlm7Tph4zvvInvvIzor7vlm57mnaXlr7npvZAKICBmdW5jIHNhdmVTZXR0aW5ncygpIHsKICAgIFVzZXJEZWZhdWx0cy5zdGFuZGFyZC5zZXQoc2V0dGluZ3Muc2F2ZVRvLnJhd1ZhbHVlLCBmb3JLZXk6IFNlbGYuc2F2ZVRvS2V5KQogICAgZ3VhcmQgbGV0IGNvcmUgZWxzZSB7IHJldHVybiB9CiAgICB2YXIgcyA9IGNvcmUuc2V0dGluZ3MoKQogICAgcy5jb25jdXJyZW5jeSA9IFVJbnQzMihzZXR0aW5ncy5jb25jdXJyZW5jeSkKICAgIHMucGlja1NlY29uZHMgPSBVSW50MzIoc2V0dGluZ3MucGlja1NlY29uZHMpCiAgICBzLnByb3h5TW9kZSA9IHNldHRpbmdzLnByb3h5ID09IC5tYW51YWwgPyAibWFudWFsIiA6ICJub25lIgogICAgcy5wcm94eVVybCA9IHNldHRpbmdzLnByb3h5VVJMCiAgICBzLmRlZmF1bHRRdWFsaXR5ID0gUGhvbmVTZXR0aW5ncy5xdWFsaXRpZXMuZmlyc3QgeyAkMC5sYWJlbCA9PSBzZXR0aW5ncy5xdWFsaXR5IH0/LnZhbHVlID8/ICLmnIDpq5jlj6/nlKgiCiAgICBzLmRlZmF1bHRGb3JtYXQgPSBQaG9uZVNldHRpbmdzLmZvcm1hdHMuZmlyc3QgeyAkMC5sYWJlbCA9PSBzZXR0aW5ncy5mb3JtYXQgfT8udmFsdWUgPz8gIk1QNCIKICAgIGRvIHsKICAgICAgXyA9IHRyeSBjb3JlLnNldFNldHRpbmdzKHM6IHMpCiAgICB9IGNhdGNoIHsKICAgICAgbm90aWNlID0gQXBwTm90aWNlKHRpdGxlOiBTdHJpbmcobG9jYWxpemVkOiAi6K6+572u5rKh6IO95L+d5a2YIiksIHRleHQ6IGVycm9yLmxvY2FsaXplZERlc2NyaXB0aW9uKQogICAgfQogIH0KfQoKZXh0ZW5zaW9uIEtpbmRGaWx0ZXIgewogIC8vLyDmoLjlv4PnmoTntKDmnZDnsbvlnovvvIhuaWwgPSDlhajpg6jvvIkKICB2YXIgY29yZUtpbmQ6IFN0cmluZz8gewogICAgc3dpdGNoIHNlbGYgewogICAgY2FzZSAuYWxsOiBuaWwKICAgIGNhc2UgLnZpZGVvOiAidmlkZW8iCiAgICBjYXNlIC5hdWRpbzogImF1ZGlvIgogICAgY2FzZSAuaW1hZ2U6ICJpbWFnZSIKICAgIH0KICB9Cn0KCmV4dGVuc2lvbiBGb3JtYXRDaG9pY2UgewogIC8vLyDmuIXmmbDluqbvvIjljY/orq7lgLzvvInjgILjgIzmnIDmuIXmmbDjgI3kuI3kvKDvvJpNM1U4IOacieWHoOenjea4heaZsOW6puaXtueFp+ahjOmdouerr+WHuuWAkuiuoeaXtuiuqeS6uumAiQogIHZhciBxdWFsaXR5OiBTdHJpbmc/IHsKICAgIHN3aXRjaCBzZWxmIHsKICAgIGNhc2UgLnAxMDgwOiAiMTA4MHAiCiAgICBjYXNlIC5wNzIwOiAiNzIwcCIKICAgIGRlZmF1bHQ6IG5pbAogICAgfQogIH0KCiAgLy8vIOagvOW8j++8iOWNj+iuruWAvO+8jOWPquWvuee9kemhtemTvuaOpeacieeUqO+8iQogIHZhciBmb3JtYXQ6IFN0cmluZz8gewogICAgc3dpdGNoIHNlbGYgewogICAgY2FzZSAubXAzOiAiTVAzIgogICAgY2FzZSAuYWFjOiAiQUFDIgogICAgY2FzZSAuZmxhYzogIkZMQUMiCiAgICBjYXNlIC53ZWJtOiAiV0VCTSIKICAgIGNhc2UgLm1rdjogIk1LViIKICAgIGNhc2UgLmtlZXA6ICLkv53mjIHljp/moLzlvI8iCiAgICBkZWZhdWx0OiBuaWwKICAgIH0KICB9CgogIHZhciBhdWRpb09ubHk6IEJvb2wgeyBzZWxmID09IC5tcDMgfHwgc2VsZiA9PSAuYWFjIHx8IHNlbGYgPT0gLmZsYWMgfQp9Cg==
+// AppModel 接 Rust 核心：手机本地下载的全部真数据（M3）。
+// - 任务：核心推来的事件 → phoneJobs → 下载页的 items（新的在上面）；暂停、继续、取消、重试、选清晰度、选条目都走核心
+// - 待发列表（App Group 的 outbox.json）：分享扩展存进来的、只能在电脑上下的、等电脑上线的，和手机任务排在一起显示
+// - 素材库：分页查询、按类型、搜索、删除；下完的存相册 /「文件」（SaveService）
+// - 设置：读写核心的设置（同时下载、倒计时、代理、默认清晰度和格式），「存到」记在 UserDefaults
+// - 后台：有手机任务在下就申请 BGContinuedProcessingTask（BackgroundDownloads）；被系统停了，下次回到前台接着下
+import CaptaeKit
+import SwiftUI
+import UIKit
+import os
+
+/// 弹一个系统提醒
+struct AppNotice: Identifiable, Hashable {
+  var id = UUID()
+  var title: String
+  var text: String
+}
+
+/// 输入卡发送以后的结果
+enum SubmitOutcome {
+  /// 交给核心开始下了
+  case added
+  /// 上架版：这个网站要在电脑上下，存进了待发列表
+  case heldForComputer(site: String?)
+  /// 去向是电脑：存进了待发列表，等电脑上线
+  case waitingComputer
+}
+
+extension AppModel {
+  private static let log = Logger(subsystem: "app.captae.mobile", category: "core")
+  /// 一页素材几条（Debug 包可以用启动参数 `-captaePageSize <条数>` 调小，测翻页）
+  static var libraryPage: UInt32 {
+    #if DEBUG
+      let n = UserDefaults.standard.integer(forKey: "captaePageSize")
+      if n > 0 { return UInt32(n) }
+    #endif
+    return 60
+  }
+  /// 被系统停掉时暂停的任务（下次回到前台接着下）
+  private static let interruptedKey = "interruptedJobs"
+
+  // MARK: 打开
+
+  /// 打开核心、读一遍任务、素材库、设置，取走分享扩展存的待发任务
+  func startLocal() {
+    guard core == nil else { return }
+    do {
+      let core = try LocalEngine.open()
+      self.core = core
+      core.setListener(listener: CoreEvents { [weak self] e in self?.apply(e) })
+      #if CAPTAE_FULL
+        // 完整版：把进程内 Python 的 yt-dlp 给核心（M6，Engine/PythonYtDlpHost.swift）
+        core.setYtdlpHost(host: PythonYtDlpHost())
+      #endif
+      let info = core.info()
+      Self.log.info("核心 \(info.version, privacy: .public) 平台 \(info.platform, privacy: .public) 语言 \(info.language, privacy: .public) 证书 \(info.tls, privacy: .public)")
+    } catch {
+      coreError = error.localizedDescription
+      Self.log.error("打开核心失败：\(error.localizedDescription, privacy: .public)")
+      return
+    }
+    background.onExpire = { [weak self] in self?.pauseForInterruption() }
+    loadSettings()
+    startRemote()
+    reloadJobs()
+    reloadLibrary()
+    becameActive()
+  }
+
+  /// App 回到前台：取走待发任务、接着下被系统停掉的、申请后台继续
+  func becameActive() {
+    active = true
+    guard core != nil else { return }
+    background.enteredForeground()
+    setRemoteActive(true)
+    takeOutbox()
+    resumeInterrupted()
+    updateBackground()
+  }
+
+  func resignedActive() {
+    active = false
+    setRemoteActive(false)
+    background.enteredBackground(hasRunning: phoneJobs.values.contains { $0.state == .run || $0.state == .queue })
+  }
+
+  // MARK: 事件
+
+  func apply(_ e: CoreEvent) {
+    switch e {
+    case let .job(m):
+      let isNew = phoneJobs[m.id] == nil
+      phoneJobs[m.id] = Job(m)
+      rebuildItems(animated: isNew)
+      updateBackground()
+    case let .removed(id):
+      phoneJobs[id] = nil
+      rebuildItems(animated: true)
+      updateBackground()
+    case let .finished(id, _, _, assetId):
+      if let assetId { Task { await saveFinished(jobID: id, assetID: assetId) } }
+    case .library:
+      reloadLibrary()
+    case let .notice(_, title, text):
+      notice = AppNotice(title: title, text: text)
+    case .resync:
+      reloadJobs()
+    }
+  }
+
+  func reloadJobs() {
+    guard let core else { return }
+    phoneJobs = Dictionary(uniqueKeysWithValues: core.jobs().map { ($0.id, Job($0)) })
+    rebuildItems(animated: false)
+  }
+
+  /// 下载页的行：待发列表里的 + 手机上的任务，新的在上面。增删时带动画（MOTION c1 / c3），进度变化不带
+  func rebuildItems(animated: Bool) {
+    let queued = phoneJobs.values.filter { $0.state == .queue }.map(\.id).sorted()
+    var list: [DownloadItem] = remoteItems() + outbox.reversed().map(outboxItem)
+    list += phoneJobs.values.sorted { $0.id > $1.id }.map { job in
+      DownloadItem(job: job, placement: .phone, ahead: queued.firstIndex(of: job.id) ?? 0)
+    }
+    waiting = list.filter { $0.hold == .waitingComputer }
+    // 行太多时不做增删动画（布局让位很贵，MOTION 1.6）
+    if animated && list.count <= 40 && Set(list.map(\.id)) != Set(items.map(\.id)) {
+      withAnimation(Motion.listChange) { items = list }
+    } else {
+      items = list
+    }
+  }
+
+  /// 待发列表的一条 → 下载页的一行。配对过电脑时放进电脑那一组（等电脑上线），没配对时放在手机这一组，提示「在电脑上下」
+  private func outboxItem(_ p: PendingDownload) -> DownloadItem {
+    let id = outboxIDs[p.id] ?? {
+      let next = JobID(1 << 62) + JobID(outboxIDs.count)
+      outboxIDs[p.id] = next
+      return next
+    }()
+    let job = Job(
+      id: id, title: p.title ?? Self.shortLink(p.url), src: Self.shortLink(p.url),
+      url: p.url, eng: .ytDlp, fmt: "", thumb: p.thumb, audio: p.audioOnly, state: .queue, phase: .probe,
+      fail: p.site.map { Failure(code: .unsupportedHere, message: "", site: $0) })
+    if computer != nil {
+      return DownloadItem(job: job, placement: .computer, hold: .waitingComputer)
+    }
+    return DownloadItem(job: job, placement: .phone, hold: p.computerOnly || p.target == .computer ? .computerOnly : nil)
+  }
+
+  func pending(for item: DownloadItem) -> PendingDownload? {
+    guard item.device == nil, let uuid = outboxIDs.first(where: { $0.value == item.job.id })?.key else { return nil }
+    return outbox.first { $0.id == uuid }
+  }
+
+  // MARK: 待发列表
+
+  /// 分享扩展存的：去向是手机的交给核心（上架版遇到只能在电脑上下的网站，标成只能在电脑上下、留着）；
+  /// 去向是电脑的、只能在电脑上下的：配对过电脑就走 RemoteHub 的 send（离线进它的「等电脑上线」），没配对的留着
+  func takeOutbox() {
+    guard let core else { return }
+    defer { sendOutboxToComputer() }
+    var failures: [String] = []
+    let left = Outbox.update { list in
+      list = list.filter { p in
+        guard p.target == .phone, !p.computerOnly else { return true }
+        do {
+          _ = try core.add(
+            o: AddOptions(url: p.url, quality: p.quality, format: nil, audioOnly: p.audioOnly, pageUrl: p.pageURL, pageTitle: p.pageURL == nil ? nil : p.title))
+          return false
+        } catch MobileError.Failed(let f) where f.code == "unsupported_here" {
+          return true
+        } catch {
+          failures.append(error.localizedDescription)
+          return false
+        }
+      }
+      for i in list.indices where list[i].target == .phone { list[i].computerOnly = true }
+    }
+    outbox = left
+    rebuildItems(animated: true)
+    if let first = failures.first {
+      notice = AppNotice(title: String(localized: "有一条分享进来的链接没能开始"), text: first)
+    }
+  }
+
+  /// 待发列表里要交给电脑的，配对过电脑就交给 RemoteHub（它负责在线就发、离线排队）
+  func sendOutboxToComputer() {
+    guard hub != nil, computer != nil else { return }
+    let toSend = outbox.filter { $0.target == .computer || $0.computerOnly }
+    guard !toSend.isEmpty else { return }
+    Task {
+      for p in toSend {
+        do {
+          try await sendToComputer(url: p.pageURL ?? p.url, title: p.title, quality: p.quality, audioOnly: p.audioOnly)
+          outbox = Outbox.update { $0.removeAll { $0.id == p.id } }
+        } catch {
+          notice = AppNotice(title: String(localized: "没能发到电脑"), text: error.localizedDescription)
+          break
+        }
+      }
+      rebuildItems(animated: true)
+    }
+  }
+
+  /// 存进待发列表（只能在电脑上下的、发到不在线的电脑的）
+  func hold(_ p: PendingDownload) {
+    outbox = Outbox.update { $0.append(p) }
+    rebuildItems(animated: true)
+  }
+
+  func dropPending(_ item: DownloadItem) {
+    guard let p = pending(for: item) else { return }
+    outbox = Outbox.update { $0.removeAll { $0.id == p.id } }
+    rebuildItems(animated: true)
+  }
+
+  // MARK: 加任务（输入卡）
+
+  /// 读取信息（可以用 `token` 取消），读到了就加进核心。上架版遇到 YouTube 这类网站存进待发列表
+  func submit(url raw: String, target: Placement, format: FormatChoice, token: CancelToken, onProbe: (MobileProbe) -> Void)
+    async throws -> SubmitOutcome
+  {
+    let url = raw.trimmingCharacters(in: .whitespacesAndNewlines)
+    if target == .computer {
+      // 配对过：交给 RemoteHub（在线就发，离线进「等电脑上线」）；没配对：存进待发列表，配对以后发过去
+      if try await sendToComputer(url: url, quality: format.quality, format: format.format, audioOnly: format.audioOnly) {
+        return .waitingComputer
+      }
+      hold(PendingDownload(url: url, target: .computer, quality: format.quality, audioOnly: format.audioOnly))
+      return .waitingComputer
+    }
+    guard let core else {
+      throw MobileError.Failed(detail: MobileFailure(code: "unknown", message: coreError ?? "", action: "none", raw: "", site: nil, reason: nil, brief: nil, startsAt: nil))
+    }
+    do {
+      let probe = try await core.probe(url: url, cancel: token)
+      onProbe(probe)
+      let media = probe.resolvedUrl ?? url
+      let job = try core.add(
+        o: AddOptions(
+          url: media, quality: format.quality, format: format.format, audioOnly: format.audioOnly,
+          pageUrl: probe.resolvedUrl == nil ? nil : url, pageTitle: probe.resolvedUrl == nil ? nil : probe.title))
+      apply(.job(job))
+      return .added
+    } catch MobileError.Failed(let f) where f.code == "unsupported_here" {
+      // 上架版：这个网站要在电脑上下。配对过就直接发给电脑，没配对存着
+      if try await sendToComputer(url: url, quality: format.quality, format: format.format, audioOnly: format.audioOnly) {
+        return .heldForComputer(site: f.site)
+      }
+      hold(PendingDownload(url: url, site: f.site, target: .computer, quality: format.quality, audioOnly: format.audioOnly, computerOnly: true))
+      return .heldForComputer(site: f.site)
+    }
+  }
+
+  // MARK: 任务操作
+
+  /// 任务卡、详情、长按菜单上的操作
+  func perform(_ action: JobCardAction, on item: DownloadItem) {
+    if case .open = action {
+      detail = item
+      return
+    }
+    if case .moveToComputer = action {
+      // 手机上的交给电脑：发过去（离线进「等电脑上线」），手机上这一条取消掉
+      Task {
+        do {
+          guard try await sendToComputer(url: item.job.url, title: item.job.untitled ? nil : item.job.title, quality: nil, audioOnly: item.job.audio) else { return }
+          if item.hold == nil { try? core?.action(id: item.job.id, action: item.job.state.isActive ? .cancel : .remove) } else { dropPending(item) }
+        } catch {
+          notice = AppNotice(title: String(localized: "没能发到电脑"), text: error.localizedDescription)
+        }
+      }
+      return
+    }
+    if item.placement == .computer && item.device != nil {
+      performRemote(action, on: item)
+      return
+    }
+    if item.hold != nil {
+      switch action {
+      case .cancel: dropPending(item)
+      case .copyLink: UIPasteboard.general.string = item.job.url
+      case .note: openPairing()
+      default: break
+      }
+      return
+    }
+    guard let core, item.placement == .phone else { return }
+    let j = item.job
+    do {
+      switch action {
+      case .open:
+        break
+      case .toggle:
+        try core.action(id: j.id, action: .toggle)
+      case .cancel:
+        try core.action(id: j.id, action: j.state.isActive ? .cancel : .remove)
+      case let .pick(k):
+        try core.setVariant(id: j.id, index: UInt32(k))
+      case .pickNow:
+        try core.action(id: j.id, action: .pickGo)
+      case .startNow:
+        try core.action(id: j.id, action: .now)
+      case .stop:
+        try core.action(id: j.id, action: .stop)
+      case .moveToPhone, .moveToComputer:
+        break
+      case .copyLink:
+        UIPasteboard.general.string = j.url
+      case .note:
+        switch j.failAction {
+        case .login, .verify, .useComputer, .useExtension: openPairing()
+        case .copyError: UIPasteboard.general.string = j.fail?.raw.isEmpty == false ? j.fail?.raw : j.fail?.message
+        default: try core.action(id: j.id, action: .retry)
+        }
+      }
+    } catch {
+      notice = AppNotice(title: String(localized: "没能完成"), text: error.localizedDescription)
+    }
+  }
+
+  /// 播放列表：选好的条目各成一个任务
+  func choose(_ entryIDs: [String], in item: DownloadItem) {
+    if let device = item.device, let hub {
+      Task {
+        do { _ = try await hub.remoteChooseEntries(device: device, id: item.job.id, ids: entryIDs) } catch {
+          notice = AppNotice(title: String(localized: "没能完成"), text: error.localizedDescription)
+        }
+      }
+      return
+    }
+    guard let core else { return }
+    do {
+      for j in try core.chooseEntries(id: item.job.id, ids: entryIDs) { apply(.job(j)) }
+    } catch {
+      notice = AppNotice(title: String(localized: "没能完成"), text: error.localizedDescription)
+    }
+  }
+
+  func log(of item: DownloadItem) -> [MobileLogLine] {
+    guard item.hold == nil else { return [] }
+    if let device = item.device { return hub?.remoteJobLog(device: device, id: item.job.id) ?? [] }
+    return item.placement == .phone ? core?.jobLog(id: item.job.id) ?? [] : []
+  }
+
+  func pauseAll() { core?.pauseAll() }
+  func resumeAll() { core?.resumeAll() }
+
+  /// 清空已完成：从列表里去掉下完的（素材库里的不动）
+  func clearDone() {
+    guard let core else { return }
+    for j in phoneJobs.values where j.state == .done {
+      try? core.action(id: j.id, action: .remove)
+    }
+  }
+
+  func openPairing() {
+    pairing = PairingSession(start: .scan)
+  }
+
+  // MARK: 后台
+
+  func updateBackground() {
+    background.update(running: phoneJobs.values.filter { $0.state == .run }.sorted { $0.id < $1.id }, active: active)
+  }
+
+  /// 系统停掉了后台继续：暂停在下的（下到一半的文件、分片都留着），记下来下次接着下
+  private func pauseForInterruption() {
+    guard let core else { return }
+    let ids = phoneJobs.values.filter { $0.state == .run || $0.state == .queue }.map(\.id)
+    for id in ids { try? core.action(id: id, action: .pause) }
+    UserDefaults.standard.set(ids.map { NSNumber(value: $0) }, forKey: Self.interruptedKey)
+  }
+
+  /// 接着下上次被系统停掉的（用户自己暂停的不动）；网络断了失败的再试一次
+  private func resumeInterrupted() {
+    guard let core, let ids = UserDefaults.standard.array(forKey: Self.interruptedKey) as? [NSNumber] else { return }
+    UserDefaults.standard.removeObject(forKey: Self.interruptedKey)
+    for n in ids {
+      guard let j = phoneJobs[n.uint64Value] else { continue }
+      if j.state == .pause {
+        try? core.action(id: j.id, action: .resume)
+      } else if j.state == .failed, j.fail?.code == .network {
+        try? core.action(id: j.id, action: .retry)
+      }
+    }
+  }
+
+  // MARK: 存相册 /「文件」
+
+  private func saveFinished(jobID: JobID, assetID: Int64) async {
+    guard let core, let m = try? core.asset(id: assetID) else { return }
+    let asset = Asset(m)
+    let photos = settings.saveTo == .photosAndFiles
+    let place = await saver.save(asset, photos: photos)
+    if place == nil {
+      notice = AppNotice(title: String(localized: "没能存好"), text: String(localized: "文件在素材库里，可以在素材详情里分享出去"))
+    } else if photos && asset.kind != .audio && place?.kind == .files {
+      notice = AppNotice(
+        title: String(localized: "存到了「文件」› Captae"), text: String(localized: "没能存进相册（没有给相册的添加权限，或者相册不认这种格式）"))
+    }
+    rebuildItems(animated: false)
+  }
+
+  /// 任务卡「已完成」后面那句：已存进相册 / 已存到「文件」
+  func savedNote(for job: Job) -> String? {
+    guard let id = job.assetId, let place = saver.places[id] else { return nil }
+    return place.kind == .photos ? String(localized: "已存进相册") : String(localized: "已存到「文件」")
+  }
+
+  // MARK: 素材库
+
+  /// 重新查第一页（素材库变了、换了类型）。已经往下翻过的条数照旧留着
+  func reloadLibrary() {
+    guard let core else { return }
+    let limit = max(Self.libraryPage, UInt32(phoneAssets.count))
+    let q = LibraryQuery(kind: libraryKind.coreKind, search: nil, limit: limit, offset: 0)
+    guard let page = try? core.library(q: q) else { return }
+    phoneAssets = page.items.map(Asset.init)
+    phoneAssetTotal = Int(page.total)
+  }
+
+  /// 翻到底了：再读一页
+  func loadMoreLibrary() {
+    guard let core, phoneAssets.count < phoneAssetTotal else { return }
+    let q = LibraryQuery(kind: libraryKind.coreKind, search: nil, limit: Self.libraryPage, offset: UInt32(phoneAssets.count))
+    guard let page = try? core.library(q: q) else { return }
+    let known = Set(phoneAssets.map(\.id))
+    phoneAssets += page.items.map(Asset.init).filter { !known.contains($0.id) }
+    phoneAssetTotal = Int(page.total)
+  }
+
+  func setLibraryKind(_ kind: KindFilter) {
+    guard kind != libraryKind else { return }
+    libraryKind = kind
+    phoneAssets = []
+    reloadLibrary()
+    reloadComputerLibrary()
+  }
+
+  /// 搜索标签：在核心里搜手机上的素材（标题、简介、标签、来源）
+  func searchLibrary(_ text: String) {
+    guard let core else { return }
+    let s = text.trimmingCharacters(in: .whitespaces)
+    guard !s.isEmpty, let page = try? core.library(q: LibraryQuery(kind: nil, search: s, limit: 50, offset: 0)) else {
+      searchHits = []
+      return
+    }
+    searchHits = page.items.map(Asset.init)
+  }
+
+  /// 从素材库里删掉（文件和「文件」里那份一起删；相册里的不动）
+  func deleteAsset(_ asset: Asset) {
+    guard let core else { return }
+    do {
+      try core.deleteAsset(id: asset.id, deleteFile: true)
+      saver.forget(asset.id)
+      libraryPath.removeAll { if case let .asset(a, _) = $0 { a.id == asset.id } else { false } }
+    } catch {
+      notice = AppNotice(title: String(localized: "没能删掉"), text: error.localizedDescription)
+    }
+  }
+
+  // MARK: 设置
+
+  private static let saveToKey = "saveTo"
+
+  func loadSettings() {
+    guard let core else { return }
+    let s = core.settings()
+    var p = PhoneSettings()
+    p.concurrency = Int(s.concurrency)
+    p.pickSeconds = Int(s.pickSeconds)
+    p.proxy = s.proxyMode == "manual" ? .manual : .none
+    p.proxyURL = s.proxyUrl
+    p.quality = PhoneSettings.qualities.first { $0.value == s.defaultQuality }?.label ?? "最清晰"
+    p.format = PhoneSettings.formats.first { $0.value == s.defaultFormat }?.label ?? "MP4"
+    p.saveTo = UserDefaults.standard.string(forKey: Self.saveToKey).flatMap(PhoneSettings.SaveTo.init) ?? .photosAndFiles
+    settings = p
+  }
+
+  /// 设置页改了一项：整份写回核心（核心把超出范围的值收回范围里），读回来对齐
+  func saveSettings() {
+    UserDefaults.standard.set(settings.saveTo.rawValue, forKey: Self.saveToKey)
+    guard let core else { return }
+    var s = core.settings()
+    s.concurrency = UInt32(settings.concurrency)
+    s.pickSeconds = UInt32(settings.pickSeconds)
+    s.proxyMode = settings.proxy == .manual ? "manual" : "none"
+    s.proxyUrl = settings.proxyURL
+    s.defaultQuality = PhoneSettings.qualities.first { $0.label == settings.quality }?.value ?? "最高可用"
+    s.defaultFormat = PhoneSettings.formats.first { $0.label == settings.format }?.value ?? "MP4"
+    do {
+      _ = try core.setSettings(s: s)
+    } catch {
+      notice = AppNotice(title: String(localized: "设置没能保存"), text: error.localizedDescription)
+    }
+  }
+}
+
+extension KindFilter {
+  /// 核心的素材类型（nil = 全部）
+  var coreKind: String? {
+    switch self {
+    case .all: nil
+    case .video: "video"
+    case .audio: "audio"
+    case .image: "image"
+    }
+  }
+}
+
+extension FormatChoice {
+  /// 清晰度（协议值）。「最清晰」不传：M3U8 有几种清晰度时照桌面端出倒计时让人选
+  var quality: String? {
+    switch self {
+    case .p1080: "1080p"
+    case .p720: "720p"
+    default: nil
+    }
+  }
+
+  /// 格式（协议值，只对网页链接有用）
+  var format: String? {
+    switch self {
+    case .mp3: "MP3"
+    case .aac: "AAC"
+    case .flac: "FLAC"
+    case .webm: "WEBM"
+    case .mkv: "MKV"
+    case .keep: "保持原格式"
+    default: nil
+    }
+  }
+
+  var audioOnly: Bool { self == .mp3 || self == .aac || self == .flac }
+}
