@@ -1,0 +1,65 @@
+name: iOS 完整版（M6）
+
+# 在 macOS 机器上编 iOS 完整版（CAPTAE_FULL：进程内 Python + yt-dlp），出未签名 IPA。
+# 签名在装机时做（自签证书），这里 CODE_SIGNING_ALLOWED=NO。
+# 手动触发，或推 ios-full-m6 分支时自动跑。
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ios-full-m6]
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rust iOS 目标
+        run: |
+          rustup target add aarch64-apple-ios aarch64-apple-ios-sim
+          cargo --version
+
+      - name: XcodeGen
+        run: brew install xcodegen
+
+      - name: 编 Rust 核心（xcframework + Swift 绑定）
+        run: scripts/mobile/build-rust-ios.sh --debug
+
+      - name: 下载 CPython 和 yt-dlp
+        run: scripts/mobile/fetch-python-ios.sh
+
+      - name: 生成工程
+        working-directory: apps/ios
+        run: xcodegen generate
+
+      - name: 编模拟器版（完整版，验 Swift / Python 桥能过编译）
+        working-directory: apps/ios
+        run: |
+          xcodebuild -project Captae.xcodeproj -scheme Captae \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath ../../target/ios-dd \
+            CODE_SIGNING_ALLOWED=NO \
+            SWIFT_ACTIVE_COMPILATION_CONDITIONS="DEBUG CAPTAE_FULL" \
+            build
+
+      - name: 编真机版并打未签名 IPA
+        working-directory: apps/ios
+        run: |
+          xcodebuild -project Captae.xcodeproj -scheme Captae \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath ../../target/ios-dd-device \
+            CODE_SIGNING_ALLOWED=NO \
+            SWIFT_ACTIVE_COMPILATION_CONDITIONS="CAPTAE_FULL" \
+            build
+          APP=$(find ../../target/ios-dd-device/Build/Products -name 'Captae.app' -type d | head -1)
+          mkdir -p ../../target/ipa/Payload
+          cp -R "$APP" ../../target/ipa/Payload/
+          cd ../../target/ipa && zip -qr ../Captae-full-unsigned.ipa Payload
+
+      - name: 上传 IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: Captae-full-unsigned-ipa
+          path: target/Captae-full-unsigned.ipa
+          if-no-files-found: error
