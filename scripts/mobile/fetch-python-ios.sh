@@ -45,6 +45,17 @@ else
   echo "Python 已在 $OUT/python，跳过（--force 重新下）"
 fi
 
+# BeeWare 把 module.modulemap 放在 Python.framework/Headers/ 里，Swift 显式模块扫描
+# 只认 Modules/module.modulemap，缺了它 import Python 报
+# "unable to resolve module dependency: 'Python'"（Actions #14 实测）。补一份过去。
+for fw in "$OUT/python/Python.xcframework"/*/Python.framework; do
+  if [[ -f "$fw/Headers/module.modulemap" && ! -f "$fw/Modules/module.modulemap" ]]; then
+    mkdir -p "$fw/Modules"
+    cp "$fw/Headers/module.modulemap" "$fw/Modules/module.modulemap"
+    echo "  已补 Modules/module.modulemap：$fw"
+  fi
+done
+
 # ---------- yt-dlp ----------
 if [[ "$FORCE" == "--force" || ! -f "$OUT/ytdlp/yt-dlp.pyz" || "$(cat "$OUT/ytdlp/version" 2>/dev/null)" != "$YTDLP_VER" ]]; then
   echo "下载 yt-dlp $YTDLP_VER（zipapp）…"
