@@ -156,6 +156,9 @@ targets:
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
         GENERATE_INFOPLIST_FILE: NO
+        # 「装 Python 标准库」后构建脚本要读仓库根 target/mobile 并写进 .app，
+        # 项目级的脚本沙盒会拦（Actions #18 实测 deny 读脚本文件）；CaptaeKit 已是 NO，同理关掉
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
         # 分享扩展从 App 的 Frameworks 里找 CaptaeKit
         LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks"
       configs:
