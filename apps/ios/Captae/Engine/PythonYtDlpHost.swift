@@ -1,1 +1,119 @@
-Ly8gaU9TIOWujOaVtOeJiO+8iE0277yMZG9jcy9JT1MtRlVMTC5tZO+8ie+8mnl0LWRscCDnmoTlrr/kuLvlrp7njrDigJTigJTlnKggQXBwIOi/m+eoi+mHjOW1jCBDUHl0aG9uIOi3kSB5dC1kbHDjgIIKLy8g5Y+q5ZyoIENBUFRBRV9GVUxMIOaehOW7uumHjOe8luivke+8m+S4iuaetueJiOayoeaciei/meS4quaWh+S7tumHjOeahOS7u+S9leS4nOilv+OAggovLwovLyDlgZrms5XvvIjku47lnKggaU9TIOS4iuecn+i3kemAmiB5dC1kbHAg55qE6aG555uu5a2m55qE77yM6KeB6K6+6K6h5paH5qGj77yJ77yaCi8vIC0gaU9TIOi1t+S4jeS6huWtkOi/m+eoi++8iENQeXRob24g6Ieq5bex6YO95Lya5oqlICJpb3MgZG9lcyBub3Qgc3VwcG9ydCBwcm9jZXNzZXMi77yJ77yM5omA5Lul6Kej6YeK5Zmo5Y+q6IO9Ci8vICAg5bWM6L+bIEFwcCDov5vnqIvvvJpCZWVXYXJlIFB5dGhvbi1BcHBsZS1zdXBwb3J0IOeahCBQeXRob24ueGNmcmFtZXdvcmvvvIhDUHl0aG9uIDMuMTPvvIxQRVAgNzMw77yJ44CCCi8vIC0geXQtZGxwIOaYr+e6ryBQeXRob27vvJrlrpjmlrkgemlwYXBw77yIeXQtZGxwLnB5eu+8ieaUvui/myBzeXMucGF0aCDlsLHog70gaW1wb3J077yM5LiN55So6KOFIHBpcCDljIXjgIIKLy8gLSDmoIflh4blupPjgIHkuozov5vliLbmqKHlnZfjgIFDQSDljIXnlLEgc2NyaXB0cy9pbnN0YWxsLXB5dGhvbi1zdGRsaWIuc2gg5Zyo5p6E5bu65pe26KOF6L+bIEFwcO+8mgovLyAgIFBZVEhPTkhPTUUg5oyH5Yiw5YyF6YeM55qEIHB5dGhvbi1ob21l77yMU1NMX0NFUlRfRklMRSDmjIfliLAgY2FjZXJ0LnBlbeOAggovLyAtIOi/memHjOWPquiwgyBjYXB0YWVfeXRkbHAucHkg55qEIHByb2JlKCnvvIjlj6ror7vkv6Hmga/jgIHkuI3kuIvovb3vvInvvIzkuIvovb3nlLEgUnVzdCDmoLjlv4PnmoTnm7Tpk77lvJXmk47lgZrjgIIKI2lmIENBUFRBRV9GVUxMCiAgaW1wb3J0IENhcHRhZUtpdAogIGltcG9ydCBGb3VuZGF0aW9uCiAgaW1wb3J0IFB5dGhvbgoKICAvLy8gUnVzdCDmoLjlv4PnmoQgWXREbHBIb3N077yIVW5pRkZJIOWklumDqOaOpeWPo++8ie+8mnByb2JlIOWcqOS4gOadoeS4k+eUqOS4suihjOmYn+WIl+S4iui3ke+8jAogIC8vLyDop6Pph4rlmajmlbTkuKogQXBwIOeUn+WRveWRqOacn+WPquWQr+WKqOS4gOasoe+8iENQeXRob24g5LiN5pSv5oyB5Y+N5aSN5Yid5aeL5YyW77yJ44CCCiAgZmluYWwgY2xhc3MgUHl0aG9uWXREbHBIb3N0OiBZdERscEhvc3QgewogICAgcHJpdmF0ZSBsZXQgcXVldWUgPSBEaXNwYXRjaFF1ZXVlKGxhYmVsOiAiYXBwLmNhcHRhZS5weXRob24iKQogICAgcHJpdmF0ZSB2YXIgc3RhcnRlZCA9IGZhbHNlCiAgICBwcml2YXRlIHZhciBzdGFydEVycm9yOiBTdHJpbmc/CgogICAgZnVuYyBwcm9iZSh1cmw6IFN0cmluZykgdGhyb3dzIC0+IFN0cmluZyB7CiAgICAgIHRyeSBxdWV1ZS5zeW5jIHsgdHJ5IHByb2JlTG9ja2VkKHVybDogdXJsKSB9CiAgICB9CgogICAgLy8gTUFSSzog6Kej6YeK5Zmo5ZCv5YqoCgogICAgcHJpdmF0ZSBmdW5jIHN0YXJ0SWZOZWVkZWQoKSB0aHJvd3MgewogICAgICBpZiBzdGFydGVkIHsgcmV0dXJuIH0KICAgICAgaWYgbGV0IHN0YXJ0RXJyb3IgeyB0aHJvdyBTZWxmLmZhaWwoc3RhcnRFcnJvcikgfQogICAgICBkbyB7CiAgICAgICAgdHJ5IHN0YXJ0KCkKICAgICAgICBzdGFydGVkID0gdHJ1ZQogICAgICB9IGNhdGNoIHsKICAgICAgICBzdGFydEVycm9yID0gKGVycm9yIGFzPyBMb2NhbGl6ZWRFcnJvcik/LmVycm9yRGVzY3JpcHRpb24gPz8gIlwoZXJyb3IpIgogICAgICAgIHRocm93IGVycm9yCiAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1bmMgc3RhcnQoKSB0aHJvd3MgewogICAgICBsZXQgYnVuZGxlID0gQnVuZGxlLm1haW4uYnVuZGxlUGF0aAogICAgICBsZXQgaG9tZSA9IGJ1bmRsZSArICIvcHl0aG9uLWhvbWUiCiAgICAgIGxldCBweXogPSBidW5kbGUgKyAiL3l0LWRscC5weXoiCiAgICAgIGd1YXJkIEZpbGVNYW5hZ2VyLmRlZmF1bHQuZmlsZUV4aXN0cyhhdFBhdGg6IGhvbWUgKyAiL2xpYiIpLAogICAgICAgIEZpbGVNYW5hZ2VyLmRlZmF1bHQuZmlsZUV4aXN0cyhhdFBhdGg6IHB5eiksCiAgICAgICAgRmlsZU1hbmFnZXIuZGVmYXVsdC5maWxlRXhpc3RzKGF0UGF0aDogYnVuZGxlICsgIi9jYXB0YWVfeXRkbHAucHkiKQogICAgICBlbHNlIHsKICAgICAgICB0aHJvdyBTZWxmLmZhaWwoU3RyaW5nKGxvY2FsaXplZDogIuWujOaVtOeJiOeahCBQeXRob24g57uE5Lu25rKh6KOF6L+bIEFwcO+8iOaehOW7uuaXtuimgeWFiOi3kSBmZXRjaC1weXRob24taW9zLnNo77yJIikpCiAgICAgIH0KICAgICAgc2V0ZW52KCJQWVRIT05IT01FIiwgaG9tZSwgMSkKICAgICAgc2V0ZW52KCJQWVRIT05QQVRIIiwgYnVuZGxlLCAxKQogICAgICBzZXRlbnYoIlBZVEhPTkRPTlRXUklURUJZVEVDT0RFIiwgIjEiLCAxKSAgLy8gQXBwIOWMheWPquivu++8jOS4jeiDveWGmSAucHljCiAgICAgIHNldGVudigiUFlUSE9OVVRGOCIsICIxIiwgMSkKICAgICAgc2V0ZW52KCJDQVBUQUVfWVRETFBfUFlaIiwgcHl6LCAxKQogICAgICBzZXRlbnYoIlNTTF9DRVJUX0ZJTEUiLCBidW5kbGUgKyAiL2NhY2VydC5wZW0iLCAxKQogICAgICBQeV9Jbml0aWFsaXplKCkKICAgICAgZ3VhcmQgUHlfSXNJbml0aWFsaXplZCgpICE9IDAgZWxzZSB7CiAgICAgICAgdGhyb3cgU2VsZi5mYWlsKFN0cmluZyhsb2NhbGl6ZWQ6ICJQeXRob24g6Kej6YeK5Zmo5rKh6IO95ZCv5YqoIikpCiAgICAgIH0KICAgICAgLy8g5Li757q/56iL55qEIEdJTCDmlL7mjonvvIzkuYvlkI7mr4/mrKHosIPnlKjoh6rlt7EgUHlHSUxTdGF0ZV9FbnN1cmUKICAgICAgUHlFdmFsX1NhdmVUaHJlYWQoKQogICAgfQoKICAgIC8vIE1BUks6IOiwgyBjYXB0YWVfeXRkbHAucHJvYmUKCiAgICBwcml2YXRlIGZ1bmMgcHJvYmVMb2NrZWQodXJsOiBTdHJpbmcpIHRocm93cyAtPiBTdHJpbmcgewogICAgICB0cnkgc3RhcnRJZk5lZWRlZCgpCiAgICAgIGxldCBnaWwgPSBQeUdJTFN0YXRlX0Vuc3VyZSgpCiAgICAgIGRlZmVyIHsgUHlHSUxTdGF0ZV9SZWxlYXNlKGdpbCkgfQoKICAgICAgZ3VhcmQgbGV0IG1vZHVsZSA9IFB5SW1wb3J0X0ltcG9ydE1vZHVsZSgiY2FwdGFlX3l0ZGxwIikgZWxzZSB7CiAgICAgICAgdGhyb3cgU2VsZi5mYWlsKFN0cmluZyhsb2NhbGl6ZWQ6ICJ5dC1kbHAg5qGl5rKh6IO95Yqg6L2977yaXChTZWxmLnB5dGhvbkVycm9yKCkpIikpCiAgICAgIH0KICAgICAgZGVmZXIgeyBQeV9EZWNSZWYobW9kdWxlKSB9CiAgICAgIGd1YXJkIGxldCBmbiA9IFB5T2JqZWN0X0dldEF0dHJTdHJpbmcobW9kdWxlLCAicHJvYmUiKSBlbHNlIHsKICAgICAgICB0aHJvdyBTZWxmLmZhaWwoU3RyaW5nKGxvY2FsaXplZDogInl0LWRscCDmoaXph4zmsqHmnIkgcHJvYmXvvJpcKFNlbGYucHl0aG9uRXJyb3IoKSkiKSkKICAgICAgfQogICAgICBkZWZlciB7IFB5X0RlY1JlZihmbikgfQogICAgICBndWFyZCBsZXQgYXJncyA9IFB5VHVwbGVfUGFjaygxLCBQeVVuaWNvZGVfRnJvbVN0cmluZyh1cmwpKSBlbHNlIHsKICAgICAgICB0aHJvdyBTZWxmLmZhaWwoU2VsZi5weXRob25FcnJvcigpKQogICAgICB9CiAgICAgIGRlZmVyIHsgUHlfRGVjUmVmKGFyZ3MpIH0KICAgICAgZ3VhcmQgbGV0IHJlc3VsdCA9IFB5T2JqZWN0X0NhbGxPYmplY3QoZm4sIGFyZ3MpIGVsc2UgewogICAgICAgIC8vIHl0LWRscCDoh6rlt7HnmoTmiqXplJnvvIjopoHnmbvlvZXjgIHlnLDljLrpmZDliLbjgIHop4bpopHliKDpmaTigKbigKbvvInljp/mlofluKblm57ljrvnu5nnlYzpnaIKICAgICAgICB0aHJvdyBTZWxmLmZhaWwoU2VsZi5weXRob25FcnJvcigpKQogICAgICB9CiAgICAgIGRlZmVyIHsgUHlfRGVjUmVmKHJlc3VsdCkgfQogICAgICBndWFyZCBsZXQgY3N0ciA9IFB5VW5pY29kZV9Bc1VURjgocmVzdWx0KSBlbHNlIHsKICAgICAgICB0aHJvdyBTZWxmLmZhaWwoU3RyaW5nKGxvY2FsaXplZDogInl0LWRscCDov5Tlm57nmoTkuI3mmK/mloflrZciKSkKICAgICAgfQogICAgICByZXR1cm4gU3RyaW5nKGNTdHJpbmc6IGNzdHIpCiAgICB9CgogICAgLy8vIOW9k+WJjSBQeXRob24g5byC5bi46L2s5oiQ5LiA5Y+l6K+d77yI5Y+W5byC5bi45YC855qE5paH5a2X6KGo56S677yM5riF5o6J5byC5bi454q25oCB77yJCiAgICBwcml2YXRlIHN0YXRpYyBmdW5jIHB5dGhvbkVycm9yKCkgLT4gU3RyaW5nIHsKICAgICAgdmFyIHR5cGU6IFVuc2FmZU11dGFibGVQb2ludGVyPFB5T2JqZWN0Pj8KICAgICAgdmFyIHZhbHVlOiBVbnNhZmVNdXRhYmxlUG9pbnRlcjxQeU9iamVjdD4/CiAgICAgIHZhciB0YjogVW5zYWZlTXV0YWJsZVBvaW50ZXI8UHlPYmplY3Q+PwogICAgICBQeUVycl9GZXRjaCgmdHlwZSwgJnZhbHVlLCAmdGIpCiAgICAgIGRlZmVyIHsKICAgICAgICBpZiBsZXQgdHlwZSB7IFB5X0RlY1JlZih0eXBlKSB9CiAgICAgICAgaWYgbGV0IHZhbHVlIHsgUHlfRGVjUmVmKHZhbHVlKSB9CiAgICAgICAgaWYgbGV0IHRiIHsgUHlfRGVjUmVmKHRiKSB9CiAgICAgIH0KICAgICAgZ3VhcmQgbGV0IHZhbHVlLCBsZXQgc3RyID0gUHlPYmplY3RfU3RyKHZhbHVlKSBlbHNlIHsgcmV0dXJuIFN0cmluZyhsb2NhbGl6ZWQ6ICLmnKrnn6XplJnor68iKSB9CiAgICAgIGRlZmVyIHsgUHlfRGVjUmVmKHN0cikgfQogICAgICBndWFyZCBsZXQgY3N0ciA9IFB5VW5pY29kZV9Bc1VURjgoc3RyKSBlbHNlIHsgcmV0dXJuIFN0cmluZyhsb2NhbGl6ZWQ6ICLmnKrnn6XplJnor68iKSB9CiAgICAgIHJldHVybiBTdHJpbmcoY1N0cmluZzogY3N0cikKICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyBmdW5jIGZhaWwoXyBtZXNzYWdlOiBTdHJpbmcpIC0+IE1vYmlsZUVycm9yIHsKICAgICAgLkZhaWxlZCgKICAgICAgICBkZXRhaWw6IE1vYmlsZUZhaWx1cmUoCiAgICAgICAgICBjb2RlOiAieXRkbHAiLCBtZXNzYWdlOiBtZXNzYWdlLCBhY3Rpb246ICJub25lIiwgcmF3OiBtZXNzYWdlLCBzaXRlOiBuaWwsIHJlYXNvbjogbmlsLCBicmllZjogbmlsLAogICAgICAgICAgc3RhcnRzQXQ6IG5pbCkpCiAgICB9CiAgfQojZW5kaWYK
+// iOS 完整版（M6，docs/IOS-FULL.md）：yt-dlp 的宿主实现——在 App 进程里嵌 CPython 跑 yt-dlp。
+// 只在 CAPTAE_FULL 构建里编译；上架版没有这个文件里的任何东西。
+//
+// 做法（从在 iOS 上真跑通 yt-dlp 的项目学的，见设计文档）：
+// - iOS 起不了子进程（CPython 自己都会报 "ios does not support processes"），所以解释器只能
+//   嵌进 App 进程：BeeWare Python-Apple-support 的 Python.xcframework（CPython 3.13，PEP 730）。
+// - yt-dlp 是纯 Python：官方 zipapp（yt-dlp.pyz）放进 sys.path 就能 import，不用装 pip 包。
+// - 标准库、二进制模块、CA 包由 scripts/install-python-stdlib.sh 在构建时装进 App：
+//   PYTHONHOME 指到包里的 python-home，SSL_CERT_FILE 指到 cacert.pem。
+// - 这里只调 captae_ytdlp.py 的 probe()（只读信息、不下载），下载由 Rust 核心的直链引擎做。
+#if CAPTAE_FULL
+  import CaptaeKit
+  import Foundation
+  import Python
+
+  /// Rust 核心的 YtDlpHost（UniFFI 外部接口）：probe 在一条专用串行队列上跑，
+  /// 解释器整个 App 生命周期只启动一次（CPython 不支持反复初始化）。
+  final class PythonYtDlpHost: YtDlpHost {
+    private let queue = DispatchQueue(label: "app.captae.python")
+    private var started = false
+    private var startError: String?
+
+    func probe(url: String) throws -> String {
+      try queue.sync { try probeLocked(url: url) }
+    }
+
+    // MARK: 解释器启动
+
+    private func startIfNeeded() throws {
+      if started { return }
+      if let startError { throw Self.fail(startError) }
+      do {
+        try start()
+        started = true
+      } catch {
+        startError = (error as? LocalizedError)?.errorDescription ?? "\(error)"
+        throw error
+      }
+    }
+
+    private func start() throws {
+      let bundle = Bundle.main.bundlePath
+      let home = bundle + "/python-home"
+      let pyz = bundle + "/yt-dlp.pyz"
+      guard FileManager.default.fileExists(atPath: home + "/lib"),
+        FileManager.default.fileExists(atPath: pyz),
+        FileManager.default.fileExists(atPath: bundle + "/captae_ytdlp.py")
+      else {
+        throw Self.fail(String(localized: "完整版的 Python 组件没装进 App（构建时要先跑 fetch-python-ios.sh）"))
+      }
+      setenv("PYTHONHOME", home, 1)
+      setenv("PYTHONPATH", bundle, 1)
+      setenv("PYTHONDONTWRITEBYTECODE", "1", 1)  // App 包只读，不能写 .pyc
+      setenv("PYTHONUTF8", "1", 1)
+      setenv("CAPTAE_YTDLP_PYZ", pyz, 1)
+      setenv("SSL_CERT_FILE", bundle + "/cacert.pem", 1)
+      Py_Initialize()
+      guard Py_IsInitialized() != 0 else {
+        throw Self.fail(String(localized: "Python 解释器没能启动"))
+      }
+      // 主线程的 GIL 放掉，之后每次调用自己 PyGILState_Ensure
+      PyEval_SaveThread()
+    }
+
+    // MARK: 调 captae_ytdlp.probe
+
+    private func probeLocked(url: String) throws -> String {
+      try startIfNeeded()
+      let gil = PyGILState_Ensure()
+      defer { PyGILState_Release(gil) }
+
+      guard let module = PyImport_ImportModule("captae_ytdlp") else {
+        throw Self.fail(String(localized: "yt-dlp 桥没能加载：\(Self.pythonError())"))
+      }
+      defer { Py_DecRef(module) }
+      guard let fn = PyObject_GetAttrString(module, "probe") else {
+        throw Self.fail(String(localized: "yt-dlp 桥里没有 probe：\(Self.pythonError())"))
+      }
+      defer { Py_DecRef(fn) }
+      guard let args = PyTuple_Pack(1, PyUnicode_FromString(url)) else {
+        throw Self.fail(Self.pythonError())
+      }
+      defer { Py_DecRef(args) }
+      guard let result = PyObject_CallObject(fn, args) else {
+        // yt-dlp 自己的报错（要登录、地区限制、视频删除……）原文带回去给界面
+        throw Self.fail(Self.pythonError())
+      }
+      defer { Py_DecRef(result) }
+      guard let cstr = PyUnicode_AsUTF8(result) else {
+        throw Self.fail(String(localized: "yt-dlp 返回的不是文字"))
+      }
+      return String(cString: cstr)
+    }
+
+    /// 当前 Python 异常转成一句话（取异常值的文字表示，清掉异常状态）
+    private static func pythonError() -> String {
+      var type: UnsafeMutablePointer<PyObject>?
+      var value: UnsafeMutablePointer<PyObject>?
+      var tb: UnsafeMutablePointer<PyObject>?
+      PyErr_Fetch(&type, &value, &tb)
+      defer {
+        if let type { Py_DecRef(type) }
+        if let value { Py_DecRef(value) }
+        if let tb { Py_DecRef(tb) }
+      }
+      guard let value, let str = PyObject_Str(value) else { return String(localized: "未知错误") }
+      defer { Py_DecRef(str) }
+      guard let cstr = PyUnicode_AsUTF8(str) else { return String(localized: "未知错误") }
+      return String(cString: cstr)
+    }
+
+    private static func fail(_ message: String) -> MobileError {
+      .Failed(
+        detail: MobileFailure(
+          code: "ytdlp", message: message, action: "none", raw: message, site: nil, reason: nil, brief: nil,
+          startsAt: nil))
+    }
+  }
+#endif
