@@ -1,1 +1,107 @@
-IyEvYmluL3NoCiMgaU9TIOWujOaVtOeJiO+8iE0277yJ77ya5oqKIENQeXRob24g5qCH5YeG5bqT6KOF6L+bIEFwcCDljIXjgILmjILlnKggQ2FwdGFlIOebruagh+eahOacgOWQjuS4gOS4qiBSdW4gU2NyaXB0IOmYtuautQojIO+8iHByb2plY3QueW1sIOmHjOmFje+8jOWFs+aOieOAjEJhc2VkIG9uIGRlcGVuZGVuY3kgYW5hbHlzaXPjgI3vvInjgIIKIwojIOWBmuS4ieS7tuS6i++8iOWBmuazleadpeiHqiBCZWVXYXJlIFB5dGhvbi1BcHBsZS1zdXBwb3J0IOeahCBVU0FHRS5tZCDlkowgeXRkbHBfZmx1dHRlciDnmoTlkIzlkI3ohJrmnKzvvIwKIyDlkI7ogIXmmK8gTUlUIOiuuOWPr++8m+i/memHjOaMiSBDYXB0YWUg55qE55uu5b2V6YeN5YaZ77yJ77yaCiMgICAxLiDmiormoIflh4blupPvvIh4Y2ZyYW1ld29yay9saWIvcHl0aG9uMy4xM++8jOe6ryBQeXRob24g6YOo5YiG5piv5ZCEIHNsaWNlIOWFseeUqOeahO+8ieaLt+i/myBBcHAg55qECiMgICAgICBweXRob24taG9tZS9saWIvcHl0aG9uMy4xMy/vvIhQWVRIT05IT01FIOaMh+WIsCBweXRob24taG9tZe+8jEJlZVdhcmUg55qE5qCH5YeG5biD5bGA77yJ77yMCiMgICAgICDljrvmjonnlKjkuI3kuIrnmoQgdGVzdOOAgWlkbGVsaWIg562J77yI57qmIDM5IE1C77yMeXQtZGxwIOeUqOS4jeWIsO+8ieOAggojICAgMi4g5oqK5b2T5YmNIFNESyDlr7nlupQgc2xpY2Ug55qE5LqM6L+b5Yi25qih5Z2X77yIbGliLWR5bmxvYWQvKi5zb++8ieaNouaIkCBGcmFtZXdvcmtzLyDph4znmoTlsI/moYbmnrblubbnrb7lkI3vvJoKIyAgICAgIGlPUyDlj6rogq/ku44gRnJhbWV3b3JrcyDliqDovb3nrb7ov4flkI3nmoTkuozov5vliLbmqKHlnZfvvIzljp/lnLDnlZnkuIDkuKogLmZ3b3JrIOaMh+mSiOaWh+S7tue7meino+mHiuWZqOaJvuOAggojICAgMy4g5oqKIHl0LWRscC5weXog5ZKMIGNhcHRhZV95dGRscC5weSDmi7fov5sgQXBwIOagueebruW9le+8iOaUvuahhuaetumHjOS8muiiqyBBcHAgU3RvcmUg55qECiMgICAgICBJVE1TLTkwMDM1IOW9k+aIkOacquetvuWQjeS7o+eggeaLkuaOie+8jOaUviBBcHAg5qC555uu5b2V5rKh5LqL77yJ44CCCiMKIyDpnIDopoHlhYjot5Egc2NyaXB0cy9tb2JpbGUvZmV0Y2gtcHl0aG9uLWlvcy5zaO+8iHRhcmdldC9tb2JpbGUvcHl0aG9uIOWSjCB0YXJnZXQvbW9iaWxlL3l0ZGxw77yJ44CCCnNldCAtZQoKUk9PVD0iJFNSQ1JPT1QvLi4vLi4iClhDRlJBTUVXT1JLPSIkUk9PVC90YXJnZXQvbW9iaWxlL3B5dGhvbi9QeXRob24ueGNmcmFtZXdvcmsiCllURExQX1BZWj0iJFJPT1QvdGFyZ2V0L21vYmlsZS95dGRscC95dC1kbHAucHl6IgoKaWYgWyAhIC1kICIkWENGUkFNRVdPUksiIF07IHRoZW4KICBlY2hvICJlcnJvcjog5om+5LiN5YiwICRYQ0ZSQU1FV09SS++8jOWFiOWcqOS7k+W6k+agueebruW9lei/kOihjCBzY3JpcHRzL21vYmlsZS9mZXRjaC1weXRob24taW9zLnNoIiA+JjIKICBleGl0IDEKZmkKaWYgWyAhIC1mICIkWVRETFBfUFlaIiBdOyB0aGVuCiAgZWNobyAiZXJyb3I6IOaJvuS4jeWIsCAkWVRETFBfUFla77yM5YWI5Zyo5LuT5bqT5qC555uu5b2V6L+Q6KGMIHNjcmlwdHMvbW9iaWxlL2ZldGNoLXB5dGhvbi1pb3Muc2giID4mMgogIGV4aXQgMQpmaQoKUFlUSE9OX0RJUj0kKGJhc2VuYW1lICIkKGxzIC1kICIkWENGUkFNRVdPUksiL2xpYi9weXRob24zLiogfCBoZWFkIC0xKSIpCkJVSUxEX0FSQ0g9JChlY2hvICIkQVJDSFMiIHwgY3V0IC1kICIgIiAtZiAxKQppZiBbICIkRUZGRUNUSVZFX1BMQVRGT1JNX05BTUUiID0gIi1pcGhvbmVzaW11bGF0b3IiIF07IHRoZW4KICBTTElDRT0iJFhDRlJBTUVXT1JLL2lvcy1hcm02NF94ODZfNjQtc2ltdWxhdG9yIgogIFBMQVRGT1JNX1RBRz0iJEJVSUxEX0FSQ0gtaXBob25lc2ltdWxhdG9yIgplbHNlCiAgU0xJQ0U9IiRYQ0ZSQU1FV09SSy9pb3MtYXJtNjQiCiAgUExBVEZPUk1fVEFHPSIkQlVJTERfQVJDSC1pcGhvbmVvcyIKZmkKRFlOTE9BRD0iJFNMSUNFL2xpYi0kQlVJTERfQVJDSC8kUFlUSE9OX0RJUi9saWItZHlubG9hZCIKCiMgMS4g5qCH5YeG5bqT77yI57qvIFB5dGhvbiDpg6jliIbvvIkKU1RETElCX0RFU1Q9IiRDT0RFU0lHTklOR19GT0xERVJfUEFUSC9weXRob24taG9tZS9saWIvJFBZVEhPTl9ESVIiCm1rZGlyIC1wICIkU1RETElCX0RFU1QiCnJzeW5jIC1hdSAtLWRlbGV0ZSAtLWRlbGV0ZS1leGNsdWRlZCBcCiAgLS1leGNsdWRlICd0ZXN0LycgLS1leGNsdWRlICdpZGxlbGliLycgLS1leGNsdWRlICdlbnN1cmVwaXAvJyBcCiAgLS1leGNsdWRlICd0a2ludGVyLycgLS1leGNsdWRlICdweWRvY19kYXRhLycgLS1leGNsdWRlICd0dXJ0bGVkZW1vLycgXAogICIkWENGUkFNRVdPUksvbGliLyRQWVRIT05fRElSLyIgXAogICIkU1RETElCX0RFU1QvIgoKIyDlvZPliY3lubPlj7DnmoQgX3N5c2NvbmZpZ2RhdGHvvIhzeXNjb25maWcg6KaB55So77yJCmNwICIkU0xJQ0UvcGxhdGZvcm0tY29uZmlnLyRQTEFURk9STV9UQUcvIl9zeXNjb25maWdkYXRhX18qLnB5IFwKICAiJFNURExJQl9ERVNULyIKCiMgMi4g5LqM6L+b5Yi25qih5Z2XIOKGkiDlsI/moYbmnrYKbWtkaXIgLXAgIiRTVERMSUJfREVTVC9saWItZHlubG9hZCIKcnN5bmMgLWF1IC0tZGVsZXRlICIkRFlOTE9BRC8iICIkU1RETElCX0RFU1QvbGliLWR5bmxvYWQvIgoKaW5zdGFsbF9keWxpYigpIHsKICBGVUxMX0VYVD0kMQogIEVYVD0kKGJhc2VuYW1lICIkRlVMTF9FWFQiKQogIE1PRFVMRV9OQU1FPSQoZWNobyAiJEVYVCIgfCBjdXQgLWQgIi4iIC1mIDEpCiAgRlJBTUVXT1JLX0ZPTERFUj0iRnJhbWV3b3Jrcy8kTU9EVUxFX05BTUUuZnJhbWV3b3JrIgogIGlmIFsgISAtZCAiJENPREVTSUdOSU5HX0ZPTERFUl9QQVRILyRGUkFNRVdPUktfRk9MREVSIiBdOyB0aGVuCiAgICBta2RpciAtcCAiJENPREVTSUdOSU5HX0ZPTERFUl9QQVRILyRGUkFNRVdPUktfRk9MREVSIgogICAgY2F0ID4gIiRDT0RFU0lHTklOR19GT0xERVJfUEFUSC8kRlJBTUVXT1JLX0ZPTERFUi9JbmZvLnBsaXN0IiA8PEVPRgo8P3htbCB2ZXJzaW9uPSIxLjAiIGVuY29kaW5nPSJVVEYtOCI/Pgo8IURPQ1RZUEUgcGxpc3QgUFVCTElDICItLy9BcHBsZS8vRFREIFBMSVNUIDEuMC8vRU4iICJodHRwOi8vd3d3LmFwcGxlLmNvbS9EVERzL1Byb3BlcnR5TGlzdC0xLjAuZHRkIj4KPHBsaXN0IHZlcnNpb249IjEuMCI+CjxkaWN0PgogIDxrZXk+Q0ZCdW5kbGVFeGVjdXRhYmxlPC9rZXk+PHN0cmluZz4kTU9EVUxFX05BTUU8L3N0cmluZz4KICA8a2V5PkNGQnVuZGxlSWRlbnRpZmllcjwva2V5PjxzdHJpbmc+JFBST0RVQ1RfQlVORExFX0lERU5USUZJRVIuJE1PRFVMRV9OQU1FPC9zdHJpbmc+CiAgPGtleT5DRkJ1bmRsZU5hbWU8L2tleT48c3RyaW5nPiRNT0RVTEVfTkFNRTwvc3RyaW5nPgogIDxrZXk+Q0ZCdW5kbGVQYWNrYWdlVHlwZTwva2V5PjxzdHJpbmc+Rk1XSzwvc3RyaW5nPgogIDxrZXk+Q0ZCdW5kbGVJbmZvRGljdGlvbmFyeVZlcnNpb248L2tleT48c3RyaW5nPjYuMDwvc3RyaW5nPgogIDxrZXk+Q0ZCdW5kbGVTaG9ydFZlcnNpb25TdHJpbmc8L2tleT48c3RyaW5nPjEuMDwvc3RyaW5nPgogIDxrZXk+Q0ZCdW5kbGVWZXJzaW9uPC9rZXk+PHN0cmluZz4xPC9zdHJpbmc+CiAgPGtleT5DRkJ1bmRsZVN1cHBvcnRlZFBsYXRmb3Jtczwva2V5PjxhcnJheT48c3RyaW5nPmlQaG9uZU9TPC9zdHJpbmc+PC9hcnJheT4KICA8a2V5Pk1pbmltdW1PU1ZlcnNpb248L2tleT48c3RyaW5nPjEzLjA8L3N0cmluZz4KPC9kaWN0Pgo8L3BsaXN0PgpFT0YKICBmaQogIG12ICIkRlVMTF9FWFQiICIkQ09ERVNJR05JTkdfRk9MREVSX1BBVEgvJEZSQU1FV09SS19GT0xERVIvJE1PRFVMRV9OQU1FIgogIGVjaG8gIiRGUkFNRVdPUktfRk9MREVSLyRNT0RVTEVfTkFNRSIgPiAiJHtGVUxMX0VYVCUuc299LmZ3b3JrIgp9CgplY2hvICLmioogUHl0aG9uIOS6jOi/m+WItuaooeWdl+ijheaIkOahhuaetuKApiIKZmluZCAiJFNURExJQl9ERVNUL2xpYi1keW5sb2FkIiAtbmFtZSAiKi5zbyIgfCB3aGlsZSByZWFkIC1yIEZVTExfRVhUOyBkbwogIGluc3RhbGxfZHlsaWIgIiRGVUxMX0VYVCIKZG9uZQoKIyDmqKHmi5/lmajmnoTlu7rlj6/og73msqHmnInnrb7lkI3ouqvku73vvIzpgqPovrnkuI3nrb7kuZ/og73liqDovb3vvJvnnJ/mnLrlv4Xpobvnrb4KaWYgWyAtbiAiJHtFWFBBTkRFRF9DT0RFX1NJR05fSURFTlRJVFk6LX0iIF07IHRoZW4KICBmaW5kICIkQ09ERVNJR05JTkdfRk9MREVSX1BBVEgvRnJhbWV3b3JrcyIgLW5hbWUgIiouZnJhbWV3b3JrIiAtZXhlYyBcCiAgICAvdXNyL2Jpbi9jb2Rlc2lnbiAtLWZvcmNlIC0tc2lnbiAiJEVYUEFOREVEX0NPREVfU0lHTl9JREVOVElUWSIgXAogICAgJHtPVEhFUl9DT0RFX1NJR05fRkxBR1M6LX0gLW8gcnVudGltZSAtLXRpbWVzdGFtcD1ub25lIFwKICAgIC0tcHJlc2VydmUtbWV0YWRhdGE9aWRlbnRpZmllcixlbnRpdGxlbWVudHMsZmxhZ3MgXAogICAgLS1nZW5lcmF0ZS1lbnRpdGxlbWVudC1kZXIge30gXDsKZmkKCiMgMy4geXQtZGxwIOWSjCBDQSDljIXmlL4gQXBwIOagueebruW9le+8iGNhcHRhZV95dGRscC5weSDnlLHlt6XnqIvnmoTotYTmupDpmLbmrrXmi7fvvIzlkIzlnKjmoLnnm67lvZXvvIkKY3AgIiRZVERMUF9QWVoiICIkQ09ERVNJR05JTkdfRk9MREVSX1BBVEgveXQtZGxwLnB5eiIKY3AgIiRST09UL3RhcmdldC9tb2JpbGUveXRkbHAvY2FjZXJ0LnBlbSIgIiRDT0RFU0lHTklOR19GT0xERVJfUEFUSC9jYWNlcnQucGVtIgpjcCAiJFNSQ1JPT1QvQ2FwdGFlL1B5dGhvbi9jYXB0YWVfeXRkbHAucHkiICIkQ09ERVNJR05JTkdfRk9MREVSX1BBVEgvY2FwdGFlX3l0ZGxwLnB5IgoKZWNobyAiUHl0aG9uIOagh+WHhuW6k+WSjCB5dC1kbHAg5bey6KOF6L+bIEFwcOOAgiIK
+#!/bin/sh
+# iOS 完整版（M6）：把 CPython 标准库装进 App 包。挂在 Captae 目标的最后一个 Run Script 阶段
+# （project.yml 里配，关掉「Based on dependency analysis」）。
+#
+# 做三件事（做法来自 BeeWare Python-Apple-support 的 USAGE.md 和 ytdlp_flutter 的同名脚本，
+# 后者是 MIT 许可；这里按 Captae 的目录重写）：
+#   1. 把标准库（xcframework/lib/python3.13，纯 Python 部分是各 slice 共用的）拷进 App 的
+#      python-home/lib/python3.13/（PYTHONHOME 指到 python-home，BeeWare 的标准布局），
+#      去掉用不上的 test、idlelib 等（约 39 MB，yt-dlp 用不到）。
+#   2. 把当前 SDK 对应 slice 的二进制模块（lib-dynload/*.so）换成 Frameworks/ 里的小框架并签名：
+#      iOS 只肯从 Frameworks 加载签过名的二进制模块，原地留一个 .fwork 指针文件给解释器找。
+#   3. 把 yt-dlp.pyz 和 captae_ytdlp.py 拷进 App 根目录（放框架里会被 App Store 的
+#      ITMS-90035 当成未签名代码拒掉，放 App 根目录没事）。
+#
+# 需要先跑 scripts/mobile/fetch-python-ios.sh（target/mobile/python 和 target/mobile/ytdlp）。
+set -e
+
+ROOT="$SRCROOT/../.."
+XCFRAMEWORK="$ROOT/target/mobile/python/Python.xcframework"
+YTDLP_PYZ="$ROOT/target/mobile/ytdlp/yt-dlp.pyz"
+
+if [ ! -d "$XCFRAMEWORK" ]; then
+  echo "error: 找不到 $XCFRAMEWORK，先在仓库根目录运行 scripts/mobile/fetch-python-ios.sh" >&2
+  exit 1
+fi
+if [ ! -f "$YTDLP_PYZ" ]; then
+  echo "error: 找不到 $YTDLP_PYZ，先在仓库根目录运行 scripts/mobile/fetch-python-ios.sh" >&2
+  exit 1
+fi
+
+PYTHON_DIR=$(basename "$(ls -d "$XCFRAMEWORK"/lib/python3.* | head -1)")
+BUILD_ARCH=$(echo "$ARCHS" | cut -d " " -f 1)
+if [ "$EFFECTIVE_PLATFORM_NAME" = "-iphonesimulator" ]; then
+  SLICE="$XCFRAMEWORK/ios-arm64_x86_64-simulator"
+  PLATFORM_TAG="$BUILD_ARCH-iphonesimulator"
+else
+  SLICE="$XCFRAMEWORK/ios-arm64"
+  PLATFORM_TAG="$BUILD_ARCH-iphoneos"
+fi
+DYNLOAD="$SLICE/lib-$BUILD_ARCH/$PYTHON_DIR/lib-dynload"
+
+# 1. 标准库（纯 Python 部分）
+STDLIB_DEST="$CODESIGNING_FOLDER_PATH/python-home/lib/$PYTHON_DIR"
+mkdir -p "$STDLIB_DEST"
+rsync -au --delete --delete-excluded \
+  --exclude 'test/' --exclude 'idlelib/' --exclude 'ensurepip/' \
+  --exclude 'tkinter/' --exclude 'pydoc_data/' --exclude 'turtledemo/' \
+  "$XCFRAMEWORK/lib/$PYTHON_DIR/" \
+  "$STDLIB_DEST/"
+
+# 当前平台的 _sysconfigdata（sysconfig 要用）
+cp "$SLICE/platform-config/$PLATFORM_TAG/"_sysconfigdata__*.py \
+  "$STDLIB_DEST/"
+
+# 2. 二进制模块 → 小框架
+mkdir -p "$STDLIB_DEST/lib-dynload"
+rsync -au --delete "$DYNLOAD/" "$STDLIB_DEST/lib-dynload/"
+
+install_dylib() {
+  FULL_EXT=$1
+  EXT=$(basename "$FULL_EXT")
+  MODULE_NAME=$(echo "$EXT" | cut -d "." -f 1)
+  FRAMEWORK_FOLDER="Frameworks/$MODULE_NAME.framework"
+  if [ ! -d "$CODESIGNING_FOLDER_PATH/$FRAMEWORK_FOLDER" ]; then
+    mkdir -p "$CODESIGNING_FOLDER_PATH/$FRAMEWORK_FOLDER"
+    cat > "$CODESIGNING_FOLDER_PATH/$FRAMEWORK_FOLDER/Info.plist" <<EOF
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleExecutable</key><string>$MODULE_NAME</string>
+  <key>CFBundleIdentifier</key><string>$PRODUCT_BUNDLE_IDENTIFIER.$MODULE_NAME</string>
+  <key>CFBundleName</key><string>$MODULE_NAME</string>
+  <key>CFBundlePackageType</key><string>FMWK</string>
+  <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+  <key>CFBundleShortVersionString</key><string>1.0</string>
+  <key>CFBundleVersion</key><string>1</string>
+  <key>CFBundleSupportedPlatforms</key><array><string>iPhoneOS</string></array>
+  <key>MinimumOSVersion</key><string>13.0</string>
+</dict>
+</plist>
+EOF
+  fi
+  mv "$FULL_EXT" "$CODESIGNING_FOLDER_PATH/$FRAMEWORK_FOLDER/$MODULE_NAME"
+  echo "$FRAMEWORK_FOLDER/$MODULE_NAME" > "${FULL_EXT%.so}.fwork"
+}
+
+echo "把 Python 二进制模块装成框架…"
+find "$STDLIB_DEST/lib-dynload" -name "*.so" | while read -r FULL_EXT; do
+  install_dylib "$FULL_EXT"
+done
+
+# 模拟器构建可能没有签名身份，那边不签也能加载；真机必须签
+if [ -n "${EXPANDED_CODE_SIGN_IDENTITY:-}" ]; then
+  find "$CODESIGNING_FOLDER_PATH/Frameworks" -name "*.framework" -exec \
+    /usr/bin/codesign --force --sign "$EXPANDED_CODE_SIGN_IDENTITY" \
+    ${OTHER_CODE_SIGN_FLAGS:-} -o runtime --timestamp=none \
+    --preserve-metadata=identifier,entitlements,flags \
+    --generate-entitlement-der {} \;
+fi
+
+# 3. yt-dlp 和 CA 包放 App 根目录（captae_ytdlp.py 由工程的资源阶段拷，同在根目录）
+cp "$YTDLP_PYZ" "$CODESIGNING_FOLDER_PATH/yt-dlp.pyz"
+cp "$ROOT/target/mobile/ytdlp/cacert.pem" "$CODESIGNING_FOLDER_PATH/cacert.pem"
+cp "$SRCROOT/Captae/Python/captae_ytdlp.py" "$CODESIGNING_FOLDER_PATH/captae_ytdlp.py"
+
+echo "Python 标准库和 yt-dlp 已装进 App。"
