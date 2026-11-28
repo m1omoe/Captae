@@ -60,6 +60,11 @@ install_dylib() {
   FULL_EXT=$1
   EXT=$(basename "$FULL_EXT")
   MODULE_NAME=$(echo "$EXT" | cut -d "." -f 1)
+  # Bundle ID 只允许字母数字、连字符和点：模块名里的下划线会被构建最后的 Validate 拒掉
+  # （Actions #21 实测 54 个框架全挂在 app.captae.mobile._socket 这类 ID 上）。
+  # 只改写 ID 用的名字（去开头下划线、中间换连字符），框架文件夹名和可执行名不动，
+  # Python 靠 .fwork 指针按文件名找框架，不看 Bundle ID。
+  BUNDLE_MODULE=$(echo "$MODULE_NAME" | sed 's/^_*//; s/_/-/g')
   FRAMEWORK_FOLDER="Frameworks/$MODULE_NAME.framework"
   if [ ! -d "$CODESIGNING_FOLDER_PATH/$FRAMEWORK_FOLDER" ]; then
     mkdir -p "$CODESIGNING_FOLDER_PATH/$FRAMEWORK_FOLDER"
@@ -69,7 +74,7 @@ install_dylib() {
 <plist version="1.0">
 <dict>
   <key>CFBundleExecutable</key><string>$MODULE_NAME</string>
-  <key>CFBundleIdentifier</key><string>$PRODUCT_BUNDLE_IDENTIFIER.$MODULE_NAME</string>
+  <key>CFBundleIdentifier</key><string>$PRODUCT_BUNDLE_IDENTIFIER.$BUNDLE_MODULE</string>
   <key>CFBundleName</key><string>$MODULE_NAME</string>
   <key>CFBundlePackageType</key><string>FMWK</string>
   <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
