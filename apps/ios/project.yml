@@ -1,1 +1,225 @@
-IyBDYXB0YWUgaVBob25lIOeJiOOAguW3peeoi+eUsSBYY29kZUdlbiDnlJ/miJDvvIgueGNvZGVwcm9qIOS4jeWFpeW6k++8ie+8mgojICAgc2NyaXB0cy9tb2JpbGUvYnVpbGQtcnVzdC1pb3Muc2ggICAjIOWFiOe8liBSdXN0IOaguOW/g++8iHRhcmdldC9tb2JpbGUvIOS4i+eahCB4Y2ZyYW1ld29yayDlkowgU3dpZnQg57uR5a6a77yM55Sf5oiQ54mp5LiN5YWl5bqT77yJCiMgICBjZCBhcHBzL2lvcyAmJiB4Y29kZWdlbiBnZW5lcmF0ZQojIOiuoeWIkuingSB3b3JrL21vYmlsZS9QTEFOLm1kIOesrCA1LjYg6IqC77yb6K6+6K6h56i/6K+05piO6KeBIHdvcmsvbW9iaWxlL2Rlc2lnbi9CUklFRi5tZO+8m+i/meS4gOi9rueahOiusOW9leWcqCB3b3JrL21vYmlsZS9NMy1pb3MubWTjgIIKIyDkuInkuKrnm67moIfvvJoKIyAgIENhcHRhZSAgICAgICBBcHAg5pys5L2T77yI5LiK5p6254mI77yM5bmz5Y+wIGlvc1N0b3Jl77yJCiMgICBDYXB0YWVLaXQgICAg5Yqo5oCB5qGG5p6277yaVW5pRkZJIOeUn+aIkOeahCBTd2lmdCDnu5HlrpogKyDpk77mjqUgUnVzdCDpnZnmgIHlupPvvIxBcHAg5ZKM5YiG5Lqr5omp5bGV5YWx55So77yI5Y+q5omT6L+bIEFwcCDkuIDku73vvIkKIyAgIENhcHRhZVNoYXJlICDliIbkuqvmianlsZXvvJrlnKjliKvnmoQgQXBwIOmHjOWIhuS6q+mTvuaOpee7mSBDYXB0YWXvvIzlvLnliIbkuqvljaHniYfvvIhCUklFRiAwOO+8ie+8jOW+heWPkeeahOS7u+WKoee7jyBBcHAgR3JvdXAg5Lqk57uZIEFwcAojIOa8lOekuuaVsOaNruWPquWcqCBEZWJ1ZyDnvJbov5vljrvvvIzlkK/liqjlj4LmlbAgYC1jYXB0YWVEZW1vIDznvJblj7c+LTznirbmgIE+YO+8iOWmgiBgLWNhcHRhZURlbW8gMDEtbGlzdGDvvInmiZPlvIDmn5DkuIDpobXnmoTmn5DkuKrnirbmgIHmiKrorr7orqHnqL/vvJsKIyDkuI3luKbov5nkuKrlj4LmlbDml7bvvIjljIXmi6wgRGVidWfvvInotbDnnJ/mlbDmja7jgIIKbmFtZTogQ2FwdGFlCm9wdGlvbnM6CiAgYnVuZGxlSWRQcmVmaXg6IGFwcC5jYXB0YWUKICBkZXBsb3ltZW50VGFyZ2V0OgogICAgaU9TOiAiMjYuMCIKICBkZXZlbG9wbWVudExhbmd1YWdlOiB6aC1IYW5zCiAgY3JlYXRlSW50ZXJtZWRpYXRlR3JvdXBzOiB0cnVlCnNldHRpbmdzOgogIGJhc2U6CiAgICBERVZFTE9QTUVOVF9URUFNOiBaQTc5NVE4SDg2CiAgICBDT0RFX1NJR05fU1RZTEU6IEF1dG9tYXRpYwogICAgU1dJRlRfVkVSU0lPTjogIjYuMCIKICAgICMgU3dpZnQgNi4yIOi1t+eahOm7mOiupOWBmuazle+8mkFwcCDmqKHlnZfpu5jorqTot5HlnKjkuLvnur/nqIvvvIxhc3luYyDkuI3oh6rlt7HmjaLnur/nqIvvvIhDYXB0YWVLaXQg5pS55oiQIG5vbmlzb2xhdGVk77yM6KeB5LiL77yJCiAgICBTV0lGVF9ERUZBVUxUX0FDVE9SX0lTT0xBVElPTjogTWFpbkFjdG9yCiAgICBTV0lGVF9BUFBST0FDSEFCTEVfQ09OQ1VSUkVOQ1k6IFlFUwogICAgU1dJRlRfU1RSSUNUX0NPTkNVUlJFTkNZOiBjb21wbGV0ZQogICAgTUFSS0VUSU5HX1ZFUlNJT046ICIwLjMuMCIKICAgIENVUlJFTlRfUFJPSkVDVF9WRVJTSU9OOiAiMSIKICAgIEVOQUJMRV9VU0VSX1NDUklQVF9TQU5EQk9YSU5HOiBZRVMKICAgIExPQ0FMSVpBVElPTl9QUkVGRVJTX1NUUklOR19DQVRBTE9HUzogWUVTCiAgICAjIOe8luivkeaXtuWvvOWHuuWtl+espuS4suWtl+mdoumHj++8iC5zdHJpbmdzZGF0Ye+8ie+8jHNjcmlwdHMvc3luYy1zdHJpbmdzLnNoIOeUqOWug+abtOaWsCBMb2NhbGl6YWJsZS54Y3N0cmluZ3MKICAgIFNXSUZUX0VNSVRfTE9DX1NUUklOR1M6IFlFUwp0YXJnZXRzOgogIENhcHRhZUtpdDoKICAgIHR5cGU6IGZyYW1ld29yawogICAgcGxhdGZvcm06IGlPUwogICAgc291cmNlczoKICAgICAgLSBwYXRoOiBDYXB0YWVLaXQKICAgICAgIyBVbmlGRkkg55Sf5oiQ55qE57uR5a6a77yIc2NyaXB0cy9tb2JpbGUvYnVpbGQtcnVzdC1pb3Muc2gg5Lqn5Ye677yJ44CC57y65LqGIHhjb2RlZ2VuIOeFp+agt+eUn+aIkOW3peeoi++8jOe8luivkeaXtueUseS4i+mdoueahOajgOafpeaPkOekuuWFiOi3keiEmuacrAogICAgICAtIHBhdGg6IC4uLy4uL3RhcmdldC9tb2JpbGUvc3dpZnQvY2FwdGFlX21vYmlsZS5zd2lmdAogICAgICAgIG9wdGlvbmFsOiB0cnVlCiAgICAgICAgZ3JvdXA6IENhcHRhZUtpdC9HZW5lcmF0ZWQKICAgIGRlcGVuZGVuY2llczoKICAgICAgIyDnnJ/mnLrlkozmqKHmi5/lmajkuKTku73pnZnmgIHlupMgKyBDIOWktOaWh+S7tu+8iOaooeWdl+WQjSBjYXB0YWVfbW9iaWxlRkZJ77yJ77yb6Z2Z5oCB5bqT6ZO+5o6l6L+b6L+Z5Liq5qGG5p6277yM5LiN5Y2V54us5bWM5YWlCiAgICAgIC0gZnJhbWV3b3JrOiAuLi8uLi90YXJnZXQvbW9iaWxlL0NhcHRhZUNvcmUueGNmcmFtZXdvcmsKICAgICAgICBlbWJlZDogZmFsc2UKICAgICAgIyBydXN0bHMtcGxhdGZvcm0tdmVyaWZpZXIg55So57O757uf55qE6K+B5Lmm5qCh6aqMCiAgICAgIC0gc2RrOiBTZWN1cml0eS5mcmFtZXdvcmsKICAgIHByZUJ1aWxkU2NyaXB0czoKICAgICAgLSBuYW1lOiDmo4Dmn6UgUnVzdCDmoLjlv4MKICAgICAgICBiYXNlZE9uRGVwZW5kZW5jeUFuYWx5c2lzOiBmYWxzZQogICAgICAgIHNjcmlwdDogfAogICAgICAgICAgcm9vdD0iJHtTUkNST09UfS8uLi8uLiIKICAgICAgICAgIG1pc3Npbmc9IiIKICAgICAgICAgIFsgLWQgIiRyb290L3RhcmdldC9tb2JpbGUvQ2FwdGFlQ29yZS54Y2ZyYW1ld29yayIgXSB8fCBtaXNzaW5nPSIkbWlzc2luZyB0YXJnZXQvbW9iaWxlL0NhcHRhZUNvcmUueGNmcmFtZXdvcmsiCiAgICAgICAgICBbIC1mICIkcm9vdC90YXJnZXQvbW9iaWxlL3N3aWZ0L2NhcHRhZV9tb2JpbGUuc3dpZnQiIF0gfHwgbWlzc2luZz0iJG1pc3NpbmcgdGFyZ2V0L21vYmlsZS9zd2lmdC9jYXB0YWVfbW9iaWxlLnN3aWZ0IgogICAgICAgICAgaWYgWyAtbiAiJG1pc3NpbmciIF07IHRoZW4KICAgICAgICAgICAgZWNobyAiZXJyb3I6IOe8uuWwkSBSdXN0IOaguOW/g+eahOeUn+aIkOeJqe+8miRtaXNzaW5n44CC5YWI5Zyo5LuT5bqT5qC555uu5b2V6L+Q6KGMIHNjcmlwdHMvbW9iaWxlL2J1aWxkLXJ1c3QtaW9zLnNo77yM5YaNIGNkIGFwcHMvaW9zICYmIHhjb2RlZ2VuIGdlbmVyYXRlIgogICAgICAgICAgICBleGl0IDEKICAgICAgICAgIGZpCiAgICBzZXR0aW5nczoKICAgICAgYmFzZToKICAgICAgICBQUk9EVUNUX0JVTkRMRV9JREVOVElGSUVSOiBhcHAuY2FwdGFlLm1vYmlsZS5raXQKICAgICAgICBQUk9EVUNUX05BTUU6IENhcHRhZUtpdAogICAgICAgIEdFTkVSQVRFX0lORk9QTElTVF9GSUxFOiBZRVMKICAgICAgICBTS0lQX0lOU1RBTEw6IFlFUwogICAgICAgIERFRklORVNfTU9EVUxFOiBZRVMKICAgICAgICAjIOWIhuS6q+aJqeWxleS5n+imgemTvuaOpeWugwogICAgICAgIEFQUExJQ0FUSU9OX0VYVEVOU0lPTl9BUElfT05MWTogWUVTCiAgICAgICAgIyDnlJ/miJDnmoTnu5HlrprmmK/nu5nku7vkvZXnur/nqIvnlKjnmoTlupPku6PnoIHvvIjlm57osIPlnKggUnVzdCDnmoTlkI7lj7Dnur/nqIvkuIrvvInvvIzkuI3pu5jorqTmlL7liLDkuLvnur/nqIsKICAgICAgICBTV0lGVF9ERUZBVUxUX0FDVE9SX0lTT0xBVElPTjogbm9uaXNvbGF0ZWQKICAgICAgICAjIOajgOafpeiEmuacrOimgeeci+S7k+W6k+mHjCB0YXJnZXQvIOS4i+eahOS4nOilv+WcqOS4jeWcqAogICAgICAgIEVOQUJMRV9VU0VSX1NDUklQVF9TQU5EQk9YSU5HOiBOTwogICAgICAgIFNXSUZUX0VNSVRfTE9DX1NUUklOR1M6IE5PCiAgICAgICAgVEFSR0VURURfREVWSUNFX0ZBTUlMWTogIjEiCgogIENhcHRhZToKICAgIHR5cGU6IGFwcGxpY2F0aW9uCiAgICBwbGF0Zm9ybTogaU9TCiAgICBzb3VyY2VzOgogICAgICAtIHBhdGg6IENhcHRhZQogICAgICAgIGV4Y2x1ZGVzOgogICAgICAgICAgLSAiKiovKi5tZCIKICAgICAgICAgIC0gIlJlc291cmNlcy9Gb250cy9PRkwudHh0IgogICAgICAjIOiuuOWPr+ivgeaWh+acrOmajyBBcHAg5Y+R5biD77yI5YWz5LqOIOKAuiDlvIDmupDorrjlj6/or7vov5nlh6DkuKrmlofku7bvvIkKICAgICAgLSBwYXRoOiBDYXB0YWUvUmVzb3VyY2VzL0ZvbnRzL09GTC50eHQKICAgICAgICBidWlsZFBoYXNlOiByZXNvdXJjZXMKICAgICAgIyDlrozmlbTniYjnmoQgeXQtZGxwIOahpe+8iFB5dGhvbu+8ie+8muaUviBBcHAg5qC555uu5b2V77yM6Kej6YeK5Zmo5LuOIFBZVEhPTlBBVEgg6YeMIGltcG9ydAogICAgICAtIHBhdGg6IENhcHRhZS9QeXRob24vY2FwdGFlX3l0ZGxwLnB5CiAgICAgICAgYnVpbGRQaGFzZTogcmVzb3VyY2VzCiAgICAgIC0gcGF0aDogQ2FwdGFlL1Jlc291cmNlcy9ERU1PLUNSRURJVFMubWQKICAgICAgICBidWlsZFBoYXNlOiByZXNvdXJjZXMKICAgICAgLSBwYXRoOiBDYXB0YWUvUmVzb3VyY2VzL1NJVEUtSUNPTlMtQ1JFRElUUy5tZAogICAgICAgIGJ1aWxkUGhhc2U6IHJlc291cmNlcwogICAgZGVwZW5kZW5jaWVzOgogICAgICAtIHRhcmdldDogQ2FwdGFlS2l0CiAgICAgICAgZW1iZWQ6IHRydWUKICAgICAgLSB0YXJnZXQ6IENhcHRhZVNoYXJlCiAgICAgICAgZW1iZWQ6IHRydWUKICAgICAgIyDlrozmlbTniYjvvIhNNu+8ie+8mui/m+eoi+WGhSBDUHl0aG9u77yIc2NyaXB0cy9tb2JpbGUvZmV0Y2gtcHl0aG9uLWlvcy5zaCDkuIvovb3vvIzkuI3lhaXlupPvvInjgIIKICAgICAgIyDkuIrmnrbniYjmnoTlu7rph4wgUHl0aG9uWXREbHBIb3N0LnN3aWZ0IOiiqyBDQVBUQUVfRlVMTCDnvJbor5HmnaHku7bmlbTmrrXlhbPmjonjgIHmsqHmnInnrKblj7flvJXnlKjvvIwKICAgICAgIyDov5nph4zlvLHpk77mjqXvvJrmsqHkuIvovb0gUHl0aG9uIOaXtuS5n+iDvee8luS4iuaetueJiO+8jOWujOaVtOeJiOaehOW7uuWJjeW/hemhu+WFiOi3kemCo+S4quiEmuacrOOAggogICAgICAtIGZyYW1ld29yazogLi4vLi4vdGFyZ2V0L21vYmlsZS9weXRob24vUHl0aG9uLnhjZnJhbWV3b3JrCiAgICAgICAgZW1iZWQ6IHRydWUKICAgICAgICB3ZWFrOiB0cnVlCiAgICBwb3N0QnVpbGRTY3JpcHRzOgogICAgICAtIG5hbWU6IOijhSBQeXRob24g5qCH5YeG5bqT77yI5a6M5pW054mI77yJCiAgICAgICAgYmFzZWRPbkRlcGVuZGVuY3lBbmFseXNpczogZmFsc2UKICAgICAgICBzY3JpcHQ6IHwKICAgICAgICAgICMg5Y+q5Zyo5a6M5pW054mI5p6E5bu66YeM6KOF77ya6Z2gIFNXSUZUX0FDVElWRV9DT01QSUxBVElPTl9DT05ESVRJT05TIOmHjOacieayoeaciSBDQVBUQUVfRlVMTCDliKTmlq0KICAgICAgICAgIGNhc2UgIiAkU1dJRlRfQUNUSVZFX0NPTVBJTEFUSU9OX0NPTkRJVElPTlMgIiBpbgogICAgICAgICAgICAqIiBDQVBUQUVfRlVMTCAiKikgc2ggIiRTUkNST09UL3NjcmlwdHMvaW5zdGFsbC1weXRob24tc3RkbGliLnNoIiA7OwogICAgICAgICAgICAqKSBlY2hvICLkuIrmnrbniYjmnoTlu7rvvJrkuI3oo4UgUHl0aG9uIiA7OwogICAgICAgICAgZXNhYwogICAgZW50aXRsZW1lbnRzOgogICAgICBwYXRoOiBDYXB0YWUvQ2FwdGFlLmVudGl0bGVtZW50cwogICAgICBwcm9wZXJ0aWVzOgogICAgICAgICMg5ZKM5YiG5Lqr5omp5bGV5YWx55So5b6F5Y+R5Lu75Yqh77yI6K6h5YiSIDUuNu+8iQogICAgICAgIGNvbS5hcHBsZS5zZWN1cml0eS5hcHBsaWNhdGlvbi1ncm91cHM6IFtncm91cC5hcHAuY2FwdGFlLm1vYmlsZV0KICAgIGluZm86CiAgICAgIHBhdGg6IENhcHRhZS9JbmZvLnBsaXN0CiAgICAgIHByb3BlcnRpZXM6CiAgICAgICAgQ0ZCdW5kbGVEaXNwbGF5TmFtZTogQ2FwdGFlCiAgICAgICAgQ0ZCdW5kbGVOYW1lOiBDYXB0YWUKICAgICAgICBDRkJ1bmRsZVNob3J0VmVyc2lvblN0cmluZzogJChNQVJLRVRJTkdfVkVSU0lPTikKICAgICAgICBDRkJ1bmRsZVZlcnNpb246ICQoQ1VSUkVOVF9QUk9KRUNUX1ZFUlNJT04pCiAgICAgICAgVUlMYXVuY2hTY3JlZW46IHt9CiAgICAgICAgVUlBcHBsaWNhdGlvblN1cHBvcnRzSW5kaXJlY3RJbnB1dEV2ZW50czogdHJ1ZQogICAgICAgIFVJU3VwcG9ydGVkSW50ZXJmYWNlT3JpZW50YXRpb25zOiBbVUlJbnRlcmZhY2VPcmllbnRhdGlvblBvcnRyYWl0XQogICAgICAgIElUU0FwcFVzZXNOb25FeGVtcHRFbmNyeXB0aW9uOiBmYWxzZQogICAgICAgICMg5a2X5L2T77yaR2Vpc3QgLyBHZWlzdCBNb25v77yIT0ZMIDEuMe+8jFZlcmNlbCDlrpjmlrkgcmVsZWFzZSB2MS45LjIg55qE6Z2Z5oCB5a2X6YeN77yJ77yb5Lit5paH5Lqk57uZ57O757uf6Iu55pa5CiAgICAgICAgVUlBcHBGb250czoKICAgICAgICAgIC0gR2Vpc3QtUmVndWxhci50dGYKICAgICAgICAgIC0gR2Vpc3QtTWVkaXVtLnR0ZgogICAgICAgICAgLSBHZWlzdC1TZW1pQm9sZC50dGYKICAgICAgICAgIC0gR2Vpc3QtQm9sZC50dGYKICAgICAgICAgIC0gR2Vpc3RNb25vLVJlZ3VsYXIudHRmCiAgICAgICAgICAtIEdlaXN0TW9uby1NZWRpdW0udHRmCiAgICAgICAgICAtIEdlaXN0TW9uby1TZW1pQm9sZC50dGYKICAgICAgICAjIOmFjeWvue+8muaJq+eUteiEkeS4iueahOS6jOe7tOegge+8m+WQjOS4gOS4qiBXaS1GaSDph4zmib7nlLXohJHvvIjorqHliJIgNS4z44CM57O757uf5p2D6ZmQ44CN77yJCiAgICAgICAgTlNDYW1lcmFVc2FnZURlc2NyaXB0aW9uOiDmiavnlLXohJHkuIogQ2FwdGFl44CM6K6+572uIOKAuiDmiYvmnLrjgI3ph4znmoTkuoznu7TnoIHvvIzlkoznlLXohJHphY3lr7njgIIKICAgICAgICBOU0xvY2FsTmV0d29ya1VzYWdlRGVzY3JpcHRpb246IOWcqOWQjOS4gOS4qiBXaS1GaSDph4zmib7liLDkvaDnlLXohJHkuIrnmoQgQ2FwdGFl77yM5oqK5LiL6L295Lqk57uZ5a6D44CB55yL5a6D55qE57Sg5p2Q5bqT44CCCiAgICAgICAgTlNCb25qb3VyU2VydmljZXM6IFtfY2FwdGFlLl90Y3BdCiAgICAgICAgIyDkv53lrZjvvIjorqHliJIgNS4077yJ77ya6KeG6aKR44CB5Zu+54mH5a2Y6L+b55u45YaM5Y+q6KaB44CM5re75Yqg44CN5p2D6ZmQ77yb5aOw6Z+z5a2Y44CM5paH5Lu244CN4oC6IENhcHRhZe+8iEFwcCDnmoQgRG9jdW1lbnRzIOWcqOOAjOaWh+S7tuOAjemHjOiDveeci+WIsO+8iQogICAgICAgIE5TUGhvdG9MaWJyYXJ5QWRkVXNhZ2VEZXNjcmlwdGlvbjog5oqK5LiL6L295aW955qE6KeG6aKR5ZKM5Zu+54mH5a2Y6L+b55u45YaM44CCCiAgICAgICAgVUlGaWxlU2hhcmluZ0VuYWJsZWQ6IHRydWUKICAgICAgICBMU1N1cHBvcnRzT3BlbmluZ0RvY3VtZW50c0luUGxhY2U6IHRydWUKICAgICAgICAjIOWQjuWPsO+8mk0zVTgg5ZKM55u06ZO+5Lu75Yqh5byA5aeL5pe255Sz6K+357un57ut6L+Q6KGM77yIaU9TIDI2IOeahCBCR0NvbnRpbnVlZFByb2Nlc3NpbmdUYXNr77yM57O757uf5Zyo54G15Yqo5bKbIC8g6ZSB5bGP5pi+56S66L+b5bqm77yJCiAgICAgICAgQkdUYXNrU2NoZWR1bGVyUGVybWl0dGVkSWRlbnRpZmllcnM6IFthcHAuY2FwdGFlLm1vYmlsZS5kb3dubG9hZC4qXQogICAgc2V0dGluZ3M6CiAgICAgIGJhc2U6CiAgICAgICAgUFJPRFVDVF9CVU5ETEVfSURFTlRJRklFUjogYXBwLmNhcHRhZS5tb2JpbGUKICAgICAgICBQUk9EVUNUX05BTUU6IENhcHRhZQogICAgICAgICMg6L+Z5LiA6L2u5Y+q5YGaIGlQaG9uZe+8m2lQYWQg5YiG5qCP77yI6K6h5YiSIDQuM++8ieWBmueahOaXtuWAmeaUueaIkCAiMSwyIgogICAgICAgIFRBUkdFVEVEX0RFVklDRV9GQU1JTFk6ICIxIgogICAgICAgIEFTU0VUQ0FUQUxPR19DT01QSUxFUl9BUFBJQ09OX05BTUU6IEFwcEljb24KICAgICAgICBBU1NFVENBVEFMT0dfQ09NUElMRVJfR0xPQkFMX0FDQ0VOVF9DT0xPUl9OQU1FOiBBY2NlbnRDb2xvcgogICAgICAgIEdFTkVSQVRFX0lORk9QTElTVF9GSUxFOiBOTwogICAgICAgICMg5YiG5Lqr5omp5bGV5LuOIEFwcCDnmoQgRnJhbWV3b3JrcyDph4zmib4gQ2FwdGFlS2l0CiAgICAgICAgTERfUlVOUEFUSF9TRUFSQ0hfUEFUSFM6ICIkKGluaGVyaXRlZCkgQGV4ZWN1dGFibGVfcGF0aC9GcmFtZXdvcmtzIgogICAgICBjb25maWdzOgogICAgICAgIFJlbGVhc2U6CiAgICAgICAgICAjIOa8lOekuueUqOeahOW8gOaUvueUteW9seWJp+eFp+WPquWcqCBEZWJ1ZyDph4zvvIjmvJTnpLrot6/nlLHkuZ/lj6rlnKggRGVidWcg57yW6L+b5Y6777yJCiAgICAgICAgICBFWENMVURFRF9TT1VSQ0VfRklMRV9OQU1FUzogRGVtby54Y2Fzc2V0cwoKICBDYXB0YWVTaGFyZToKICAgIHR5cGU6IGFwcC1leHRlbnNpb24KICAgIHBsYXRmb3JtOiBpT1MKICAgIHNvdXJjZXM6CiAgICAgIC0gcGF0aDogQ2FwdGFlU2hhcmUKICAgICAgIyDlkowgQXBwIOWFseeUqOeahOinhuWbvuWSjOWwj+W3peWFt++8iOWQjOS4gOS7vea6kOeggee8lui/m+S4pOS4quebruagh++8m+WIhuS6q+WNoeeJh+WwseaYryBBcHAg6K6+6K6h56i/6YeM55qE6YKj5byg77yJCiAgICAgIC0gcGF0aDogQ2FwdGFlL0Rlc2lnbi9UeXBvZ3JhcGh5LnN3aWZ0CiAgICAgIC0gcGF0aDogQ2FwdGFlL0Rlc2lnbi9QYWxldHRlLnN3aWZ0CiAgICAgIC0gcGF0aDogQ2FwdGFlL0Rlc2lnbi9TdXJmYWNlcy5zd2lmdAogICAgICAtIHBhdGg6IENhcHRhZS9EZXNpZ24vQnV0dG9ucy5zd2lmdAogICAgICAtIHBhdGg6IENhcHRhZS9EZXNpZ24vTWVkaWEuc3dpZnQKICAgICAgLSBwYXRoOiBDYXB0YWUvRGVzaWduL1N0YXR1c1Jvdy5zd2lmdAogICAgICAtIHBhdGg6IENhcHRhZS9EZXNpZ24vUHJvZ3Jlc3Muc3dpZnQKICAgICAgLSBwYXRoOiBDYXB0YWUvRGVzaWduL01vdGlvbi5zd2lmdAogICAgICAtIHBhdGg6IENhcHRhZS9EZXNpZ24vUmVtb3RlSW1hZ2Uuc3dpZnQKICAgICAgLSBwYXRoOiBDYXB0YWUvTW9kZWwvU2l0ZS5zd2lmdAogICAgICAtIHBhdGg6IENhcHRhZS9Nb2RlbC9Gb3JtYXQuc3dpZnQKICAgICAgLSBwYXRoOiBDYXB0YWUvU2hhcmUvU2hhcmVDYXJkLnN3aWZ0CiAgICAgIC0gcGF0aDogQ2FwdGFlL1Jlc291cmNlcy9Gb250cwogICAgICAgIGJ1aWxkUGhhc2U6IHJlc291cmNlcwogICAgICAtIHBhdGg6IENhcHRhZS9SZXNvdXJjZXMvQXNzZXRzLnhjYXNzZXRzCiAgICAgIC0gcGF0aDogQ2FwdGFlL1Jlc291cmNlcy9Mb2NhbGl6YWJsZS54Y3N0cmluZ3MKICAgIGRlcGVuZGVuY2llczoKICAgICAgIyDor7vlj5bop4bpopHkv6Hmga/nlKjlkIzkuIDkuKogUnVzdCDmoLjlv4PvvJvmoYbmnrbltYzlnKggQXBwIOmHjO+8jOaJqeWxleS4jeWGjeW4puS4gOS7vQogICAgICAtIHRhcmdldDogQ2FwdGFlS2l0CiAgICAgICAgZW1iZWQ6IGZhbHNlCiAgICBlbnRpdGxlbWVudHM6CiAgICAgIHBhdGg6IENhcHRhZVNoYXJlL0NhcHRhZVNoYXJlLmVudGl0bGVtZW50cwogICAgICBwcm9wZXJ0aWVzOgogICAgICAgIGNvbS5hcHBsZS5zZWN1cml0eS5hcHBsaWNhdGlvbi1ncm91cHM6IFtncm91cC5hcHAuY2FwdGFlLm1vYmlsZV0KICAgIGluZm86CiAgICAgIHBhdGg6IENhcHRhZVNoYXJlL0luZm8ucGxpc3QKICAgICAgcHJvcGVydGllczoKICAgICAgICBDRkJ1bmRsZURpc3BsYXlOYW1lOiBDYXB0YWUKICAgICAgICBDRkJ1bmRsZVNob3J0VmVyc2lvblN0cmluZzogJChNQVJLRVRJTkdfVkVSU0lPTikKICAgICAgICBDRkJ1bmRsZVZlcnNpb246ICQoQ1VSUkVOVF9QUk9KRUNUX1ZFUlNJT04pCiAgICAgICAgVUlBcHBGb250czoKICAgICAgICAgIC0gR2Vpc3QtUmVndWxhci50dGYKICAgICAgICAgIC0gR2Vpc3QtTWVkaXVtLnR0ZgogICAgICAgICAgLSBHZWlzdC1TZW1pQm9sZC50dGYKICAgICAgICAgIC0gR2Vpc3QtQm9sZC50dGYKICAgICAgICAgIC0gR2Vpc3RNb25vLVJlZ3VsYXIudHRmCiAgICAgICAgICAtIEdlaXN0TW9uby1NZWRpdW0udHRmCiAgICAgICAgICAtIEdlaXN0TW9uby1TZW1pQm9sZC50dGYKICAgICAgICBOU0V4dGVuc2lvbjoKICAgICAgICAgIE5TRXh0ZW5zaW9uUG9pbnRJZGVudGlmaWVyOiBjb20uYXBwbGUuc2hhcmUtc2VydmljZXMKICAgICAgICAgIE5TRXh0ZW5zaW9uUHJpbmNpcGFsQ2xhc3M6ICQoUFJPRFVDVF9NT0RVTEVfTkFNRSkuU2hhcmVWaWV3Q29udHJvbGxlcgogICAgICAgICAgTlNFeHRlbnNpb25BdHRyaWJ1dGVzOgogICAgICAgICAgICAjIOWPquaOpeS4gOS4que9kemhtemTvuaOpe+8jOaIluiAheW4pumTvuaOpeeahOaWh+Wtl++8iOS4jeWwkSBBcHAg5YiG5Lqr55qE5piv44CM5qCH6aKYICsg6ZO+5o6l44CN55qE5LiA5q615paH5a2X77yJCiAgICAgICAgICAgIE5TRXh0ZW5zaW9uQWN0aXZhdGlvblJ1bGU6CiAgICAgICAgICAgICAgTlNFeHRlbnNpb25BY3RpdmF0aW9uU3VwcG9ydHNXZWJVUkxXaXRoTWF4Q291bnQ6IDEKICAgICAgICAgICAgICBOU0V4dGVuc2lvbkFjdGl2YXRpb25TdXBwb3J0c1RleHQ6IHRydWUKICAgIHNldHRpbmdzOgogICAgICBiYXNlOgogICAgICAgIFBST0RVQ1RfQlVORExFX0lERU5USUZJRVI6IGFwcC5jYXB0YWUubW9iaWxlLnNoYXJlCiAgICAgICAgUFJPRFVDVF9OQU1FOiBDYXB0YWVTaGFyZQogICAgICAgIFRBUkdFVEVEX0RFVklDRV9GQU1JTFk6ICIxIgogICAgICAgIEdFTkVSQVRFX0lORk9QTElTVF9GSUxFOiBOTwogICAgICAgIExEX1JVTlBBVEhfU0VBUkNIX1BBVEhTOiAiJChpbmhlcml0ZWQpIEBleGVjdXRhYmxlX3BhdGgvLi4vLi4vRnJhbWV3b3JrcyIKICAgICAgICBBU1NFVENBVEFMT0dfQ09NUElMRVJfR0xPQkFMX0FDQ0VOVF9DT0xPUl9OQU1FOiBBY2NlbnRDb2xvcgo=
+# Captae iPhone 版。工程由 XcodeGen 生成（.xcodeproj 不入库）：
+#   scripts/mobile/build-rust-ios.sh   # 先编 Rust 核心（target/mobile/ 下的 xcframework 和 Swift 绑定，生成物不入库）
+#   cd apps/ios && xcodegen generate
+# 计划见 work/mobile/PLAN.md 第 5.6 节；设计稿说明见 work/mobile/design/BRIEF.md；这一轮的记录在 work/mobile/M3-ios.md。
+# 三个目标：
+#   Captae       App 本体（上架版，平台 iosStore）
+#   CaptaeKit    动态框架：UniFFI 生成的 Swift 绑定 + 链接 Rust 静态库，App 和分享扩展共用（只打进 App 一份）
+#   CaptaeShare  分享扩展：在别的 App 里分享链接给 Captae，弹分享卡片（BRIEF 08），待发的任务经 App Group 交给 App
+# 演示数据只在 Debug 编进去，启动参数 `-captaeDemo <编号>-<状态>`（如 `-captaeDemo 01-list`）打开某一页的某个状态截设计稿；
+# 不带这个参数时（包括 Debug）走真数据。
+name: Captae
+options:
+  bundleIdPrefix: app.captae
+  deploymentTarget:
+    iOS: "26.0"
+  developmentLanguage: zh-Hans
+  createIntermediateGroups: true
+settings:
+  base:
+    DEVELOPMENT_TEAM: ZA795Q8H86
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_VERSION: "6.0"
+    # Swift 6.2 起的默认做法：App 模块默认跑在主线程，async 不自己换线程（CaptaeKit 改成 nonisolated，见下）
+    SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+    SWIFT_APPROACHABLE_CONCURRENCY: YES
+    SWIFT_STRICT_CONCURRENCY: complete
+    MARKETING_VERSION: "0.3.0"
+    CURRENT_PROJECT_VERSION: "1"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    # 编译时导出字符串字面量（.stringsdata），scripts/sync-strings.sh 用它更新 Localizable.xcstrings
+    SWIFT_EMIT_LOC_STRINGS: YES
+targets:
+  CaptaeKit:
+    type: framework
+    platform: iOS
+    sources:
+      - path: CaptaeKit
+      # UniFFI 生成的绑定（scripts/mobile/build-rust-ios.sh 产出）。缺了 xcodegen 照样生成工程，编译时由下面的检查提示先跑脚本
+      - path: ../../target/mobile/swift/captae_mobile.swift
+        optional: true
+        group: CaptaeKit/Generated
+    dependencies:
+      # 真机和模拟器两份静态库 + C 头文件（模块名 captae_mobileFFI）；静态库链接进这个框架，不单独嵌入
+      - framework: ../../target/mobile/CaptaeCore.xcframework
+        embed: false
+      # rustls-platform-verifier 用系统的证书校验
+      - sdk: Security.framework
+    preBuildScripts:
+      - name: 检查 Rust 核心
+        basedOnDependencyAnalysis: false
+        script: |
+          root="${SRCROOT}/../.."
+          missing=""
+          [ -d "$root/target/mobile/CaptaeCore.xcframework" ] || missing="$missing target/mobile/CaptaeCore.xcframework"
+          [ -f "$root/target/mobile/swift/captae_mobile.swift" ] || missing="$missing target/mobile/swift/captae_mobile.swift"
+          if [ -n "$missing" ]; then
+            echo "error: 缺少 Rust 核心的生成物：$missing。先在仓库根目录运行 scripts/mobile/build-rust-ios.sh，再 cd apps/ios && xcodegen generate"
+            exit 1
+          fi
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.captae.mobile.kit
+        PRODUCT_NAME: CaptaeKit
+        GENERATE_INFOPLIST_FILE: YES
+        SKIP_INSTALL: YES
+        DEFINES_MODULE: YES
+        # 分享扩展也要链接它
+        APPLICATION_EXTENSION_API_ONLY: YES
+        # 生成的绑定是给任何线程用的库代码（回调在 Rust 的后台线程上），不默认放到主线程
+        SWIFT_DEFAULT_ACTOR_ISOLATION: nonisolated
+        # 检查脚本要看仓库里 target/ 下的东西在不在
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+        SWIFT_EMIT_LOC_STRINGS: NO
+        TARGETED_DEVICE_FAMILY: "1"
+
+  Captae:
+    type: application
+    platform: iOS
+    sources:
+      - path: Captae
+        excludes:
+          - "**/*.md"
+          - "Resources/Fonts/OFL.txt"
+      # 许可证文本随 App 发布（关于 › 开源许可读这几个文件）
+      - path: Captae/Resources/Fonts/OFL.txt
+        buildPhase: resources
+      # 完整版的 yt-dlp 桥（Python）：放 App 根目录，解释器从 PYTHONPATH 里 import
+      - path: Captae/Python/captae_ytdlp.py
+        buildPhase: resources
+      - path: Captae/Resources/DEMO-CREDITS.md
+        buildPhase: resources
+      - path: Captae/Resources/SITE-ICONS-CREDITS.md
+        buildPhase: resources
+    dependencies:
+      - target: CaptaeKit
+        embed: true
+      - target: CaptaeShare
+        embed: true
+      # 完整版（M6）：进程内 CPython（scripts/mobile/fetch-python-ios.sh 下载，不入库）。
+      # 上架版构建里 PythonYtDlpHost.swift 被 CAPTAE_FULL 编译条件整段关掉、没有符号引用，
+      # 这里弱链接：没下载 Python 时也能编上架版，完整版构建前必须先跑那个脚本。
+      - framework: ../../target/mobile/python/Python.xcframework
+        embed: true
+        weak: true
+    postBuildScripts:
+      - name: 装 Python 标准库（完整版）
+        basedOnDependencyAnalysis: false
+        script: |
+          # 只在完整版构建里装：靠 SWIFT_ACTIVE_COMPILATION_CONDITIONS 里有没有 CAPTAE_FULL 判断
+          case " $SWIFT_ACTIVE_COMPILATION_CONDITIONS " in
+            *" CAPTAE_FULL "*) sh "$SRCROOT/scripts/install-python-stdlib.sh" ;;
+            *) echo "上架版构建：不装 Python" ;;
+          esac
+    entitlements:
+      path: Captae/Captae.entitlements
+      properties:
+        # 和分享扩展共用待发任务（计划 5.6）
+        com.apple.security.application-groups: [group.app.captae.mobile]
+    info:
+      path: Captae/Info.plist
+      properties:
+        CFBundleDisplayName: Captae
+        CFBundleName: Captae
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UIApplicationSupportsIndirectInputEvents: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        ITSAppUsesNonExemptEncryption: false
+        # 字体：Geist / Geist Mono（OFL 1.1，Vercel 官方 release v1.9.2 的静态字重）；中文交给系统苹方
+        UIAppFonts:
+          - Geist-Regular.ttf
+          - Geist-Medium.ttf
+          - Geist-SemiBold.ttf
+          - Geist-Bold.ttf
+          - GeistMono-Regular.ttf
+          - GeistMono-Medium.ttf
+          - GeistMono-SemiBold.ttf
+        # 配对：扫电脑上的二维码；同一个 Wi-Fi 里找电脑（计划 5.3「系统权限」）
+        NSCameraUsageDescription: 扫电脑上 Captae「设置 › 手机」里的二维码，和电脑配对。
+        NSLocalNetworkUsageDescription: 在同一个 Wi-Fi 里找到你电脑上的 Captae，把下载交给它、看它的素材库。
+        NSBonjourServices: [_captae._tcp]
+        # 保存（计划 5.4）：视频、图片存进相册只要「添加」权限；声音存「文件」› Captae（App 的 Documents 在「文件」里能看到）
+        NSPhotoLibraryAddUsageDescription: 把下载好的视频和图片存进相册。
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        # 后台：M3U8 和直链任务开始时申请继续运行（iOS 26 的 BGContinuedProcessingTask，系统在灵动岛 / 锁屏显示进度）
+        BGTaskSchedulerPermittedIdentifiers: [app.captae.mobile.download.*]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.captae.mobile
+        PRODUCT_NAME: Captae
+        # 这一轮只做 iPhone；iPad 分栏（计划 4.3）做的时候改成 "1,2"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        GENERATE_INFOPLIST_FILE: NO
+        # 分享扩展从 App 的 Frameworks 里找 CaptaeKit
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks"
+      configs:
+        Release:
+          # 演示用的开放电影剧照只在 Debug 里（演示路由也只在 Debug 编进去）
+          EXCLUDED_SOURCE_FILE_NAMES: Demo.xcassets
+
+  CaptaeShare:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: CaptaeShare
+      # 和 App 共用的视图和小工具（同一份源码编进两个目标；分享卡片就是 App 设计稿里的那张）
+      - path: Captae/Design/Typography.swift
+      - path: Captae/Design/Palette.swift
+      - path: Captae/Design/Surfaces.swift
+      - path: Captae/Design/Buttons.swift
+      - path: Captae/Design/Media.swift
+      - path: Captae/Design/StatusRow.swift
+      - path: Captae/Design/Progress.swift
+      - path: Captae/Design/Motion.swift
+      - path: Captae/Design/RemoteImage.swift
+      - path: Captae/Model/Site.swift
+      - path: Captae/Model/Format.swift
+      - path: Captae/Share/ShareCard.swift
+      - path: Captae/Resources/Fonts
+        buildPhase: resources
+      - path: Captae/Resources/Assets.xcassets
+      - path: Captae/Resources/Localizable.xcstrings
+    dependencies:
+      # 读取视频信息用同一个 Rust 核心；框架嵌在 App 里，扩展不再带一份
+      - target: CaptaeKit
+        embed: false
+    entitlements:
+      path: CaptaeShare/CaptaeShare.entitlements
+      properties:
+        com.apple.security.application-groups: [group.app.captae.mobile]
+    info:
+      path: CaptaeShare/Info.plist
+      properties:
+        CFBundleDisplayName: Captae
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UIAppFonts:
+          - Geist-Regular.ttf
+          - Geist-Medium.ttf
+          - Geist-SemiBold.ttf
+          - Geist-Bold.ttf
+          - GeistMono-Regular.ttf
+          - GeistMono-Medium.ttf
+          - GeistMono-SemiBold.ttf
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.share-services
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ShareViewController
+          NSExtensionAttributes:
+            # 只接一个网页链接，或者带链接的文字（不少 App 分享的是「标题 + 链接」的一段文字）
+            NSExtensionActivationRule:
+              NSExtensionActivationSupportsWebURLWithMaxCount: 1
+              NSExtensionActivationSupportsText: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.captae.mobile.share
+        PRODUCT_NAME: CaptaeShare
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: NO
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/../../Frameworks"
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
