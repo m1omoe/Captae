@@ -51,6 +51,8 @@ extension AppModel {
       #if CAPTAE_FULL
         // 完整版：把进程内 Python 的 yt-dlp 给核心（M6，Engine/PythonYtDlpHost.swift）
         core.setYtdlpHost(host: PythonYtDlpHost())
+        // 分开的音视频流下齐后由 AVFoundation 合并（Engine/AVFoundationMuxHost.swift）
+        core.setMuxHost(host: AVFoundationMuxHost())
       #endif
       let info = core.info()
       Self.log.info("核心 \(info.version, privacy: .public) 平台 \(info.platform, privacy: .public) 语言 \(info.language, privacy: .public) 证书 \(info.tls, privacy: .public)")
