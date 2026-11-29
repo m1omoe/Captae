@@ -7,8 +7,12 @@
 #   这里只做「读取信息」（extract_info、不下载），真正的下载由 Rust 核心的直链 / HLS 引擎做。
 # - 没有 ffmpeg：只能选音视频合一的单个格式（progressive），分开的视频 / 音频流要合并，没 ffmpeg 合不了。
 # - YouTube 的 JS 验证（n-sig）要外部 JS 运行时，Deno / Node / Bun 都没有 iOS 版；
-#   按 yt-dlp-ios（a-Shell 版）的实测结论改用不需要 JS 运行时、也不需要 PO Token 的客户端：
-#   visionos（最高能到 1080p60 以上）+ web_safari + web_embedded 兜底。
+#   按 yt-dlp-ios（a-Shell 版）的实测结论改用不需要 JS 运行时、也不需要 PO Token 的客户端。
+#   2026-11-29 真机首测教训：只用 visionos/web_safari/web_embedded 时合一格式为 0
+#   （这三个客户端只给分开的自适应流）；合一的 progressive 格式（如 itag 18 的 360p MP4）
+#   要靠 ios/android/mweb/web 这几个客户端带出来，yt-dlp 会把各客户端的格式合并，
+#   所以整串都列上。代价：不合并音视频时 YouTube 多数视频最高只有 360p 合一格式，
+#   更高清要等 ffmpeg 合并（见设计文档的已知限制）。
 # - iOS 不许 App 内更新代码：yt-dlp 不能自更新，版本随 App 打包（fetch-python-ios.sh 固定版本和 SHA256）。
 #
 # 对外只有 probe(url) 一个函数：返回 JSON 字符串，Rust 侧（crates/captae-mobile 的 YtDlpHost）解析。
@@ -38,7 +42,15 @@ def _ydl_opts():
         # YouTube：避开要 JS 运行时的客户端（见文件头）
         "extractor_args": {
             "youtube": {
-                "player_client": ["visionos", "web_safari", "web_embedded"],
+                "player_client": [
+                    "ios",
+                    "android",
+                    "mweb",
+                    "web",
+                    "visionos",
+                    "web_safari",
+                    "web_embedded",
+                ],
             }
         },
     }
