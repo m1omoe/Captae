@@ -20,6 +20,7 @@ uniffi::setup_scaffolding!();
 mod android;
 mod engine;
 mod import;
+mod mux;
 mod page;
 mod remote;
 mod types;
@@ -27,6 +28,7 @@ mod ytdlp;
 
 pub use engine::*;
 pub use import::*;
+pub use mux::*;
 pub use remote::*;
 pub use types::*;
 pub use ytdlp::*;
@@ -92,6 +94,23 @@ pub trait CoreListener: Send + Sync {
     fn on_resync(&self);
 }
 
+/// 一次合并的登记：两个分开的任务（画面、声音）都下完以后合并成一个成品。
+/// 按两个任务的 id 各登记一份、共用同一份状态（见 `MobileCore::add_merge`）。
+struct MergeGroup {
+    video_job: u64,
+    audio_job: u64,
+    video_done: Option<(PathBuf, Option<i64>)>,
+    audio_done: Option<(PathBuf, Option<i64>)>,
+    /// 合并已经触发过（两个完成事件可能挨着到，只合一次）
+    fired: bool,
+    title: Option<String>,
+    page_url: String,
+    site: Option<String>,
+    duration: Option<f64>,
+    width: Option<u32>,
+    height: Option<u32>,
+}
+
 #[derive(uniffi::Object)]
 pub struct MobileCore {
     // 先丢 core 再丢 rt（字段按声明顺序丢）
@@ -100,6 +119,10 @@ pub struct MobileCore {
     listener: Mutex<Option<tokio::task::JoinHandle<()>>>,
     /// iOS 完整版的 yt-dlp 宿主（进程内 Python，见 ytdlp.rs）；App 启动时经 `set_ytdlp_host` 给
     ytdlp_host: Mutex<Option<Arc<dyn YtDlpHost>>>,
+    /// iOS 完整版的合并宿主（AVFoundation，见 mux.rs）；App 启动时经 `set_mux_host` 给
+    mux_host: Mutex<Option<Arc<dyn MuxHost>>>,
+    /// 等合并的任务组，按任务 id 查（画面、声音各一份，共用同一个组）
+    merges: Mutex<std::collections::HashMap<u64, Arc<Mutex<MergeGroup>>>>,
     rt: Rt,
 }
 
@@ -164,6 +187,179 @@ impl MobileCore {
     }
 }
 
+impl MobileCore {
+    /// 合并的看门任务：盯着核心的完成 / 移除事件，等登记过的两个分开任务都下完就合并。
+    /// 只持有弱引用：`MobileCore` 被丢掉时它自己退出，不拖住 Runtime。
+    fn start_merge_driver(self: &Arc<Self>) {
+        let weak = Arc::downgrade(self);
+        let mut rx = self.core.subscribe();
+        self.rt.spawn(async move {
+            use tokio::sync::broadcast::error::RecvError;
+            loop {
+                match rx.recv().await {
+                    Ok(Event::Finished { id, path, asset_id, .. }) => {
+                        let Some(this) = weak.upgrade() else { break };
+                        this.on_merge_part_finished(id, path, asset_id);
+                    }
+                    Ok(Event::JobRemoved { id }) => {
+                        let Some(this) = weak.upgrade() else { break };
+                        // 一半被删了：这一组不等了，另一半留作普通素材
+                        this.merges.lock().unwrap().remove(&id);
+                    }
+                    Ok(_) => {}
+                    Err(RecvError::Lagged(_)) => continue,
+                    Err(RecvError::Closed) => break,
+                }
+            }
+        });
+    }
+
+    /// 一个分开的任务下完了：记下来；两个都齐了就触发合并（只触发一次）
+    fn on_merge_part_finished(self: &Arc<Self>, id: u64, path: PathBuf, asset_id: Option<i64>) {
+        let group = self.merges.lock().unwrap().get(&id).cloned();
+        let Some(group) = group else { return };
+        let ready = {
+            let mut g = group.lock().unwrap();
+            if id == g.video_job {
+                g.video_done = Some((path, asset_id));
+            } else if id == g.audio_job {
+                g.audio_done = Some((path, asset_id));
+            }
+            if !g.fired && g.video_done.is_some() && g.audio_done.is_some() {
+                g.fired = true;
+                Some((
+                    g.video_job,
+                    g.audio_job,
+                    g.video_done.clone().unwrap(),
+                    g.audio_done.clone().unwrap(),
+                    g.title.clone(),
+                    g.page_url.clone(),
+                    g.site.clone(),
+                    g.duration,
+                    g.width,
+                    g.height,
+                ))
+            } else {
+                None
+            }
+        };
+        let Some((vjob, ajob, (vpath, vasset), (apath, aasset), title, page_url, site, duration, width, height)) = ready else { return };
+        {
+            let mut m = self.merges.lock().unwrap();
+            m.remove(&vjob);
+            m.remove(&ajob);
+        }
+        let this = self.clone();
+        self.rt.spawn_blocking(move || {
+            this.do_merge(vjob, ajob, vpath, vasset, apath, aasset, title, page_url, site, duration, width, height);
+        });
+    }
+
+    /// 合并本体（在 blocking 线程上跑）：宿主合并 → 成品导入素材库 → 删掉两个分开的素材和任务。
+    /// 宿主没给或合并失败：什么都不做，两个分开的素材留着（用户至少还有画面和声音文件）。
+    #[allow(clippy::too_many_arguments)]
+    fn do_merge(
+        &self,
+        vjob: u64,
+        ajob: u64,
+        vpath: PathBuf,
+        vasset: Option<i64>,
+        apath: PathBuf,
+        aasset: Option<i64>,
+        title: Option<String>,
+        page_url: String,
+        site: Option<String>,
+        duration: Option<f64>,
+        width: Option<u32>,
+        height: Option<u32>,
+    ) {
+        let Some(host) = self.mux_host.lock().unwrap().clone() else { return };
+        // 成品放下载目录，名字在视频文件的基础上加 -merged，重名了往后编号
+        let stem = vpath.file_stem().map(|s| s.to_string_lossy().to_string()).unwrap_or_else(|| "captae".into());
+        let dir = vpath.parent().map(|p| p.to_path_buf()).unwrap_or_else(|| self.core.paths.movies.clone());
+        let mut out = dir.join(format!("{stem}-merged.mp4"));
+        let mut n = 2;
+        while out.exists() {
+            out = dir.join(format!("{stem}-merged-{n}.mp4"));
+            n += 1;
+        }
+        if host.mux(vpath.display().to_string(), apath.display().to_string(), out.display().to_string()).is_err() {
+            return;
+        }
+        let info = ImportInfo {
+            title,
+            kind: Some("video".into()),
+            source_url: page_url.clone(),
+            page_url,
+            site: site.unwrap_or_default(),
+            format: Some("MP4".into()),
+            width,
+            height,
+            duration,
+            ..Default::default()
+        };
+        if self.import_path(&out, info).is_err() {
+            return;
+        }
+        // 成品进库了：分开的两个素材、文件、任务都删掉
+        for (job, path, asset) in [(vjob, &vpath, vasset), (ajob, &apath, aasset)] {
+            if let Some(aid) = asset {
+                let _ = self.core.lib.remove(aid);
+            }
+            let _ = std::fs::remove_file(path);
+            let _ = self.core.act(job, captae_core::JobAction::Remove);
+        }
+        self.core.emit_library();
+    }
+
+    /// iOS 完整版的合并加任务：画面、声音两个任务一起建，登记成一组等合并（见 `start_merge_driver`）。
+    /// 第二个建失败时把第一个删掉再报错。返回画面那个任务（声音任务经事件自己出现）。
+    fn add_merge(&self, base: &AddRequest, info: &YtDlpInfo, v: &YtDlpFormat, a: &YtDlpFormat, page: &str) -> Result<MobileJob, MobileError> {
+        let mut part = |fmt: &YtDlpFormat| {
+            let mut r = base.clone();
+            r.url = fmt.url.clone();
+            r.quality = None;
+            r.format = None;
+            r.audio_only = false;
+            if r.page_url.is_none() {
+                r.page_url = Some(page.to_string());
+            }
+            if r.page_title.is_none() {
+                r.page_title = info.title.clone();
+            }
+            r.headers.entry("Referer".to_string()).or_insert_with(|| page.to_string());
+            r
+        };
+        let vjob = self.core.add(part(v)).map_err(|e| fail(e, page))?;
+        let ajob = match self.core.add(part(a)) {
+            Ok(j) => j,
+            Err(e) => {
+                let _ = self.core.act(vjob.id, captae_core::JobAction::Remove);
+                return Err(fail(e, page));
+            }
+        };
+        let group = Arc::new(Mutex::new(MergeGroup {
+            video_job: vjob.id,
+            audio_job: ajob.id,
+            video_done: None,
+            audio_done: None,
+            fired: false,
+            title: info.title.clone(),
+            page_url: page.to_string(),
+            site: detect::known_site(page).map(|s| s.to_string()).or_else(|| info.extractor.clone()),
+            duration: info.duration,
+            width: v.width,
+            height: v.height,
+        }));
+        {
+            let mut m = self.merges.lock().unwrap();
+            m.insert(vjob.id, group.clone());
+            m.insert(ajob.id, group);
+        }
+        Ok(MobileJob::from(&vjob))
+    }
+}
+
 /// 读取信息（在 Runtime 里跑）
 async fn probe_inner(core: Core, platform: Platform, url: String, ytdlp_host: Option<Arc<dyn YtDlpHost>>) -> Result<MobileProbe, MobileError> {
     let url = detect::canonical(&url);
@@ -174,8 +370,8 @@ async fn probe_inner(core: Core, platform: Platform, url: String, ytdlp_host: Op
             let u = url.clone();
             let json = tokio::task::spawn_blocking(move || host.probe(u)).await.map_err(|e| fail(anyhow::anyhow!("yt-dlp task: {e}"), &url))??;
             let info = YtDlpInfo::parse(&json)?;
-            if info.formats.is_empty() {
-                return Err(fail(anyhow::anyhow!(tr!("这个视频没有音视频合一的格式，手机上还下不了（分开的音视频要 ffmpeg 合并）")), &url));
+            if info.plan(None, false).is_none() {
+                return Err(fail(anyhow::anyhow!(tr!("这个视频的格式手机上还下不了（没有合一的，也没有能合并的音视频流）")), &url));
             }
             return Ok(info.to_probe(&url));
         }
@@ -243,7 +439,17 @@ impl MobileCore {
             Platform::IosStore | Platform::IosFull => Arc::new(InProcessRunner),
         };
         let core = rt.block_on(Core::open_with(Options { paths, sidecar_dir: None, restore: true }, runner))?;
-        Ok(Arc::new(MobileCore { core, platform: o.platform, listener: Mutex::new(None), ytdlp_host: Mutex::new(None), rt: Rt(Some(rt)) }))
+        let this = Arc::new(MobileCore {
+            core,
+            platform: o.platform,
+            listener: Mutex::new(None),
+            ytdlp_host: Mutex::new(None),
+            mux_host: Mutex::new(None),
+            merges: Mutex::new(std::collections::HashMap::new()),
+            rt: Rt(Some(rt)),
+        });
+        this.start_merge_driver();
+        Ok(this)
     }
 
     // ------------------------------------------------------------------ 任务
@@ -271,27 +477,52 @@ impl MobileCore {
             origin: Some("ui".into()),
             ..Default::default()
         };
-        // iOS 完整版加网页任务：先经宿主在进程里跑 yt-dlp 挑一档音视频合一的直链，
-        // 再把任务换成那条直链（下载走核心的直链引擎），原网页记成来源、带上 Referer 防盗链。
-        // 界面先 probe 再 add 时传的已经是直链（不是网页），不会走到这里。
+        // iOS 完整版加网页任务：先经宿主在进程里跑 yt-dlp 挑格式，再决定怎么下：
+        // - 合一格式够高：把任务换成那条直链（下载走核心的直链引擎），原网页记成来源、带上 Referer 防盗链；
+        // - 分开的流更高（或没有合一的）：画面、声音各建一个任务，下齐后由宿主合并（见 add_merge）。
+        // 认网页的入口有两个：url 本身是网页（分享扩展、待发列表），或界面先 probe 再 add
+        // （url 已经是 probe 给的直链、原网页在 page_url 里）——后者也要重新读一次信息，
+        // 不然用户选的清晰度落不到实处（probe 给的直链永远是最高那档合一格式）。
         let mut req = req;
-        if self.platform == Platform::IosFull && page_link {
-            if let Some(host) = self.ytdlp_host.lock().unwrap().clone() {
-                let json = host.probe(url.clone())?;
-                let info = YtDlpInfo::parse(&json)?;
-                let fmt = info.pick(req.quality.as_deref()).ok_or_else(|| {
-                    fail(anyhow::anyhow!(tr!("这个视频没有音视频合一的格式，手机上还下不了（分开的音视频要 ffmpeg 合并）")), &url)
-                })?;
-                req.headers.entry("Referer".to_string()).or_insert_with(|| url.clone());
-                if req.page_url.is_none() {
-                    req.page_url = Some(url.clone());
+        if self.platform == Platform::IosFull {
+            // page_url 入口只认报得上名字的网站（YouTube、B 站这些）：普通网页里嗅到的直链
+            // 别拿网页去跑 yt-dlp（可能挑错东西），照旧直接下那条直链
+            let page = if page_link {
+                Some(url.clone())
+            } else {
+                req.page_url
+                    .as_ref()
+                    .filter(|p| detect::detect(p).is_some_and(|d| d.kind == Kind::Page) && detect::known_site(p).is_some())
+                    .cloned()
+            };
+            if let Some(page) = page {
+                if let Some(host) = self.ytdlp_host.lock().unwrap().clone() {
+                    let json = host.probe(page.clone())?;
+                    let info = YtDlpInfo::parse(&json)?;
+                    match info.plan(req.quality.as_deref(), req.audio_only) {
+                        Some(Pick::Single(fmt)) => {
+                            let fmt = fmt.clone();
+                            req.headers.entry("Referer".to_string()).or_insert_with(|| page.clone());
+                            if req.page_url.is_none() {
+                                req.page_url = Some(page.clone());
+                            }
+                            if req.page_title.is_none() {
+                                req.page_title = info.title.clone();
+                            }
+                            req.url = fmt.url.clone();
+                            req.quality = None;
+                            req.format = None;
+                            req.audio_only = false;
+                        }
+                        Some(Pick::Merge(v, a)) => {
+                            let (v, a) = (v.clone(), a.clone());
+                            return self.add_merge(&req, &info, &v, &a, &page);
+                        }
+                        None => {
+                            return Err(fail(anyhow::anyhow!(tr!("这个视频的格式手机上还下不了（没有合一的，也没有能合并的音视频流）")), &page));
+                        }
+                    }
                 }
-                if req.page_title.is_none() {
-                    req.page_title = info.title.clone();
-                }
-                req.url = fmt.url.clone();
-                req.quality = None;
-                req.format = None;
             }
         }
         let j = self.core.add(req).map_err(|e| fail(e, &url))?;
@@ -365,6 +596,12 @@ impl MobileCore {
     /// 给 iOS 完整版设置 yt-dlp 宿主（进程内 Python，见 ytdlp.rs）。上架版不用，不设时完整版读网页照旧报 `tool`
     pub fn set_ytdlp_host(&self, host: Arc<dyn YtDlpHost>) {
         *self.ytdlp_host.lock().unwrap() = Some(host);
+    }
+
+    /// 给 iOS 完整版设置合并宿主（AVFoundation，见 mux.rs）。不设时合并走不下去，
+    /// 分开的两个素材就留在素材库里（画面、声音各一份）
+    pub fn set_mux_host(&self, host: Arc<dyn MuxHost>) {
+        *self.mux_host.lock().unwrap() = Some(host);
     }
 
     /// 设置回调（再设一次会换掉上一个）
