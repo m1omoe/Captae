@@ -347,6 +347,8 @@
   "{site}要在电脑上下载": "Les vidéos {site} se téléchargent sur votre ordinateur",
   "这个网页要先读取信息，找到里面的视频地址再下载": "Récupérez d’abord les infos de cette page pour trouver l’adresse de la vidéo, puis téléchargez-la",
   "这个网页里没有直接写着的视频地址，要在电脑上下载": "Cette page ne contient pas d’adresse vidéo directe. Téléchargez depuis votre ordinateur",
+  "这个视频的格式手机上还下不了（没有合一的，也没有能合并的音视频流）": "Les formats de cette vidéo ne peuvent pas encore être téléchargés sur le téléphone (aucun format combiné, ni flux audio et vidéo séparés pouvant être fusionnés)",
+  "yt-dlp 返回的信息读不懂：{err}": "Impossible de lire les informations renvoyées par yt-dlp : {err}",
   "录制被中断（Captae 退出时还在录），录到的 {dur} 已经整理好，存进了素材库": "Enregistrement interrompu (Captae a été quitté pendant l’enregistrement). La partie enregistrée ({dur}) a été finalisée et ajoutée à la Bibliothèque",
   "录制被中断（Captae 退出时还在录），录到的 一段 已经整理好，存进了素材库": "Enregistrement interrompu (Captae a été quitté pendant l’enregistrement). La partie enregistrée a été finalisée et ajoutée à la Bibliothèque",
   "录了 {dur}，已存进素材库": "Enregistrement de {dur} ajouté à la Bibliothèque",
