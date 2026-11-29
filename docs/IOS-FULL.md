@@ -18,7 +18,7 @@ Tauri 的 sidecar 机制同样是桌面限定。
 | 桌面端的程序 | iOS 上怎么办 | 结论 |
 | --- | --- | --- |
 | yt-dlp（Python） | 嵌 CPython 进 App 进程，yt-dlp 官方 zipapp 放进 `sys.path` 直接 import，只用它的 Python API | ✅ 本分支已接（只读信息，见下） |
-| ffmpeg / ffprobe | 编成库：FFmpegKit 那套（把 `ffmpeg main` 改成进程内调用），或 Captae 核心自带的 Rust remux（M3U8 封装 MP4 已经在用） | ⏳ 没接：v1 靠「只选音视频合一的格式」绕开合并需求 |
+| ffmpeg / ffprobe | 编成库：FFmpegKit 那套（把 `ffmpeg main` 改成进程内调用）；或系统 AVFoundation 的 passthrough 导出（流复制，只吃 H.264 + AAC） | ✅ 合并走 AVFoundation（见下）；FFmpegKit 留给 VP9 / AV1 转码 |
 | aria2c | 有人把 aria2 的 C++ API 嵌进 iOS App（flutter_aria2、AriaX 的完整版） | 不需要：核心没有 aria2 时本来就用 Rust 自己下直链 |
 | deno（JS 运行时） | 没有 iOS 版；Node / Bun 同样没有 | ❌ 用别的办法绕（见「YouTube 的 JS 验证」） |
 | python + faster-whisper（语音转文字） | CPython 能嵌（同 yt-dlp），但 faster-whisper 的 CTranslate2 没有 iOS 构建 | ❌ 本分支不做，手机版暂无转文字 |
@@ -42,7 +42,8 @@ Tauri 的 sidecar 机制同样是桌面限定。
   但它证明用户侧需求和 yt-dlp 在 iOS Python 上的兼容性都没问题。
 - **FFmpegKit**（arthenica，已停更，有社区续维护的 fork）：ffmpeg 在 iOS 上跑的
   标准形态就是编成 xcframework 库、进程内 `FFmpegKit.execute("-i …")`。
-  以后要给完整版加合并 / 转码，走这条。
+  本分支的合并最后没走它（AVFoundation passthrough 够用且零依赖，见下文），
+  它留给以后要吃 VP9 / AV1 的转封装 / 转码时再接。
 - **flutter_aria2 / AriaX**：aria2 以 C++ 库 API 形式嵌进 iOS App 有先例；
   Captae 用不上（见上表）。
 
@@ -57,18 +58,36 @@ iOS 完整版和桌面一样「交给 yt-dlp」，只是 M6 才接上进程内�
    - `MobileCore::set_ytdlp_host` 由 App 启动时调（`AppModel+Local.swift`，
      只在 `CAPTAE_FULL` 下）。
    - `probe`：完整版读网页时走宿主（同步慢调用放进 blocking 线程池），
-     返回的格式映射成 `MobileProbe`（`resolved_url` = 最高一档音视频合一格式的直链，
-     界面现有的「先 probe 再 add 直链」流程直接能用）。
-   - `add`：直接拿网页链接加任务时（分享扩展待发列表那条路），在这里经宿主挑一档
-     （按用户选的清晰度封顶），把任务换成那条直链、原网页记成来源并带 Referer，
-     下载仍走核心的直链引擎——队列、暂停、素材库全是现成的。
+     返回的格式映射成 `MobileProbe`：清晰度是合一格式与可合并视频流的并集，
+     `resolved_url` 先放合一的最高一档、没有合一的放可合并视频流的最高一档，
+     界面现有的「先 probe 再 add 直链」流程直接能用。
+   - `add`：两个入口（直接拿网页链接加任务——分享扩展待发列表那条路；或界面
+     先 probe 再 add、原网页在 `page_url` 里且是报得上名字的网站）都重新经宿主
+     读一次信息，按用户选的清晰度用 `YtDlpInfo::plan` 决定怎么下：
+     合一格式够高就把任务换成那条直链（原网页记成来源、带 Referer，下载走核心
+     的直链引擎）；分开的流更高就走合并（见下条）；只要音频优先拿纯音频流。
+   - **合并**（`crates/captae-mobile/src/mux.rs` + `lib.rs` 的合并编排）：
+     分开的画面、声音各建一个普通任务（队列、暂停、进度都是现成的），登记成一组；
+     `MobileCore` 里常驻一个看门任务盯核心的完成事件，两条都下完就调宿主
+     `MuxHost::mux`（Swift 用 AVFoundation passthrough 无损封装，见第 3 条），
+     成品经现成的 `import_path` 进素材库，再把两个分开的素材、文件、任务删掉。
+     宿主没给或合并失败时什么都不删：两个分开的素材留着，至少画面、声音都在。
 2. **Python 侧**（`apps/ios/Captae/Python/captae_ytdlp.py`，新增）：
-   只做 `extract_info(download=False)`，只留音视频合一的格式。YouTube 客户端
-   按上面调研的结论指定。不用 yt-dlp 的下载器和后处理器（它们要子进程）。
-3. **Swift 侧**（`apps/ios/Captae/Engine/PythonYtDlpHost.swift`，新增，只在
-   `CAPTAE_FULL` 编译）：专用串行队列上启动一次 CPython（`PYTHONHOME` 指到包内
-   `python-home`、`SSL_CERT_FILE` 指到随包的 cacert.pem），实现 `YtDlpHost`，
-   把 Python 异常原文包成 `MobileError` 给界面（要登录、地区限制这些说法不丢）。
+   只做 `extract_info(download=False)`。返回三组格式：音视频合一的、可合并的
+   视频流（只留 MP4 容器的 H.264）、可合并的音频流（只留 AAC）——后两组的筛选
+   是按 AVFoundation passthrough 的能力来的。YouTube 客户端按上面调研的结论
+   指定（2026-11-29 真机首测后补了 ios / android / mweb / web：合一格式靠它们
+   带出，只用 visionos 那组时合一格式为 0）。不用 yt-dlp 的下载器和后处理器
+   （它们要子进程）。
+3. **Swift 侧**（只在 `CAPTAE_FULL` 编译）：
+   - `apps/ios/Captae/Engine/PythonYtDlpHost.swift`（新增）：专用串行队列上启动
+     一次 CPython（`PYTHONHOME` 指到包内 `python-home`、`SSL_CERT_FILE` 指到
+     随包的 cacert.pem），实现 `YtDlpHost`，把 Python 异常原文包成
+     `MobileError` 给界面（要登录、地区限制这些说法不丢）。
+   - `apps/ios/Captae/Engine/AVFoundationMuxHost.swift`（新增）：实现 `MuxHost`，
+     用 `AVMutableComposition` + `AVAssetExportPresetPassthrough` 把两条流封装
+     成一个 MP4（流复制、不转码，等同 `ffmpeg -c copy`，moov 前置）。
+     选它而不是 FFmpegKit：系统框架零依赖、零体积，代价是只吃 H.264 + AAC。
 4. **构建**：
    - `scripts/mobile/fetch-python-ios.sh`（新增）：下载钉死版本的 BeeWare
      CPython 3.13-b14 支持包（SHA256 已钉）和 yt-dlp 2026.10.26 zipapp
@@ -84,20 +103,30 @@ iOS 完整版和桌面一样「交给 yt-dlp」，只是 M6 才接上进程内�
 
 ## 现在的进度和没做的
 
-已做（本机能验的都验了）：
+已做：
 - Rust 侧接口和 probe / add 两条路接完，`cargo test -p captae-mobile` 通过
-  （含新增的格式挑选、probe 映射两个单测）。
+  （含格式挑选、合并决策、probe 映射的单测；`remote::convert` 有一个和语言
+  全局状态有关的既有 flaky 单测，干净树上也挂，与本分支无关）。
 - `captae_ytdlp.py` 在桌面 Python + 官方 yt-dlp 上实测：格式过滤和排序有单测式
-  验证；真站读取在笔者这台机器的出口 IP 上被 YouTube / B 站的机器人和地区
-  检查挡了（报错原文能完整传回来），**真机实测还没做**。
+  验证；真站读取在笔者这台机器的出口 IP 上会被 YouTube 的机器人检查挡
+  （多跑几次就触发），报错原文能完整传回来。
 - fetch 脚本实跑通过（两个下载的校验都过）。
+- **CI 已全绿、出未签名 IPA**（2026-11-29，Actions 第 22 跑）：模拟器、真机
+  打包、上传产物都通过。构建中踩平的坑记在提交历史里：API 推文件没有可执行位、
+  模拟器只编 arm64、BeeWare 的 modulemap 要补 `framework` 声明、Xcode 脚本沙盒、
+  shell 脚本里 `$变量` 紧贴全角标点会被 macOS 老 bash 吞字节（须写 `${变量}`）、
+  Python 小框架的 Bundle ID 不能带下划线。
+- **真机首测通过一半**（2026-11-29，用户自签装机）：进程内 yt-dlp 在真机上
+  提取成功（没被机器人墙、没缺 JS 运行时），界面正确显示了「没有合一格式」
+  的提示——也就是合并这条路当时还不存在。合并已按本文接法补上，等下一包真机复测。
 
 没做 / 已知的坎：
-- **整个 iOS 构建还没在 Mac 上跑过**：Swift 桥和工程配置要等 GitHub Actions
-  （`ios-full.yml`）或本地 Mac 的第一次构建结果，按报错迭代。
-- **只下单流格式**：YouTube 的 1080p 及以上大多是音视频分开的流，没 ffmpeg
-  合不了——`visionos` 客户端能给到部分合一的高清格式，给不到时最高就是
-  合一格式的最高一档（常见 720p）。要突破就得接 FFmpegKit 做合并（下一阶段）。
+- **合并只吃 H.264 + AAC**：某些视频的高档只有 VP9 / AV1 流（YouTube 新视频
+  的 1080p 一般仍有 H.264，4K 基本只有 VP9 / AV1），那种档位选不到合并，
+  会退回低一档的 H.264 合并或合一格式。要吃 VP9 / AV1 得接 FFmpegKit 做
+  转封装 / 转码（再下一阶段）。
+- 合并中的任务在队列里是两条（画面、声音各一条），下完才合成一条素材；
+  中途杀掉 App 时合并登记会丢（登记只在内存里），两个分开的素材会留下来。
 - **要登录的网站**：yt-dlp 的 cookies 还没接（Captae 桌面版的登录窗口在手机上
   没有对应物），会员 / 年龄限制内容暂时下不了。
 - **yt-dlp 不能自更新**：随 App 打包，网站改版时要重新打包发版（自签使用
