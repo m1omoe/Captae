@@ -347,6 +347,8 @@
   "{site}要在电脑上下载": "Download {site} videos on your computer",
   "这个网页要先读取信息，找到里面的视频地址再下载": "Read this page's info first to find the video link, then download it",
   "这个网页里没有直接写着的视频地址，要在电脑上下载": "This page doesn't contain a direct video link. Download it on your computer",
+  "这个视频的格式手机上还下不了（没有合一的，也没有能合并的音视频流）": "This video's formats can't be downloaded on your phone yet (no combined format, and no separate audio/video streams that can be merged)",
+  "yt-dlp 返回的信息读不懂：{err}": "Couldn't make sense of the info yt-dlp returned: {err}",
   "录制被中断（Captae 退出时还在录），录到的 {dur} 已经整理好，存进了素材库": "Recording was interrupted (Captae quit while recording). The {dur} recorded so far was saved to your library",
   "录制被中断（Captae 退出时还在录），录到的 一段 已经整理好，存进了素材库": "Recording was interrupted (Captae quit while recording). What was recorded so far was saved to your library",
   "录了 {dur}，已存进素材库": "Recorded {dur}, saved to your library",
